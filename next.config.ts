@@ -25,6 +25,8 @@ const nextConfig: NextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           // Permissions policy — disable features the site doesn't use
           { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
+          // Google tag domains per Google's CSP guide added 2026-11-02 (GA4 regional endpoints, Ads
+          // conversion pings to www.google.com/ccm and *.g.doubleclick.net, Tag Assistant debug).
           // Comprehensive CSP — covers all third-party services used on the site:
           // GTM, GA4, Google Ads, Facebook Pixel, Microsoft Clarity,
           // MagicFlow AI chatbot, Vercel Analytics, Cal.com, Supabase, Sanity
@@ -33,15 +35,15 @@ const nextConfig: NextConfig = {
             value: [
               "default-src 'self'",
               // Scripts: GTM, GA4, Google Ads, Facebook Pixel, Clarity, Vercel, MagicFlow
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://*.clarity.ms https://va.vercel-scripts.com https://www.magicflowai.io https://www.googleadservices.com",
-              "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://*.clarity.ms https://va.vercel-scripts.com https://www.magicflowai.io https://www.googleadservices.com https://*.googletagmanager.com https://*.google-analytics.com https://googleads.g.doubleclick.net https://tagassistant.google.com",
+              "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.googletagmanager.com",
               "font-src 'self' https://fonts.gstatic.com",
               // Images: Sanity, WordPress CDN, site assets, Google tracking pixels, Facebook pixel, Google Ads pixels, Clarity pixel
-              "img-src 'self' data: blob: https://cdn.sanity.io https://images.berqwp.com https://magicworksitsolutions.com https://www.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://www.google.co.in https://www.google.com https://www.googleadservices.com https://*.clarity.ms",
+              "img-src 'self' data: blob: https://cdn.sanity.io https://images.berqwp.com https://magicworksitsolutions.com https://www.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://www.google.co.in https://www.google.com https://www.googleadservices.com https://*.clarity.ms https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://*.google.com https://ssl.gstatic.com https://www.gstatic.com",
               // Connections: Sanity API, Supabase, GA4, Vercel Analytics, MagicFlow (https+wss), Google Ads, Clarity, Cal.com, Facebook
-              "connect-src 'self' https://wa86etuq.api.sanity.io https://*.supabase.co https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://vitals.vercel-insights.com https://va.vercel-scripts.com https://www.magicflowai.io https://*.magicflowai.io wss://*.magicflowai.io https://*.doubleclick.net https://td.doubleclick.net https://www.googleadservices.com https://*.clarity.ms https://graph.facebook.com https://cal.com",
+              "connect-src 'self' https://wa86etuq.api.sanity.io https://*.supabase.co https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://vitals.vercel-insights.com https://va.vercel-scripts.com https://www.magicflowai.io https://*.magicflowai.io wss://*.magicflowai.io https://*.doubleclick.net https://td.doubleclick.net https://www.googleadservices.com https://*.clarity.ms https://graph.facebook.com https://cal.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://*.google.com https://www.google.co.in https://pagead2.googlesyndication.com",
               // Frames: GTM noscript, Cal.com booking widget, Google embeds, Google Ads remarketing, MagicFlow chatbot iframe
-              "frame-src 'self' https://www.googletagmanager.com https://cal.com https://www.google.com https://td.doubleclick.net https://www.magicflowai.io https://*.magicflowai.io",
+              "frame-src 'self' https://www.googletagmanager.com https://cal.com https://www.google.com https://td.doubleclick.net https://www.magicflowai.io https://*.magicflowai.io https://tagassistant.google.com",
               // Web workers: Clarity analytics uses a web worker
               "worker-src 'self' blob:",
               // Security hardening

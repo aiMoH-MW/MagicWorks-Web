@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { trackLeadSubmit } from "@/lib/analytics";
+import { trackLeadSubmit, trackAdsLeadConversion } from "@/lib/analytics";
 
 type FormState = "idle" | "submitting" | "success" | "error";
 
@@ -45,6 +45,7 @@ export default function ContactForm() {
       });
       if (!res.ok) throw new Error("Submit failed");
       trackLeadSubmit("contact-page");
+      trackAdsLeadConversion();
       setState("success");
     } catch {
       setState("error");

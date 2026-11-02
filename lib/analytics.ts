@@ -24,3 +24,21 @@ export function trackLeadSubmit(formName: string) {
   w.dataLayer = w.dataLayer || [];
   w.dataLayer.push({ event: "lead_form_submit", form_name: formName });
 }
+
+/**
+ * Google Ads lead conversion (AW-18402352411 / CczACNCuneUcEJu69sZE), fired
+ * directly with gtag only after a successful enquiry submission. Used by the
+ * contact page; the 4 paid landing pages fire the same conversion from their
+ * own scripts (components/landing2/inits). Added 2026-11-02 at the marketing
+ * team's request. If GTM's "Google Ads Conversion Tracking" tag (trigger:
+ * lead_form_submit) uses the same conversion action, pause it to avoid
+ * double counting.
+ */
+type GtagWindow = typeof window & { gtag?: (...args: unknown[]) => void };
+
+export function trackAdsLeadConversion() {
+  if (typeof window === "undefined") return;
+  const w = window as GtagWindow;
+  if (typeof w.gtag !== "function") return;
+  w.gtag("event", "conversion", { send_to: "AW-18402352411/CczACNCuneUcEJu69sZE" });
+}
