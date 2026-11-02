@@ -1,0 +1,991 @@
+{
+ "key": "dpdp",
+ "id": "insight-swapnil-b2b-sourcing-marketplaces-dpdp-act-platform-founders",
+ "slug": "b2b-sourcing-marketplaces-dpdp-act-platform-founders",
+ "title": "B2B Sourcing Marketplaces and India's New Data Protection Rules: What Platform Founders Must Fix First",
+ "seoTitle": "DPDP Act for B2B Marketplaces: What Founders Must Fix First",
+ "excerpt": "The DPDP Act is moving toward enforcement. Five things B2B sourcing and trade marketplace founders must fix now, before compliance costs more than growth.",
+ "subtitle": "Not a legal explainer, and not a compliance panic. A founder-level operational guide to the five specific fixes a B2B sourcing or trade marketplace should run before the DPDP Act becomes enforcement rather than preparation.",
+ "publishedAt": "2026-11-12T02:30:00.000Z",
+ "image": "Docs/Blogs/Swapnil/Nov/MagicWorks_Blog_B2B_Sourcing_Marketplaces_DPDP_Act_Platform_Founders/MagicWorks_Blog_B2B_Sourcing_Marketplaces_DPDP_Act_Platform_Founders.jpg",
+ "imageAlt": "A hand reaching toward a slightly open locked filing cabinet drawer, suggesting careful custody of personal data on a B2B marketplace",
+ "tags": [
+  "b2b marketplace dpdp act compliance",
+  "dpdp act for marketplaces",
+  "b2b sourcing marketplace data protection india",
+  "platform compliance india",
+  "dpdp act for platforms",
+  "data protection b2b marketplace india",
+  "digital personal data protection act platforms"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "sndpd003",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd001",
+     "text": "Every B2B sourcing and trade marketplace founder we speak with in late 2026 is doing one of two things with India's Digital Personal Data Protection Act. They are either deferring it entirely, assuming enforcement is still \"next year's problem,\" or they are over-engineering it, assuming that a full compliance programme has to be stood up before anything else moves. Both are wrong. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd002",
+     "text": "The founders who will come out of 2027 cleanly are the ones who are working through a specific, prioritised list of fixes right now, at a pace calibrated to the platform's actual data exposure, without treating this as either optional or existential.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd005",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd004",
+     "text": "This piece is that list. Five fixes, in order, specific to B2B sourcing and trade marketplaces. It is written as founder-level operational guidance, not as legal advice. Platforms processing data at scale should engage qualified Indian legal counsel for binding advice on their specific case. What follows is the operational framework the counsel conversation should be built on, not a replacement for it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd007",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd006",
+     "text": "Why this matters more for marketplaces than for most Indian businesses",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd008",
+     "text": "The DPDP Act applies to any entity processing personal data in India. A single-product D2C brand, a professional-services firm, a SaaS platform, and a B2B marketplace are all data fiduciaries under the Act. But the compliance load is not equal across them. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd009",
+     "text": "A B2B sourcing or trade marketplace has three structural features that make its exposure materially higher than a typical business processing personal data of its own customers.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd012",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd011",
+     "text": "First, you are processing data on both sides of the market. The buyer's procurement team, their contact details, their bidding history, their payment profile. The vendor's directors, authorised signatories, bank information, verification documents, pricing. Each individual on either side is a data principal under the Act, which means your obligations stack.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd013",
+     "text": "Second, the data you hold is commercially sensitive beyond identity. A buyer's enquiry pattern reveals their procurement plans. A vendor's pricing history reveals their margin position. A chat log between the two reveals how a deal was negotiated. If any of that leaks or is misused, the harm is not just privacy harm; it is commercial harm, and the regulatory consequence under the Act is calibrated to severity.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd016",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd015",
+     "text": "Third, you are frequently cross-border. Even a domestic marketplace often has international buyers browsing, vendors in neighbouring countries, or back-end services routing through data centres outside India. The Act's cross-border transfer rules apply to each of these flows, and the platform is responsible for them even when the technical choice was made by a vendor's cloud provider.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd019",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd017",
+     "text": "The structural result is that marketplace compliance is not a lighter version of SaaS compliance. It is a materially different and generally heavier version.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd018",
+     "text": " Founders who scope it by analogy to a product company tend to under-size the work.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd021",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd020",
+     "text": "Fix 1 · Consent architecture at both buyer and vendor onboarding",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd023",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd022",
+     "text": "The single most expensive thing to retrofit is consent. Every platform's instinct, early in its life, is to collect data broadly (\"we might need it later\") and worry about the specifics once there is scale. Under the DPDP Act, this is exactly the pattern that becomes most expensive to unwind. Consent must be free, specific, informed, unconditional, unambiguous, and given through clear affirmative action, for each specific purpose the data is used for.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd027",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd024",
+     "text": "For a B2B sourcing or trade marketplace, this translates into three practical requirements. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd025",
+     "text": "Consent at onboarding has to name the purposes separately.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd026",
+     "text": " A single checkbox agreeing to \"the terms\" does not meet the standard. The platform's processing of personal data for enabling marketplace transactions, for marketing communications, for third-party vendor sharing, and for AI model training (if applicable) are different purposes and each needs its own consent.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd030",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd028",
+     "text": "Consent has to be as easy to withdraw as it was to give.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd029",
+     "text": " A buyer who signed up with one click should be able to withdraw consent with one click, inside the platform, without raising a support ticket. Platforms that force a support process for withdrawal are exposed on this specifically.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd033",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd031",
+     "text": "Consent records must be auditable.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd032",
+     "text": " If a regulator or a data principal asks, in 2027 or 2028, exactly what consent you have for a specific use of their data, you need to be able to produce the timestamp, the version of the consent language shown, and the specific choices they made. Platforms that treat consent as a single column in the user record cannot answer this question. Platforms that log consent events as immutable records with full context can.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd035",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd034",
+     "text": "Fixing this early, when the user base is small, is substantially cheaper than fixing it after scale. The retrofit question is not technical; it is legal, because every piece of data collected under non-compliant consent may need to be re-consented or purged.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd037",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd036",
+     "text": "Fix 2 · Purpose scoping on actual data use",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd039",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd038",
+     "text": "The second common failure is purpose creep. Data was collected for one stated purpose; the business later finds another use for it. Under the DPDP Act, this is not permitted without fresh consent for the new purpose. For marketplaces, the specific risks are concentrated in three areas, and the fix is to tighten each one before enforcement rather than during an investigation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd042",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd040",
+     "text": "Cross-side marketing.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd041",
+     "text": " The platform has buyer contact details from marketplace enquiries. Marketing uses them for seller promotions on the buyer side, or for vendor acquisition outreach. If the original consent did not name these uses, the use is non-compliant. The fix is to either name them in the consent architecture (see Fix 1) or stop using the data this way.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd045",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd043",
+     "text": "Vendor directory enrichment.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd044",
+     "text": " The platform scrapes or sources additional data on vendors from public sources and merges it into vendor profiles. If this derived data is treated as personal data, the DPDP Act's requirements apply. The fix is to document what is being enriched, whether it is being treated as personal data under the Act's definitions, and whether the vendor has been informed and given opportunity to object.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd050",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd046",
+     "text": "AI model training.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd047",
+     "text": " The platform's AI features are trained on marketplace activity data. If that training uses personal data without purpose-specific consent, the use is non-compliant, and under the Act the remedy may require the model to be retrained on compliant data. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd048",
+     "text": "This is the single most expensive mistake a marketplace can be making right now.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd049",
+     "text": " The fix is to decide, deliberately, whether personal data is going into training, and if yes, to secure the specific consent and the retention controls that make it defensible.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd052",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd051",
+     "text": "Fix 3 · Grievance redressal and the DPO decision",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd055",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd053",
+     "text": "Every data fiduciary under the DPDP Act has to provide a grievance redressal mechanism. Significant Data Fiduciaries, a category the Act allows the government to designate based on volume and sensitivity of data processed, must additionally appoint a Data Protection Officer. For most pre-Series-B marketplaces, the SDF designation is not immediate, but ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd054",
+     "text": "the day you cross the threshold, your obligations change substantially, and most platforms discover this months after the fact.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd059",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd056",
+     "text": "The founder-level fix is operational, not legal. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd057",
+     "text": "Build the grievance redressal mechanism now, name a person who owns it, and publish the contact clearly on the platform.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd058",
+     "text": " The person does not have to be a lawyer. They have to be reachable, empowered to act, and tracked on response times. A marketplace that cannot show a data principal, inside a reasonable period, that their complaint was received, actioned and closed is exposed under the Act whether or not it has crossed the SDF threshold.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd061",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd060",
+     "text": "The DPO question is strategic. If the marketplace is growing fast and is likely to be designated an SDF within twelve to eighteen months, appointing a DPO early, even in a part-time or fractional capacity, is cheaper than scrambling for one post-designation. The role is specific under the Act: the DPO cannot have conflicting operational responsibilities, must be reachable by data principals, and must be registered with the Data Protection Board. Founders who plan for the designation as a growth milestone, rather than reacting to it, come out of the transition cleanly.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd063",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd062",
+     "text": "Fix 4 · Verification document handling",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd064",
+     "text": "B2B marketplaces routinely collect verification documents during onboarding: company registration certificates, GST certificates, PAN cards, Aadhaar cards for authorised signatories, bank statements. Under the DPDP Act, each of these may contain personal data, and some of them (Aadhaar in particular) are subject to additional specific requirements under separate legislation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd067",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd066",
+     "text": "The common failure is to collect these documents during onboarding and leave them sitting in the user account record indefinitely. The compliant pattern is different, and three principles govern it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd070",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd068",
+     "text": "Minimum necessary.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd069",
+     "text": " If verification needed Aadhaar at onboarding to confirm identity, the platform does not need to retain the full Aadhaar image six months later. A masked reference and a verification confirmation record are sufficient and significantly reduce exposure. Platforms that store full documents without a retention policy are carrying risk they do not need to be carrying.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd073",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd071",
+     "text": "Separate storage from the live user record.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd072",
+     "text": " Verification documents should sit in a separately-controlled store with its own access controls and audit logs, not inline in the user profile. This is as much a security move as a compliance move, and it dramatically limits the blast radius of a breach.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd076",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd074",
+     "text": "Deletion on account closure.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd075",
+     "text": " When a user closes their account, verification documents should be deleted in a defined period, not kept indefinitely as \"we might need them.\" Any retention beyond that period requires either a specific legal obligation or fresh consent.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd078",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd077",
+     "text": "Fix 5 · Cross-border data transfer discipline",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd080",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd079",
+     "text": "The DPDP Act regulates transfer of personal data outside India to countries that the central government may restrict by notification. For a B2B sourcing or trade marketplace, cross-border transfer happens in more places than founders typically realise.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd083",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd081",
+     "text": "Cloud infrastructure.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd082",
+     "text": " If any part of your platform's data is processed or stored in a data centre outside India, that is a cross-border transfer. Many Indian marketplaces run on AWS, Google Cloud, or Azure instances configured for cost rather than data residency, and the actual physical location of the data is not always what the founder assumes.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd086",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd084",
+     "text": "Third-party services.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd085",
+     "text": " Analytics tools, email services, chat tools, CRM systems, payment processors, each one may be transferring personal data outside India as part of its normal operation. The platform is responsible for each of these transfers under the Act.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd089",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd087",
+     "text": "International buyers and vendors.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd088",
+     "text": " If a buyer in Dubai or Singapore signs up on your platform, their data is being collected inside India (your systems) and may be shared with vendors elsewhere. These flows need to be mapped and documented.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd091",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd090",
+     "text": "The founder-level fix is a data flow map. One document, maintained by someone named, that lists every system in which personal data is processed, where that system physically holds data, and what controls exist for the transfer. Platforms with this map in place can answer compliance questions in minutes. Platforms without it cannot answer them at all until a weeks-long audit builds the map first.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd093",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd092",
+     "text": "What not to do",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd095",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd094",
+     "text": "Three patterns are common in the Indian marketplace sector right now, and all three are counterproductive.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd098",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd096",
+     "text": "Treating DPDP compliance as a one-time project.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd097",
+     "text": " It is an operating discipline, not a milestone. Platforms that run it as a one-off audit, declare compliance, and move on will fall out of compliance within three to six months as the business changes.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd101",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd099",
+     "text": "Hiring external counsel without an internal owner.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd100",
+     "text": " Counsel can tell you what the law requires. They cannot tell you how your specific platform works. Compliance happens inside the business, with an owner who understands the technical, product and commercial dimensions. External counsel supports that owner; it does not replace them.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd104",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd102",
+     "text": "Panicking founders and freezing feature development.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd103",
+     "text": " The Act is new, it is heavy for marketplaces specifically, and it is a real risk. It is not an emergency, and treating it as one is how platforms burn months of product velocity without actually improving their compliance posture. The fixes above should be sequenced into the operating plan at a pace the business can absorb, not slammed in as a crisis response.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "callout",
+   "_key": "sndpd113",
+   "variant": "key-takeaway",
+   "title": "Talk to MagicWorks about your platform",
+   "body": "MagicWorks advises platform and marketplace founders on strategy, audits and vendor evaluation. Founder-led, with no execution conflict."
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd121",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sndpd115",
+     "_type": "link",
+     "href": "/services/platform-consultation"
+    },
+    {
+     "_key": "sndpd118",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd114",
+     "text": "Explore ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd116",
+     "text": "Platform & Marketplace Consultation",
+     "marks": [
+      "sndpd115"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd117",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd119",
+     "text": "book a discovery call",
+     "marks": [
+      "sndpd118"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd120",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd123",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd122",
+     "text": "Related reading on MagicWorks",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd127",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sndpd124",
+     "_type": "link",
+     "href": "/blog/b2b-sourcing-marketplace-trust-problem"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd125",
+     "text": "The Trust Problem in B2B Sourcing Marketplaces Nobody Talks About",
+     "marks": [
+      "strong",
+      "sndpd124"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd126",
+     "text": " · trilogy piece 1 · buyer-side diagnostic companion to this operational compliance piece.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd131",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sndpd128",
+     "_type": "link",
+     "href": "/blog/b2b-sourcing-marketplace-founders-three-questions-first-vendor-call"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd129",
+     "text": "Three Questions to Answer Before Your First Vendor Call",
+     "marks": [
+      "strong",
+      "sndpd128"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd130",
+     "text": " · trilogy piece 2 · vendor-side operational companion. Best read as the three-part set.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd135",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sndpd132",
+     "_type": "link",
+     "href": "/blog/platform-roadmap-audit-pre-launch-post-launch"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd133",
+     "text": "Pre-Launch or Post-Launch? The One Question That Decides If a Platform Roadmap Audit Will Help You",
+     "marks": [
+      "strong",
+      "sndpd132"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd134",
+     "text": " · upstream framework. If the compliance fixes above surface a wider roadmap question, this is where to look next.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sndpd112",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sndpd110",
+     "text": "Swapnil Ughade",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sndpd111",
+     "text": " is the Founder and Managing Director of MagicWorks IT Solutions Pvt. Ltd., an AI-first digital marketing agency based in Pune. Founded in 2009 and now in its seventeenth year, MagicWorks runs its Platform and Marketplace Consultation practice on a strict no-execution discipline: the firm advises, audits, and evaluates vendors for platform businesses across edtech, B2B sourcing, wellness and D2C, but does not build the platforms it advises on. Swapnil leads the practice personally and has 17+ years of experience across digital marketing, web development and AI consultation.",
+     "marks": []
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "_key": "sndpd105",
+   "question": "Is my marketplace automatically a Significant Data Fiduciary under the DPDP Act?",
+   "answer": "Not automatically. The Act allows the central government to designate specific entities or classes of entities as Significant Data Fiduciaries based on factors including the volume and sensitivity of personal data processed, the risk to the rights of data principals, and the potential impact on sovereignty and integrity. For most early-stage B2B sourcing and trade marketplaces, SDF designation is not immediate, but platforms processing data on tens of thousands of individuals, holding sensitive commercial information, or operating cross-border should plan for the designation as a growth milestone rather than assume they are exempt. Qualified legal counsel can assess your specific exposure."
+  },
+  {
+   "_key": "sndpd106",
+   "question": "When does the DPDP Act actually start being enforced?",
+   "answer": "The Act was passed in 2023, with specific rules and enforcement provisions being notified in phases through late 2026 and into 2027. The pattern founders should plan around is that enforcement is not a single-day event; it is a progressive tightening across the Act's various obligations. Treating \"enforcement date\" as a specific future deadline is risky because different parts of the Act come into force at different times. Treating late 2026 and all of 2027 as the window during which compliance posture matters, and planning accordingly, is the defensible position."
+  },
+  {
+   "_key": "sndpd107",
+   "question": "Do we need a Data Protection Officer right now?",
+   "answer": "Only if designated as a Significant Data Fiduciary, or if your platform processes personal data of children at scale, or if you are otherwise required by the specific rules notified under the Act. For most pre-Series-B marketplaces, a DPO is not immediately required, but the operational discipline of having a named person responsible for data protection, with authority and reporting access to the founder or CEO, is strongly recommended well before formal DPO requirement kicks in. If the platform is growing fast, planning for a DPO appointment within twelve to eighteen months is cheaper than reacting to a designation."
+  },
+  {
+   "_key": "sndpd108",
+   "question": "Can we still use personal data for AI model training?",
+   "answer": "Yes, but only with consent specifically obtained for that purpose. The common pattern of using platform activity data to train AI features without naming \"AI model training\" as a distinct purpose in the consent architecture is non-compliant under the Act, and the remedy may require retraining on compliant data. For marketplaces building AI features into their platform, this is one of the highest-stakes compliance decisions in the whole programme, and getting it wrong is one of the most expensive mistakes to unwind."
+  },
+  {
+   "_key": "sndpd109",
+   "question": "What is the first thing to do if we have been operating for twelve months without any of this in place?",
+   "answer": "Commission a data flow mapping exercise. One document, maintained by one person, listing every system where personal data is processed, where it is stored, how it got there, what consent exists for that use, and where it is being transferred cross-border. This document is the foundation of every subsequent fix, and the exercise itself usually surfaces the two or three highest-risk gaps that should be fixed immediately. The data flow map should be in place within thirty days of starting the compliance work. The other four fixes above are prioritised against what the map reveals."
+  }
+ ]
+}

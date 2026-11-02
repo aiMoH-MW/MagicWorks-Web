@@ -1,0 +1,1095 @@
+{
+ "key": "unit-economics",
+ "id": "insight-swapnil-marketplace-unit-economics-three-numbers-seed-round",
+ "slug": "marketplace-unit-economics-three-numbers-seed-round",
+ "title": "Marketplace Unit Economics: The Three Numbers Every Platform Founder Must Know Before Raising a Seed Round",
+ "seoTitle": "Marketplace Unit Economics: 3 Numbers Before Seed Round",
+ "excerpt": "GMV and take-rate are not unit economics. Three numbers that actually decide the marketplace seed-round conversation for founders preparing in late 2026.",
+ "subtitle": "GMV is a story, take-rate is a hope, and most marketplace founders walk into seed conversations prepared for the wrong questions. Three numbers that actually decide the room, and how to be ready for each.",
+ "publishedAt": "2026-11-19T02:30:00.000Z",
+ "image": "Docs/Blogs/Swapnil/Nov/MagicWorks_Blog_Marketplace_Unit_Economics_Three_Numbers_Seed_Round/MagicWorks_Blog_Marketplace_Unit_Economics_Three_Numbers_Seed_Round.jpg",
+ "imageAlt": "Three sticky notes on a founder's desk, each with a single handwritten number, representing the three marketplace metrics that matter at seed",
+ "tags": [
+  "marketplace unit economics india",
+  "marketplace seed round india",
+  "platform business metrics",
+  "marketplace investor pitch metrics",
+  "marketplace contribution margin",
+  "two-sided marketplace economics",
+  "marketplace cohort retention"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "snuni002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni001",
+     "text": "Every November and December, a specific pattern repeats across the Indian marketplace ecosystem. Founders who have been building for twelve to eighteen months start preparing seed conversations for the January-to-March fundraising window. The decks come out, the metrics tabs get built, the GMV charts get polished. And then, in the first serious investor meeting, the conversation goes somewhere the founder was not prepared for, because the questions are not about the metrics the founder brought to the room.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni005",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni003",
+     "text": "The gap is not about preparation. It is about which numbers the founder treated as the headline, and which ones they treated as a footnote.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni004",
+     "text": " For most pre-seed and seed marketplace rounds in India, the headline numbers founders bring (gross merchandise value, take-rate, user growth) are the ones investors already assume they will see, and spend the least time on. The numbers investors actually evaluate the business against are different, more specific, and genuinely harder to produce honestly.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni007",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni006",
+     "text": "This piece names those three numbers. It is written for the founder preparing for seed conversations now, who wants to walk into the room with the right data instead of the data they already have, and who would rather hear the critique in writing than in a term sheet negotiation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni009",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni008",
+     "text": "Why marketplace unit economics are their own category",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni011",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni010",
+     "text": "Before the three numbers, one framing move. The reason founders arrive at seed conversations with the wrong headline metrics is not that they do not understand their business. It is that the templates they have been given were built for SaaS or D2C, and marketplace unit economics do not actually fit either template.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni015",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni012",
+     "text": "A SaaS business sells a product to one party, prices it on a recurring basis, and the unit economics question is largely about customer acquisition cost against lifetime value against gross margin. A D2C business sells a product to a consumer, prices it on a transaction basis, and the question is largely about contribution per order against repeat purchase rate. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni013",
+     "text": "A marketplace is neither.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni014",
+     "text": " It facilitates a transaction between two parties, takes a slice, and the economics question depends on whether both sides of the market are being served well enough that the transactions keep happening.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni017",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni016",
+     "text": "The investor evaluating a seed marketplace is not asking \"is this product good.\" They are asking three different questions, in sequence, and the three numbers below map directly to each of them.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni019",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni018",
+     "text": "Number 1 · Contribution margin per transaction (not take-rate, not GMV)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni023",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni020",
+     "text": "The first question is: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni021",
+     "text": "when the marketplace facilitates a transaction, does the economics actually work?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni022",
+     "text": " Not at some future scale with assumptions, but today, honestly, on the transactions you actually facilitated this quarter.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni027",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni024",
+     "text": "Founders bring ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni025",
+     "text": "take-rate",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni026",
+     "text": " to this question, because take-rate is easy to compute and sounds like an answer. It is not. A take-rate of 12 percent on a transaction tells the investor nothing about whether the business keeps money after it has paid payment processing, fraud losses, customer support, dispute resolution, platform infrastructure, and the subsidies the marketplace is paying to make the transaction happen at all. For most seed-stage marketplaces, the honest contribution margin per transaction, after all of these, is a fraction of the take-rate, and often negative.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni031",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni028",
+     "text": "The number investors want is ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni029",
+     "text": "contribution margin per transaction",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni030",
+     "text": ", defined specifically: the take-rate the marketplace actually captures, minus every variable cost directly attributable to that transaction. Payment gateway fees. Transaction-level customer support cost. Dispute and refund provisions. Fraud losses. Any discount, cashback or fulfilment subsidy that was offered to make the specific transaction close. In some marketplaces, platform infrastructure cost allocated per transaction, if it is a meaningful fraction.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni032",
+     "text": "The honest version of this number tells the investor whether the business works at the transaction level. Most founders, in their first attempt, compute it incorrectly in the direction of their own optimism.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni033",
+     "text": " Three places to be especially careful:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni037",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni035",
+     "text": "Customer acquisition cost",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni036",
+     "text": " is not a variable cost per transaction. It is a cohort investment. Do not include it in contribution margin, and do not let an investor pressure you into treating it as a transaction cost; that is a different conversation, below.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni038",
+     "text": "Subsidies have to be counted at their actual value",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni039",
+     "text": ", not at the value you hope they are. A 10 percent discount offered to close a transaction costs 10 percent of GMV, not 10 percent of take-rate. This single mistake has made more marketplace unit economics look better than they are than any other.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni043",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni041",
+     "text": "Variable support cost per transaction",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni042",
+     "text": " is often invisible until you measure it. If every transaction generates one customer service touch at a true cost of two hundred rupees, and your take-rate on a two-thousand-rupee transaction is 240 rupees, your contribution margin is 20 rupees, not 240.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni045",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni044",
+     "text": "The investor who sees an honest contribution margin per transaction, even a small or negative one, walks away respecting the founder. The investor who catches a dishonestly inflated version walks away not respecting the founder, and the news travels.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni047",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni046",
+     "text": "Number 2 · Repeat GMV share (the compound growth signal)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni051",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni048",
+     "text": "The second question investors ask, after they have decided the transaction-level economics are honest, is: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni049",
+     "text": "when a user transacts once, do they come back?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni050",
+     "text": " This is the question that separates a marketplace with compounding growth from a marketplace with a leaky-bucket acquisition problem, and it is the question that most founders answer with the wrong metric.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni059",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni052",
+     "text": "The metric that gets presented is ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni053",
+     "text": "total user growth",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni054",
+     "text": " or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni055",
+     "text": "active users",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni056",
+     "text": ". Both are flow metrics, both can be bought with marketing spend, and neither tells the investor what they actually want to know. The metric that answers the question is ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni057",
+     "text": "repeat GMV share",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni058",
+     "text": ": the percentage of this period's GMV generated by users who also transacted in a prior defined period.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni061",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni060",
+     "text": "A simple version: of all the GMV your marketplace generated in October, what percentage came from users who had already transacted at least once in the three months before October? If that number is going up over time, you have compound growth and the acquisition cost is a durable investment. If that number is flat or going down, every new user you acquire is replacing a user you lost, and the marketplace is a leaky bucket.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni062",
+     "text": "For a seed-stage marketplace, the honest version of this number typically starts low (because the user base is small and new) and rises over the first twelve to twenty-four months as cohorts mature. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni063",
+     "text": "The direction matters more than the absolute level at seed.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni064",
+     "text": " An investor who sees a cohort retention curve where each successive cohort is retaining better than the one before it does not need the absolute number to be high; they need to see that the system is learning.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni067",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni066",
+     "text": "Three practical disciplines on this number:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni070",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni068",
+     "text": "Define the \"prior period\" explicitly",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni069",
+     "text": " before computing it, and keep the definition constant across every report. If you quietly change from \"transacted in prior six months\" to \"transacted in prior three months\" to make the current period look better, a serious investor will see it, and will discount everything else in your deck accordingly.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni073",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni071",
+     "text": "Report cohort retention curves, not just the headline percentage.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni072",
+     "text": " The curve shape, how retention decays over months one to twelve for a cohort, is the real signal. The single headline number collapses the shape.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni076",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni074",
+     "text": "Separate transactional repeat from engagement repeat.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni075",
+     "text": " A user who logs in without transacting is engagement, not GMV. Only transactions count for this metric, and the investor who matters will press on this distinction.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni078",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni077",
+     "text": "Number 3 · Liquidity (the two-sided matching evidence)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni081",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni079",
+     "text": "The third question is the one that specifically applies to marketplaces and not to any other kind of business, and it is the one founders are least prepared for because it is the one no SaaS or D2C template has taught them to compute. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni080",
+     "text": "The question is: of the supply you have listed on your marketplace, what percentage actually transacted in a defined recent window?",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni085",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni082",
+     "text": "This is ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni083",
+     "text": "liquidity",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni084",
+     "text": ". For a product marketplace, it is the percentage of SKUs listed that sold at least one unit in the last thirty days. For a services marketplace, it is the percentage of listed providers who closed at least one booking in the last thirty days. For a B2B sourcing marketplace, it is the percentage of listed vendors who received at least one qualified enquiry that converted to a quote. The specific definition varies by category; the structural question is identical.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni088",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni086",
+     "text": "Liquidity is the single best test for whether the business is actually a marketplace or just a listings site.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni087",
+     "text": " A marketplace with high liquidity is one where both sides are being matched; the supply is being discovered, chosen, and transacted. A marketplace with low liquidity has a supply-side problem (the inventory does not match demand), a demand-side problem (the buyers cannot find what they are looking for), or a search-and-matching problem (the two exist but the platform does not surface them to each other).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni090",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni089",
+     "text": "For a seed-stage marketplace, a liquidity below 10 percent is a red flag, between 10 and 25 percent is normal for pre-product-market-fit, and above 30 percent begins to look like a working marketplace. The investor who looks at this number is asking two things at once: whether the business has crossed the threshold of being a marketplace rather than a directory, and whether the founder knows which side of the market is their bottleneck.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni092",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni091",
+     "text": "Two framing moves that work in an investor conversation on this number:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni095",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni093",
+     "text": "Report liquidity separately by category or vertical",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni094",
+     "text": " if your marketplace has distinct categories. A blended liquidity number can hide a mix where one category is working and three are not. A founder who shows the by-category version and names the bottleneck categories explicitly comes across as operating the business, not just reporting on it.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni098",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni096",
+     "text": "Pair the liquidity number with the specific action you are taking on it.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni097",
+     "text": " If liquidity is 14 percent and you have a specific hypothesis about why, with a specific intervention in flight, that is the conversation an investor wants to have. If liquidity is 14 percent and you have no narrative on it, the conversation stops.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni100",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni099",
+     "text": "How to present these three numbers in an investor conversation",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni102",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni101",
+     "text": "The three numbers above are the headline. GMV, take-rate and user count are the context. The order matters.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni106",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni103",
+     "text": "Lead with contribution margin per transaction, honestly computed, and name the methodology before an investor asks. Follow with the cohort retention curve and the trajectory of repeat GMV share across cohorts. Close with liquidity, by category, with the bottleneck named. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni104",
+     "text": "If you walk a seed investor through this sequence in the first fifteen minutes of a meeting, the rest of the conversation shifts from \"convince me this is a real business\" to \"let's talk about scale and the next milestones.\"",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni105",
+     "text": " That shift is the whole point.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni108",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni107",
+     "text": "Three common mistakes to avoid:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni111",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni109",
+     "text": "Leading with GMV.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni110",
+     "text": " GMV is interesting, but it is also easily inflated through subsidies, fake transactions, or counting unmonetised volume. Investors assume this, and start every GMV conversation with suspicion. Starting there puts you on the back foot.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni114",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni112",
+     "text": "Reporting any of the three numbers without a methodology note.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni113",
+     "text": " \"Contribution margin is 8 percent\" is useless. \"Contribution margin, defined as take-rate minus payment processing, fraud, support and subsidies, is 8 percent on an average transaction value of 3,400 rupees, computed on October 2026 transactions\" is a conversation.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni117",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni115",
+     "text": "Omitting the bad news.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni116",
+     "text": " If one of the three numbers is weak, name it, quantify it, and explain what you are doing about it. Investors have heard a dishonest version of every marketplace pitch, and the first signal that this one is different is that the founder volunteered the weakness before being asked.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "callout",
+   "_key": "snuni126",
+   "variant": "key-takeaway",
+   "title": "Talk to MagicWorks about your platform",
+   "body": "MagicWorks advises platform and marketplace founders on strategy, audits and vendor evaluation. Founder-led, with no execution conflict."
+  },
+  {
+   "_type": "block",
+   "_key": "snuni134",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "snuni128",
+     "_type": "link",
+     "href": "/services/platform-consultation"
+    },
+    {
+     "_key": "snuni131",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni127",
+     "text": "Explore ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni129",
+     "text": "Platform & Marketplace Consultation",
+     "marks": [
+      "snuni128"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni130",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "snuni132",
+     "text": "book a discovery call",
+     "marks": [
+      "snuni131"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni133",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni136",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni135",
+     "text": "Related reading on MagicWorks",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "snuni140",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "snuni137",
+     "_type": "link",
+     "href": "/blog/platform-roadmap-audit-pre-launch-post-launch"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni138",
+     "text": "Pre-Launch or Post-Launch? The One Question That Decides If a Platform Roadmap Audit Will Help You",
+     "marks": [
+      "strong",
+      "snuni137"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni139",
+     "text": " · the upstream framework. The founder who can answer the audit question honestly tends to have the three numbers above in better shape too.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni144",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "snuni141",
+     "_type": "link",
+     "href": "/blog/platform-founder-outside-counsel"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni142",
+     "text": "The Platform Founder's Dilemma: When to Bring in Outside Counsel",
+     "marks": [
+      "strong",
+      "snuni141"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni143",
+     "text": " · for founders weighing whether to bring in advisory help during the fundraising cycle, including unit economics stress-testing.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni148",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "snuni145",
+     "_type": "link",
+     "href": "/blog/b2b-sourcing-marketplaces-dpdp-act-platform-founders"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni146",
+     "text": "B2B Sourcing Marketplaces and India's New Data Protection Rules",
+     "marks": [
+      "strong",
+      "snuni145"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni147",
+     "text": " · a compliance-side read that increasingly comes up in investor diligence, especially for marketplaces processing significant personal data.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "snuni125",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "snuni123",
+     "text": "Swapnil Ughade",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "snuni124",
+     "text": " is the Founder and Managing Director of MagicWorks IT Solutions Pvt. Ltd., an AI-first digital marketing agency based in Pune. Founded in 2009 and now in its seventeenth year, MagicWorks runs its Platform and Marketplace Consultation practice on a strict no-execution discipline: the firm advises, audits, and evaluates vendors for platform businesses across edtech, B2B sourcing, wellness and D2C, but does not build the platforms it advises on. Swapnil leads the practice personally and has 17+ years of experience across digital marketing, web development and AI consultation.",
+     "marks": []
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "_key": "snuni118",
+   "question": "What is the single most important marketplace metric for a seed-round pitch?",
+   "answer": "Contribution margin per transaction, honestly computed. GMV and take-rate are easier to present but tell the investor nothing they do not already assume. Contribution margin tells them whether the business works at the unit level today, and whether the founder understands the real cost structure. Investors who have evaluated marketplaces before will go to this number first, often inside the first ten minutes, and founders who do not have it ready at the honest version typically do not get a second meeting."
+  },
+  {
+   "_key": "snuni119",
+   "question": "How is marketplace unit economics different from SaaS unit economics?",
+   "answer": "A SaaS business sells a product to one party on a recurring basis and the economics question is largely CAC against LTV against gross margin. A marketplace facilitates transactions between two parties, takes a slice, and the economics question is whether both sides are being served well enough that transactions keep happening. The specific numbers investors look at are different: contribution margin per transaction instead of gross margin, repeat GMV share instead of net revenue retention, and liquidity instead of expansion revenue. Applying a SaaS template to marketplace economics is one of the most common mistakes founders make in seed preparation."
+  },
+  {
+   "_key": "snuni120",
+   "question": "What is a good contribution margin per transaction for an Indian marketplace at seed?",
+   "answer": "There is no single benchmark across categories, because transaction values and cost structures vary enormously. For most Indian B2C and B2B marketplaces at seed, an honest contribution margin per transaction of between 2 and 8 percent of GMV is defensible, provided the trajectory is improving and the founder can explain the path to a higher number. Negative contribution margins are not disqualifying at seed if the founder can show a credible path to positive within the funding window. What disqualifies the pitch is a positive number that is positive because costs were incorrectly excluded."
+  },
+  {
+   "_key": "snuni121",
+   "question": "How do we compute cohort retention for a marketplace that is less than twelve months old?",
+   "answer": "Report whatever cohorts exist, honestly, even if the oldest cohort is only three or four months old. The investor is not expecting a twelve-month retention curve from a nine-month-old business; they are expecting an honest early curve. The signal in those first three or four months is whether each cohort is retaining better than the previous one. If a monthly cohort pattern is already showing improvement across your three available data points, that is a strong seed-stage signal. The absolute level will come with time; the direction has to be there now."
+  },
+  {
+   "_key": "snuni122",
+   "question": "What liquidity rate is required to be a \"real\" marketplace?",
+   "answer": "Below 10 percent is a red flag that the two sides are not being matched; between 10 and 25 percent is normal for pre-product-market-fit; above 30 percent begins to look like a working marketplace. These bands are rules of thumb, not rules. A luxury marketplace with low volume and high transaction values may operate at lower liquidity and still be a working business. A commodity marketplace with low volumes and low transaction values at low liquidity is almost certainly a directory. What the investor is testing is whether the founder knows which case they are in and can defend it."
+  }
+ ]
+}
