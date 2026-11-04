@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "@/components/landing2/css/web.css";
 import LandingInit from "@/components/landing2/LandingInit";
-import { html } from "@/components/landing2/html/web";
+import { html, faqs } from "@/components/landing2/html/web";
 
 const URL_PATH = "/web-development-agency-pune";
 const TITLE = "Best AI Website Development Company in Pune | MagicWorks";
@@ -21,6 +21,16 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }),
+        }}
+      />
       <div className="lpx lp-web" dangerouslySetInnerHTML={{ __html: html }} />
       <LandingInit page="web" />
     </>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "@/components/landing2/css/seo.css";
 import LandingInit from "@/components/landing2/LandingInit";
-import { html } from "@/components/landing2/html/seo";
+import { html, faqs } from "@/components/landing2/html/seo";
 
 const URL_PATH = "/seo-aeo-agency-pune";
 const TITLE = "Best SEO & AEO Agency in Pune | MagicWorks";
@@ -21,6 +21,16 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }),
+        }}
+      />
       <div className="lpx lp-seo" dangerouslySetInnerHTML={{ __html: html }} />
       <LandingInit page="seo" />
     </>
