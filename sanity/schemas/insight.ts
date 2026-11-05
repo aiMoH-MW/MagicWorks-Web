@@ -142,6 +142,7 @@ export const insight = defineType({
           name: "comparisonTable",
           title: "Comparison Table",
           fields: [
+            defineField({ name: "colLabel", title: "First Column Label (optional, default \"Metric\")", type: "string" }),
             defineField({ name: "colA", title: "Column A Label", type: "string" }),
             defineField({ name: "colB", title: "Column B Label", type: "string" }),
             defineField({

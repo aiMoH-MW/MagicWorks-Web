@@ -1,0 +1,1634 @@
+{
+ "key": "after-diwali",
+ "id": "insight-purva-after-diwali-google-meta-budgets-november",
+ "slug": "after-diwali-google-meta-budgets-november",
+ "title": "After Diwali: What to Do With Your Google and Meta Budgets in November",
+ "seoTitle": "After Diwali: Reset Google and Meta Budgets",
+ "excerpt": "A practical guide for Indian marketers on reading post-Diwali results, protecting learning on Google and Meta, and moving budget in November.",
+ "publishedAt": "2026-11-17T03:30:00.000Z",
+ "image": "Docs/Blogs/Purva/Nov-Dec-2026/Blog-1-After-Diwali-Google-Meta-Budgets-17-Nov-26/Blog-1-After-Diwali-Google-Meta-Budgets-November.jpg",
+ "imageAlt": "A marketing lead reviewing Google Ads and Meta Ads dashboards the morning after Diwali, with campaigns sorted into keep, adjust and redirect columns",
+ "tags": [
+  "post-Diwali ad budget",
+  "Google Ads budget",
+  "Meta Ads",
+  "after Diwali"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "pnaft002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft001",
+     "text": "Imagine opening your Google Ads and Meta dashboards on Monday, 9 November. Diwali was yesterday. Spend is on track, but leads are lower, cost per lead looks different, and a campaign that carried your festive weeks has gone quiet. The first instinct is to cut budgets, pause everything, or ask what broke.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft003",
+     "text": "Nothing broke. The festive peak has ended, and your accounts are showing you what a normal November looks like. That moment is more useful than it feels, because it is the one week of the year when you can see how much of your performance came from the season and how much came from your own marketing.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft005",
+     "text": "This article is a practical guide to using that week well. It covers how to read your numbers fairly, what to change in Google Ads and Meta Ads (and what to leave alone), where to move budget, and a short list of things you can do before the week ends. It is written for marketing heads and founders who run paid campaigns in India and are planning their post-Diwali ad budget, and it needs no new tools.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft007",
+     "text": "Why Your Numbers Look Different This Week",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft009",
+     "text": "Festive weeks are unusual because every advertiser is in the auction at once. Early industry estimates put festive ad spend in India in 2025 up 14 to 15% on the year before, with digital ad costs reaching record highs (Best Media Info, 2025, quoting an estimate from Excellent Publicity). Online retail sales rose 14% year on year in the two weeks before Diwali 2025 (Criteo, via Best Media Info, 2025). When that many advertisers chase the same shoppers, auctions get crowded. One Razorpay Rize guide reports that Meta CPMs rise sharply through Diwali and that Google CPCs can climb 25 to 40% over the same period (Razorpay Rize, 2025). That is a single-source figure, so treat it as directional rather than exact.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft012",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft011",
+     "text": "The useful part is the direction. Costs rise because competition rises, and competition eases once the festival passes. Some of the change you see this week is the auction relaxing, and some is customers moving on from festive buying. Your job is to tell the two apart before you change anything.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft013",
+     "text": "Two points of context. First, India-wide benchmarks vary a lot by industry. A public Meta ad cost tracker shows Indian CPMs for some sectors running well below global averages through 2025, with different seasonal patterns by sector (Superads, December 2024 to December 2025 data). Your own accounts matter more than any benchmark. Second, festive behaviour differs by business. A retailer, a real estate developer, an education institute and an industrial supplier will each feel November differently. The best evidence you have is your own last two Novembers.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft016",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft015",
+     "text": "Read Before You Cut: Three Checks",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft018",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft017",
+     "text": "Most budget mistakes in the weeks after a festival come from reading numbers too quickly. Run these three checks first.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft021",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft019",
+     "text": "1. Compare with the right baseline.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft020",
+     "text": " Do not compare this week with Dhanteras week. Compare it with the weeks before the festive build-up began, and with the same week last year. The Razorpay Rize guide suggests the same approach: build a baseline from the weeks before the season, covering organic sales, direct traffic, branded searches and conversion rates (Razorpay Rize, 2025).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft024",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft022",
+     "text": "2. Allow for conversion lag.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft023",
+     "text": " Many buyers click an ad before Diwali and enquire or buy days later. By default, Meta credits a conversion to an ad if it happens within seven days of a click or one day of a view (Meta Business Help Centre, 2026, as summarised by Coinis). Google’s guidance on Smart Bidding says to evaluate results after one or two conversion cycles, because conversions can still arrive after the click (Google Ads Help, 2026). In practice, festive-week leads can still land in your reports this week. Judge the week of 9 November after the following week closes, not on the day.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft030",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft025",
+     "_type": "link",
+     "href": "/blog/cheapest-lead-most-expensive-customer"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft026",
+     "text": "3. Look at lead quality, not only cost per lead.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft027",
+     "text": " A festive period often brings a higher volume of casual enquiries. If cost per lead looks better or worse than usual, check how many leads your sales team actually spoke to and how many were genuine. We explain why this matters in ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft028",
+     "text": "The Cheapest Lead Can Be Your Most Expensive Customer",
+     "marks": [
+      "pnaft025"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft029",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft032",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft031",
+     "text": "Google Ads: What to Change and What to Leave Alone",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft033",
+     "text": "Google’s Smart Bidding already handles a good share of seasonal swings, which helps in the week after Diwali. Four practical points.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft037",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft035",
+     "text": "Check that any seasonality adjustment has ended.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft036",
+     "text": " Seasonality adjustments tell Smart Bidding to expect a short change in conversion rate. Google recommends them for events of one to seven days and notes they work less well beyond 14 days (Google Ads Help, 2026). If your team set one for the festive sale, confirm its end date has passed. A forgotten adjustment keeps bidding as if the sale is still on.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft038",
+     "text": "Retire festive messages.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft039",
+     "text": " An ad that promises a Diwali offer on 10 November earns a click and then a disappointed visitor. Pause festive ad copy, sitelinks, promotion extensions and landing page banners. Replace them with evergreen messages, or with the next relevant moment for your business, such as the wedding season, year-end purchasing or planning for the next academic year.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft043",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft041",
+     "text": "Revisit budget caps.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft042",
+     "text": " During festive weeks, many campaigns reach their daily budget by noon. After the peak, those same campaigns may have headroom. Check the “limited by budget” status and the impression share lost to budget before you decide whether a campaign needs more or less.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft046",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft044",
+     "text": "Change targets in small steps.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft045",
+     "text": " Google notes that changing a Smart Bidding target does not trigger a learning period or reset what the system has already learned, although you may see some volatility for a conversion cycle or two (Google Ads Help, 2026). That makes target changes a gentler lever than rebuilding campaigns. Move in small steps and give each step a full week.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft051",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft047",
+     "_type": "link",
+     "href": "/blog/campaigns-you-should-have-killed"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft048",
+     "text": "Then open the search terms report. Festive queries such as “diwali offer” or “gift hamper” will have attracted clicks that do not convert in November. Add the irrelevant ones as negative keywords so your budget returns to people with real intent. Our article ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft049",
+     "text": "The Campaigns You Should Have Killed Last Month",
+     "marks": [
+      "pnaft047"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft050",
+     "text": " shows how to read performance by day, device and audience so you can prune with confidence.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft053",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft052",
+     "text": "Meta Ads: Protect the Learning, Refresh the Creative",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft055",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft054",
+     "text": "Meta’s delivery system learns from conversions. An ad set generally needs about 50 optimisation events within seven days of its last significant edit to exit the learning phase, and significant edits such as new creative, audience changes or large budget changes can restart it (Meta Business Help Centre, 2026, as summarised by PPC Land). That shapes how you reset after Diwali.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft058",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft056",
+     "text": "Refresh festive creative, one ad set at a time.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft057",
+     "text": " Festive creatives age quickly. Replace them, but stagger the changes so you do not send every ad set back into learning on the same day.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft061",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft059",
+     "text": "Move budgets in steps.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft060",
+     "text": " If you need to bring spend down after the peak, do it in moderate steps across several days rather than in one large cut.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft064",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft062",
+     "text": "Retarget the festive audience.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft063",
+     "text": " People who visited your site, watched your videos or messaged you in October are warmer than a cold audience. A short, helpful follow-up to this group often costs less than new prospecting. For people who messaged you directly, a personal WhatsApp reply usually works better than another ad.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft067",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft065",
+     "text": "Check frequency.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft066",
+     "text": " After weeks of festive delivery, your warm audiences may have seen your ads many times. Rest them for a few days or change the message.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft069",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft068",
+     "text": "Click-to-WhatsApp ads are worth a look if your sales process runs on conversation. Meta reported click-to-WhatsApp ads growing 60% year on year in its third quarter of 2025 (MediaNews4U, October 2025, citing Meta’s earnings call), and India is WhatsApp’s largest market by users, with over 500 million by most estimates (Ozonetel, 2026, an industry estimate). For businesses where a quick chat moves a buyer faster than a form does, these ads can sit alongside your standard lead ads.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft071",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft070",
+     "text": "A Simple Reset: Keep, Adjust, Redirect",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft073",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft072",
+     "text": "Instead of one big decision, sort every campaign into one of three groups.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "comparisonTable",
+   "_key": "pnaft074",
+   "colLabel": "Group",
+   "colA": "What it looks like",
+   "colB": "What to do",
+   "rows": [
+    {
+     "_key": "pnaft075",
+     "metric": "Keep",
+     "a": "Cost per qualified lead is steady against your pre-festive baseline",
+     "b": "Leave it alone. Review again after seven days."
+    },
+    {
+     "_key": "pnaft076",
+     "metric": "Adjust",
+     "a": "Results dipped, but the dip matches last November, or the festive message is now stale",
+     "b": "Refresh copy and creative, make small bid changes, clean up search terms."
+    },
+    {
+     "_key": "pnaft077",
+     "metric": "Redirect",
+     "a": "Cost per qualified lead stayed high even at the festive peak, or the offer no longer applies",
+     "b": "Move part of the budget to a Keep campaign, to follow-up of festive leads, or to a small test."
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft082",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft078",
+     "_type": "link",
+     "href": "/blog/one-big-bet-vs-many-small-ones"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft079",
+     "text": "This sort follows the thinking in ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft080",
+     "text": "One Big Bet vs Many Small Ones",
+     "marks": [
+      "pnaft078"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft081",
+     "text": ", where we describe a 70-20-10 split: protect what works, scale what shows promise, and keep a small share for testing. After a festival, the protected group is usually your evergreen high-intent campaigns, and the test group is where you try the next seasonal idea.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft084",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft083",
+     "text": "Where to Put the Budget You Free Up",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft086",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft085",
+     "text": "If you redirect some spend, these three places usually give the fastest returns in November.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft092",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft087",
+     "_type": "link",
+     "href": "/blog/leads-youre-losing-to-tracking"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft088",
+     "text": "1. Festive lead follow-up.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft089",
+     "text": " Leads captured in the last two weeks are still warm. A call, a WhatsApp message or a useful email in the first fortnight of November often does more than a new ad. Make sure each lead has an owner and a date. If you suspect gaps in tracking, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft090",
+     "text": "The Leads You’re Losing to Tracking You Can’t See",
+     "marks": [
+      "pnaft087"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft091",
+     "text": " shows a quick check.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft095",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft093",
+     "text": "2. Your evergreen search campaigns.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft094",
+     "text": " People searching for your service in November have a problem to solve right now. These campaigns often run on tight budgets during festive weeks because attention goes to promotions. Give them room.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft101",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft096",
+     "_type": "link",
+     "href": "/blog/website-speed-paid-ad-budget-53-percent-mobile-abandonment"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft097",
+     "text": "3. Your landing pages.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft098",
+     "text": " After a high-traffic period you have fresh data on where visitors leave. A small fix to a form, a headline or a page speed issue makes every rupee of paid traffic work harder. Our article on ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft099",
+     "text": "website speed and paid ad budget",
+     "marks": [
+      "pnaft096"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft100",
+     "text": " explains why speed matters here.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft103",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft102",
+     "text": "If you sell to other businesses, November has its own rhythm. Decision makers return from leave, year-end purchasing and 2027 planning begin, and enquiries often come with longer timelines. In that case, widen your measurement window to match. A two-week view will serve you better than a daily one.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft105",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft104",
+     "text": "Common Slips in the Week After a Festival",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft107",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft106",
+     "text": "None of these is serious, and each one is easy to avoid.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft108",
+     "text": "Cutting every budget at once.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft109",
+     "text": " This removes the data your bidding systems need and makes it hard to see what actually changed.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft113",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft111",
+     "text": "Judging the week in isolation.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft112",
+     "text": " Lag means the true result of festive spending is still arriving.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft116",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft114",
+     "text": "Leaving festive messages live.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft115",
+     "text": " An offer that has ended lowers trust.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft119",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft117",
+     "text": "Overlooking leads already in hand.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft118",
+     "text": " Winning a new lead costs more than converting one you already have.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft122",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft120",
+     "text": "Making many edits in one day.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft121",
+     "text": " If results change, you will not know which edit caused it. Change one thing at a time where you can.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft124",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft123",
+     "text": "For Marketing Heads and Founders: Where to Start This Week",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft127",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft125",
+     "text": "Export last November’s numbers.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft126",
+     "text": " Look at cost per qualified lead, not only cost per lead, for the same weeks.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft130",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft128",
+     "text": "Sort every campaign into Keep, Adjust or Redirect.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft129",
+     "text": " One page is enough.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft133",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft131",
+     "text": "Retire festive ads and banners.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft132",
+     "text": " Check Google Ads, Meta Ads, your website and your email footers.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft136",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft134",
+     "text": "Give every festive lead an owner and a follow-up date.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft135",
+     "text": " Start with the most recent.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft139",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft137",
+     "text": "Set a review date for next week.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft138",
+     "text": " Decide your next budget move then, with a full conversion window behind you.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft141",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft140",
+     "text": "What This Means for Your Business",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft143",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft142",
+     "text": "The week after Diwali is not a slump to get through. It is a clean look at your marketing without the festival’s lift. Read it against the right baseline, allow for lag, protect your learning systems, and move budget towards what is working. Businesses that treat November as a reset, not a retreat, usually enter December and the 2027 planning season with better data and clearer decisions.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "callout",
+   "_key": "pnaft144",
+   "variant": "key-takeaway",
+   "title": "Want a Second Pair of Eyes on Your November Numbers",
+   "body": "MagicWorks runs Google Ads and Meta Ads as part of one full-funnel programme, with weekly and monthly reviews. Book a discovery call. Thirty minutes, no obligation. We will look at your post-Diwali numbers with you and give you honest next steps."
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft158",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft145",
+     "_type": "link",
+     "href": "/services/digital-marketing/google-ads-search-marketing"
+    },
+    {
+     "_key": "pnaft146",
+     "_type": "link",
+     "href": "/services/digital-marketing/meta-ads"
+    },
+    {
+     "_key": "pnaft147",
+     "_type": "link",
+     "href": "/services/digital-marketing/full-funnel-programme"
+    },
+    {
+     "_key": "pnaft148",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft149",
+     "text": "Explore: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft150",
+     "text": "Google Ads & Search Marketing",
+     "marks": [
+      "pnaft145"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft151",
+     "text": ", ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft152",
+     "text": "Meta Ads",
+     "marks": [
+      "pnaft146"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft153",
+     "text": " and the ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft154",
+     "text": "Full-Funnel Digital Marketing programme",
+     "marks": [
+      "pnaft147"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft155",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft156",
+     "text": "book a discovery call",
+     "marks": [
+      "pnaft148"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft157",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft160",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft159",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft166",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft161",
+     "_type": "link",
+     "href": "https://www.vedantu.com/blog/diwali-2026"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft162",
+     "text": "Vedantu, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft163",
+     "text": "Diwali 2026",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft164",
+     "text": " (2026), Diwali on Sunday, 8 November 2026: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft165",
+     "text": "vedantu.com/blog/diwali-2026",
+     "marks": [
+      "pnaft161"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft172",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft167",
+     "_type": "link",
+     "href": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/something-changed-this-festive-season-and-its-redefining-how-india-advertises-10626388"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft168",
+     "text": "Best Media Info, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft169",
+     "text": "Something changed this festive season, and it’s redefining how India advertises",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft170",
+     "text": " (2025), festive ad spend estimate and Criteo’s 14% online retail rise: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft171",
+     "text": "bestmediainfo.com",
+     "marks": [
+      "pnaft167"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft178",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft173",
+     "_type": "link",
+     "href": "https://rizevault.razorpay.com/p/ad-spend-and-cac-survival-guide-for-festive-season"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft174",
+     "text": "Razorpay Rize, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft175",
+     "text": "Ad spend and CAC survival guide for festive season",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft176",
+     "text": " (2025), Meta CPM and Google CPC festive movement (single-source, directional): ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft177",
+     "text": "rizevault.razorpay.com",
+     "marks": [
+      "pnaft173"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft184",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft179",
+     "_type": "link",
+     "href": "https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/india"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft180",
+     "text": "Superads, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft181",
+     "text": "Facebook Ads CPM benchmarks in India",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft182",
+     "text": " (December 2024 to December 2025 data): ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft183",
+     "text": "superads.ai",
+     "marks": [
+      "pnaft179"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft190",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft185",
+     "_type": "link",
+     "href": "https://ppc.land/learning-phase/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft186",
+     "text": "Meta Business Help Centre, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft187",
+     "text": "About the learning phase",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft188",
+     "text": " (accessed November 2026), as summarised by PPC Land: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft189",
+     "text": "ppc.land/learning-phase",
+     "marks": [
+      "pnaft185"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft194",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft191",
+     "_type": "link",
+     "href": "https://coinis.com/how-to/best-way-to-attribution-window-facebook-ads"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft192",
+     "text": "Meta Business Help Centre, attribution settings (accessed November 2026), default 7-day click and 1-day view, as summarised by Coinis: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft193",
+     "text": "coinis.com",
+     "marks": [
+      "pnaft191"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft200",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft195",
+     "_type": "link",
+     "href": "https://support.google.com/google-ads/answer/9352512"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft196",
+     "text": "Google Ads Help, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft197",
+     "text": "Create a seasonality adjustment",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft198",
+     "text": " (accessed November 2026): ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft199",
+     "text": "support.google.com",
+     "marks": [
+      "pnaft195"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft206",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft201",
+     "_type": "link",
+     "href": "https://support.google.com/google-ads/answer/10970825"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft202",
+     "text": "Google Ads Help, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft203",
+     "text": "Setting smarter search bids",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft204",
+     "text": " (accessed November 2026), conversion delay and target changes: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft205",
+     "text": "support.google.com",
+     "marks": [
+      "pnaft201"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft212",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft207",
+     "_type": "link",
+     "href": "https://www.medianews4u.com/?p=2478702"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft208",
+     "text": "MediaNews4U, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft209",
+     "text": "Meta’s Messaging Bet Pays Off: Click-to-WhatsApp Ads Jump 60% YoY",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft210",
+     "text": " (30 October 2025), citing Meta’s Q3 2025 earnings call: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft211",
+     "text": "medianews4u.com",
+     "marks": [
+      "pnaft207"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnaft218",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnaft213",
+     "_type": "link",
+     "href": "https://ozonetel.com/whatsapp-for-marketing/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnaft214",
+     "text": "Ozonetel, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft215",
+     "text": "WhatsApp for Marketing",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft216",
+     "text": " (2026), India WhatsApp user estimate (industry estimate): ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnaft217",
+     "text": "ozonetel.com",
+     "marks": [
+      "pnaft213"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "pnaft219",
+   "question": "Should I reduce my Google and Meta ad budgets after Diwali?",
+   "answer": "Not automatically. Compare results with your pre-festive baseline and with last November first. If cost per qualified lead is steady, keep the budget. If it has risen, make moderate changes in steps and give each change a full week, so you protect what your bidding systems have already learned."
+  },
+  {
+   "_key": "pnaft220",
+   "question": "How long should I wait before judging post-Diwali performance?",
+   "answer": "At least one full conversion window. Meta credits conversions within seven days of a click by default, and Google advises judging results after one or two conversion cycles. For most businesses that means reading the week of 9 November properly only after the following week closes."
+  },
+  {
+   "_key": "pnaft221",
+   "question": "Will changing my Meta ad budget reset the learning phase?",
+   "answer": "Large budget changes can. Meta treats significant edits, such as new creative, audience changes and large budget changes, as reasons to restart learning. Smaller, staggered changes protect delivery better, and it helps to edit one ad set at a time."
+  },
+  {
+   "_key": "pnaft222",
+   "question": "Is it a good idea to keep festive ads running in November?",
+   "answer": "Only if the offer is still valid. Once a festive offer ends, replace the copy, extensions and landing page banners with evergreen messages or the next relevant seasonal moment, so visitors find what the ad promised."
+  }
+ ]
+}

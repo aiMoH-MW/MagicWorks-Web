@@ -264,7 +264,7 @@ const articleComponents: PortableTextComponents = {
           <table className="w-full min-w-[520px] border-collapse text-[14px]">
             <thead>
               <tr style={{ background: "linear-gradient(90deg,#2A1B5C,#3D2880)" }}>
-                <th className="text-left px-5 py-4 text-[12px] font-bold uppercase tracking-[0.1em] text-white/70 w-[34%]">Metric</th>
+                <th className="text-left px-5 py-4 text-[12px] font-bold uppercase tracking-[0.1em] text-white/70 w-[34%]">{value.colLabel || "Metric"}</th>
                 <th className="text-left px-5 py-4 text-[12px] font-bold uppercase tracking-[0.1em] text-[#FFD580] w-[33%]">{value.colA || "Option A"}</th>
                 <th className="text-left px-5 py-4 text-[12px] font-bold uppercase tracking-[0.1em] text-[#A8F5B0] w-[33%]">{value.colB || "Option B"}</th>
               </tr>

@@ -1,0 +1,1570 @@
+{
+ "key": "budget-2027",
+ "id": "insight-purva-2027-digital-marketing-budget-indian-b2b",
+ "slug": "2027-digital-marketing-budget-indian-b2b",
+ "title": "The 2027 Digital Marketing Budget: Where Indian B2B Should Actually Increase Spend",
+ "seoTitle": "2027 Digital Marketing Budget for Indian B2B",
+ "excerpt": "Where should Indian B2B companies increase spend in 2027? Five areas, a simple budget method and the questions your CFO will ask.",
+ "publishedAt": "2026-12-01T03:30:00.000Z",
+ "image": "Docs/Blogs/Purva/Nov-Dec-2026/Blog-3-2027-Digital-Marketing-Budget-Indian-B2B-1-Dec-24/Blog-3-2027-Digital-Marketing-Budget-Indian-B2B.jpg",
+ "imageAlt": "A CFO and marketing head reviewing a 2027 budget sheet with three areas of increase highlighted",
+ "tags": [
+  "2027 digital marketing budget",
+  "B2B marketing budget India",
+  "marketing budget allocation",
+  "Indian B2B"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "pnbud002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud001",
+     "text": "Picture the budget meeting. Your CFO opens the 2027 sheet and asks a fair question: “Marketing wants more next year. What exactly are we increasing, and what will we get for it?” The usual answer is “ten per cent across the board”, and it rarely satisfies anyone, because it does not say what changes.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud003",
+     "text": "There is a better answer, and it starts with a useful fact: the strongest budgets are not the biggest ones. They are the ones that name two or three places to spend more, give a reason for each, and set a way to check that it worked. That kind of budget is easier for a CFO to approve and easier for a marketing team to deliver.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud005",
+     "text": "This article is written for CFOs, founders and marketing heads in Indian B2B companies who are finalising calendar-year 2027 plans in November and December. It looks at what the latest market data says, five places where an increase can pay for itself, and a simple method to build your 2027 digital marketing budget and your wider B2B marketing budget without guesswork. The same method also gives you a clean way to approach marketing budget allocation across channels.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud007",
+     "text": "The Market You Are Budgeting Into",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud009",
+     "text": "Start with the size and direction of the market. WPP Media’s midyear forecast, published in June 2026, expects India’s total advertising revenue to reach about ₹2 trillion in 2026, growing 8.8%, and to return to double-digit growth from 2027 onwards (WPP Media, This Year Next Year India Midyear 2026). Within that, social and other digital advertising is forecast to reach about US$8.3 billion in 2026, up 13.2%, while television declines 6.8% (WPP Media, 2026, via MediaNews4U). India’s “intelligence” advertising category, which includes AI-enabled search and related formats, is forecast to pass US$2.5 billion in 2026, growing 9% (WPP Media, 2026, via MediaNews4U).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud012",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud011",
+     "text": "Two things follow, and the second is an inference rather than a forecast. First, the growth is in digital, and your competitors are planning accordingly. Second, as more advertisers move into the same channels, competition for the same buyers is likely to rise, so a plan that depends on cheaper clicks next year is a risky one. A plan that depends on better conversion, better follow-up and better visibility is on firmer ground.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud013",
+     "text": "Now look at how large companies are budgeting. Gartner’s 2026 CMO Spend Survey, run between January and March 2026, found marketing budgets effectively flat at 7.8% of company revenue, up from 7.7% in 2025 (Gartner, May 2026). One caution: the survey covered 401 marketing leaders in North America, the United Kingdom and Europe, with most respondents at companies earning over US$1 billion (Gartner, June 2026). It is not an Indian mid-market benchmark, so use it for direction, not as a target.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud016",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud015",
+     "text": "The direction is still useful. When budgets are flat, an increase in one place has to be earned by a decision somewhere else. That is a healthy discipline, and it is the reason a clear budget logic matters more than a bigger number.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud018",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud017",
+     "text": "What Large Marketing Teams Are Changing",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud020",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud019",
+     "text": "Gartner’s follow-up findings, released in June 2026, show where leading teams are moving money (Gartner, June 2026):",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud023",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud021",
+     "text": "Digital now makes up more than two-thirds of total media investment in 2026,",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud022",
+     "text": " up 18% since 2024.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud026",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud024",
+     "text": "Awareness and conversion account for 62.6% of media spend,",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud025",
+     "text": " a rise of over 10% since 2024, while spending on customer loyalty and retention fell 29% over the same period, to under 15% of media spend.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud029",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud027",
+     "text": "The most AI-mature marketing teams do the opposite on retention.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud028",
+     "text": " They put a larger share into loyalty and retention and a smaller share into digital channels, which Gartner reads as a sign that less mature teams may be over-investing in what is easiest to measure and automate.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud032",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud030",
+     "text": "People are taking a larger share.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud031",
+     "text": " Labour rose from 21.9% to 24.5% of the marketing budget between 2025 and 2026, and 70% of CMOs say their processes are not yet mature enough to scale AI.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud033",
+     "text": "Gartner’s analyst summed up the point well: optimisation is not the same as strategy. For you, the lesson is practical. Spending more on the channels that are simplest to track is tempting, and it is worth balancing with spending on the parts of the journey that are harder to track but build long-term value.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud036",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud035",
+     "text": "Five Places Where an Increase Can Pay for Itself",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud038",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud037",
+     "text": "The five areas below are not a ranking, and you do not need to fund all of them. Pick the two or three where your own data shows the biggest gap.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud040",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud039",
+     "text": "1. Measurement and tracking",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud045",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud041",
+     "_type": "link",
+     "href": "/blog/leads-youre-losing-to-tracking"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud042",
+     "text": "Before you add money to any channel, check that you can see what the existing money does. If a share of your leads arrive without a source, or your CRM and ad platforms disagree, every future decision rests on partial information. A modest increase here, covering tracking set-up, a clean CRM field for lead source, and one monthly report that links spend to qualified leads and pipeline, makes every other budget line easier to defend. Our article ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud043",
+     "text": "The Leads You’re Losing to Tracking You Can’t See",
+     "marks": [
+      "pnbud041"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud044",
+     "text": " describes a quick check you can run this month.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud047",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud046",
+     "text": "2. Search and answer-engine visibility",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud049",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud048",
+     "text": "Buyers increasingly get answers before they click. A Pew Research Center study of 900 U.S. adults found that users clicked a traditional search result in 8% of visits when a Google AI summary appeared, compared with 15% when none did, and clicked a link inside the summary in 1% of visits (Pew Research Center, 2025, U.S. data). That is a United States study from 2025, so the exact numbers may differ in India, but the direction is worth planning around: being cited inside the answer is becoming as important as ranking below it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud060",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud050",
+     "_type": "link",
+     "href": "/blog/google-ai-mode-india-advertisers-2026"
+    },
+    {
+     "_key": "pnbud051",
+     "_type": "link",
+     "href": "/blog/why-some-brands-get-quoted-by-chatgpt"
+    },
+    {
+     "_key": "pnbud052",
+     "_type": "link",
+     "href": "/services/digital-marketing/seo-aeo"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud053",
+     "text": "For B2B, this argues for budget towards clear service pages, expert content that answers real buyer questions, and the kind of structure that AI assistants can read and cite. Our guides on ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud054",
+     "text": "AI Overviews and AI Max in India",
+     "marks": [
+      "pnbud050"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud055",
+     "text": " and ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud056",
+     "text": "why some brands get quoted by ChatGPT",
+     "marks": [
+      "pnbud051"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud057",
+     "text": " are good starting points, and our ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud058",
+     "text": "SEO and AEO service",
+     "marks": [
+      "pnbud052"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud059",
+     "text": " covers the work itself.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud062",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud061",
+     "text": "3. Follow-up, nurture and retention",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud067",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud063",
+     "_type": "link",
+     "href": "/services/digital-marketing/email-marketing"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud064",
+     "text": "This is the area Gartner’s data suggests many teams are under-funding. In B2B, buying cycles are long, and most enquiries are not ready on day one. A modest increase in email, WhatsApp and sales follow-up, with clear owners and timing, helps you win more from leads you have already paid for. It also supports existing clients, whose renewals and referrals are among the most affordable growth you will find. See our ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud065",
+     "text": "Email Marketing service",
+     "marks": [
+      "pnbud063"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud066",
+     "text": " for how this can be set up.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud069",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud068",
+     "text": "4. Proof and trust assets",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud077",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud070",
+     "_type": "link",
+     "href": "/blog/how-trust-is-built-before-the-first-sales-call"
+    },
+    {
+     "_key": "pnbud071",
+     "_type": "link",
+     "href": "/blog/founder-led-content-ai-search-asset"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud072",
+     "text": "B2B buyers form opinions before they speak to you. Case studies, whitepapers, short explainer videos and founder-led content do their work quietly, long before an enquiry arrives. We covered why in ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud073",
+     "text": "How Trust Is Built Long Before the First Sales Call",
+     "marks": [
+      "pnbud070"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud074",
+     "text": " and ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud075",
+     "text": "Founder-Led Content Is Becoming a Business Asset",
+     "marks": [
+      "pnbud071"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud076",
+     "text": ". These assets are reusable: a good case study works in a proposal, on LinkedIn, in an email and in an AI-cited answer. That reuse makes them an efficient place to add budget.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud079",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud078",
+     "text": "5. People, skills and process",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud084",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud080",
+     "_type": "link",
+     "href": "/blog/ai-investment-framework-indian-ceos-marketing-sales-2026"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud081",
+     "text": "Gartner found that lack of internal AI expertise and talent is the top barrier to AI-driven efficiency, cited by 38% of CMOs, and that labour’s share of budgets is rising (Gartner, June 2026). A tool is only as good as the person using it. Budget for training, for a clear process, and for the time your team needs to review what the tools produce. For many Indian B2B teams, a small training and operations line will deliver more than another software subscription. Our ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud082",
+     "text": "AI Investment Framework for Indian CEOs",
+     "marks": [
+      "pnbud080"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud083",
+     "text": " can help you decide where AI spend makes sense.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud086",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud085",
+     "text": "Where to Hold Back, Gently",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud094",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud087",
+     "_type": "link",
+     "href": "/blog/campaigns-you-should-have-killed"
+    },
+    {
+     "_key": "pnbud088",
+     "_type": "link",
+     "href": "/blog/cheapest-lead-most-expensive-customer"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud089",
+     "text": "A good budget also says where spend will stay steady. Hold increases in any paid campaign that has not shown a clear link to qualified leads. Before you add money there, check cost per qualified lead, not only cost per lead, and look for campaigns that have been quietly under-performing. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud090",
+     "text": "The Campaigns You Should Have Killed Last Month",
+     "marks": [
+      "pnbud087"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud091",
+     "text": " shows how to find them, and ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud092",
+     "text": "The Cheapest Lead Can Be Your Most Expensive Customer",
+     "marks": [
+      "pnbud088"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud093",
+     "text": " explains why the cheapest lead is not always the best one. Money released from these campaigns is the easiest funding for the five areas above.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud096",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud095",
+     "text": "A Simple Way to Build the 2027 Budget",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud098",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud097",
+     "text": "You do not need a complicated model. This four-step method works for most mid-sized Indian B2B teams.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud101",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud099",
+     "text": "Step 1: Start from 2026 actuals.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud100",
+     "text": " For each channel, list spend, qualified leads, cost per qualified lead and, where you can, pipeline and closed revenue. If you cannot fill a column, that is itself your first budget item (see measurement above).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud107",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud102",
+     "_type": "link",
+     "href": "/blog/one-big-bet-vs-many-small-ones"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud103",
+     "text": "Step 2: Apply a protect, scale, test split.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud104",
+     "text": " In ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud105",
+     "text": "One Big Bet vs Many Small Ones",
+     "marks": [
+      "pnbud102"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud106",
+     "text": ", we describe a 70-20-10 split for a Google Ads budget: 70% protects what already works, 20% scales what shows promise, and 10% tests new ideas. The same logic extends to a full-year plan. It is a starting structure, not a benchmark, so adjust it to your risk appetite.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud108",
+     "text": "Step 3: Choose two or three increases and write one sentence of reason for each.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud109",
+     "text": " For example: “We are increasing follow-up spend because 40% of our leads in 2026 never received a second contact.” (That sentence is a template, so use your own number.) A reason tied to your own data is far more persuasive than an industry average.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud113",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud111",
+     "text": "Step 4: Release the second half on evidence.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud112",
+     "text": " Commit to the first half of the year, and agree in advance what result would release the second half. This gives your CFO comfort and gives your team a clear target.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud115",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud114",
+     "text": "Questions Your CFO Will Ask, and What to Bring",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud118",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud116",
+     "text": "What are we increasing?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud117",
+     "text": ". What to bring: Two or three named areas, each with a one-sentence reason from your 2026 data.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud121",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud119",
+     "text": "How will we know it worked?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud120",
+     "text": ". What to bring: One measure per area, such as cost per qualified lead, share of leads followed up within two days, or branded search growth, with a baseline.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud124",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud122",
+     "text": "What are we reducing to pay for it?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud123",
+     "text": ". What to bring: The campaigns or activities you reviewed and are moving money away from.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud127",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud125",
+     "text": "What if it does not work?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud126",
+     "text": ". What to bring: A review date and a rule, for example a quarterly check before releasing further spend.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud130",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud128",
+     "text": "Is this a one-year or multi-year effort?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud129",
+     "text": ". What to bring: A note on which items compound, such as content and visibility, and which are quick, such as follow-up.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud132",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud131",
+     "text": "A Timeline for November and December",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud135",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud133",
+     "text": "First two weeks of November:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud134",
+     "text": " Pull 2026 actuals by channel and confirm your tracking. Mark the gaps.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud138",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud136",
+     "text": "Last two weeks of November:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud137",
+     "text": " Run your campaign review. List what to keep, scale, reduce and test.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud141",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud139",
+     "text": "First half of December:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud140",
+     "text": " Draft two or three increases with reasons and measures. Share with your CFO for early questions.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud144",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud142",
+     "text": "Second half of December:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud143",
+     "text": " Lock the first-half budget and agree on the evidence needed to release the second half.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud147",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud145",
+     "text": "January to March:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud146",
+     "text": " Run, measure and hold a short review at the end of the quarter.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud149",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud148",
+     "text": "For Marketing Heads and Founders: Where to Start This Week",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud152",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud150",
+     "text": "Export 2026 spend and qualified leads by channel.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud151",
+     "text": " One sheet is enough.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud155",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud153",
+     "text": "Mark every channel where you cannot connect spend to a qualified lead.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud154",
+     "text": " These are your measurement gaps.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud158",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud156",
+     "text": "Identify two campaigns to review or reduce.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud157",
+     "text": " They fund your increases.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud160",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud159",
+     "text": "Choose your two or three increases and write one sentence of reason for each.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud163",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud161",
+     "text": "Book a 30-minute conversation with your CFO.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud162",
+     "text": " Share the draft early, and ask what evidence they will need.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud165",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud164",
+     "text": "What This Means for Your Business",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud167",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud166",
+     "text": "India’s ad market is forecast to grow faster in 2027, and large marketing teams are rebalancing towards digital and, among the most mature, back towards retention. For an Indian B2B company, the opportunity is not to spend the most. It is to spend with a clear reason: fix measurement, earn visibility where buyers now look, follow up on the leads you already have, build proof that works while you sleep, and develop the people who run it all. A budget built that way is easier to approve, easier to defend and easier to improve through the year.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "callout",
+   "_key": "pnbud168",
+   "variant": "key-takeaway",
+   "title": "Want Help Shaping Your 2027 Budget",
+   "body": "MagicWorks runs Google Ads, SEO and AEO, Meta Ads, email and reporting as one full-funnel programme. Book a discovery call. Thirty minutes, no obligation. We will look at your current numbers and give you honest next steps."
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud179",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud169",
+     "_type": "link",
+     "href": "/services/digital-marketing/full-funnel-programme"
+    },
+    {
+     "_key": "pnbud170",
+     "_type": "link",
+     "href": "/services/digital-marketing/seo-aeo"
+    },
+    {
+     "_key": "pnbud171",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud172",
+     "text": "Explore: the ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud173",
+     "text": "Full-Funnel Digital Marketing programme",
+     "marks": [
+      "pnbud169"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud174",
+     "text": " and ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud175",
+     "text": "SEO / AEO service",
+     "marks": [
+      "pnbud170"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud176",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud177",
+     "text": "book a discovery call",
+     "marks": [
+      "pnbud171"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud178",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud181",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud180",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud187",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud182",
+     "_type": "link",
+     "href": "https://www.wppmedia.com/news/this-year-next-year-india-midyear-2026"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud183",
+     "text": "WPP Media, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud184",
+     "text": "This Year Next Year: India Midyear 2026",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud185",
+     "text": " (16 June 2026), India ad revenue forecast and return to double-digit growth from 2027: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud186",
+     "text": "wppmedia.com",
+     "marks": [
+      "pnbud182"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud193",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud188",
+     "_type": "link",
+     "href": "https://www.medianews4u.com/?p=2508386"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud189",
+     "text": "MediaNews4U, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud190",
+     "text": "India’s Ad Market to Cross ₹2 Trillion in 2026 Despite Energy and Inflation Pressures: WPP Media",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud191",
+     "text": " (16 June 2026), digital, television and intelligence category forecasts: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud192",
+     "text": "medianews4u.com",
+     "marks": [
+      "pnbud188"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud199",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud194",
+     "_type": "link",
+     "href": "https://gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud195",
+     "text": "Gartner, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud196",
+     "text": "2026 CMO Spend Survey finds CMOs allocate 15.3% of marketing budgets to AI",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud197",
+     "text": " (11 May 2026), budgets at 7.8% of revenue: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud198",
+     "text": "gartner.com",
+     "marks": [
+      "pnbud194"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud205",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud200",
+     "_type": "link",
+     "href": "https://www.businesswire.com/news/home/20260608855793/en/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud201",
+     "text": "Gartner, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud202",
+     "text": "Marketing Survey Finds Awareness and Conversion Account for 62.6% of Total Media Spend",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud203",
+     "text": " (8 June 2026), via Business Wire, including survey sample description: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud204",
+     "text": "businesswire.com",
+     "marks": [
+      "pnbud200"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnbud211",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnbud206",
+     "_type": "link",
+     "href": "https://ppc.land/ai-search-summaries-reduce-link-clicks-for-google-users/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnbud207",
+     "text": "Pew Research Center, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud208",
+     "text": "Google users are less likely to click on links when an AI summary appears in the results",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud209",
+     "text": " (22 July 2025), U.S. data from March 2025, as reported by PPC Land: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnbud210",
+     "text": "ppc.land",
+     "marks": [
+      "pnbud206"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "pnbud212",
+   "question": "How much should an Indian B2B company increase its digital marketing budget in 2027?",
+   "answer": "There is no single right percentage. Gartner’s 2026 survey found large companies in North America, the UK and Europe spending 7.8% of revenue on marketing, but that is not an Indian mid-market benchmark. A better approach is to name two or three areas to increase, give each a reason from your own 2026 data, and agree a measure for each."
+  },
+  {
+   "_key": "pnbud213",
+   "question": "Where should B2B marketing budgets increase first?",
+   "answer": "Start with measurement, so you can see what your spend produces. Then consider search and answer-engine visibility, follow-up and nurture, proof assets such as case studies, and the skills your team needs. Pick the areas where your own data shows the biggest gap."
+  },
+  {
+   "_key": "pnbud214",
+   "question": "When should we finalise our 2027 marketing budget?",
+   "answer": "Most teams work through November and December: review 2026 actuals in early November, draft increases in late November, share with finance in early December, and lock the first-half budget before the year ends. Agree in advance what evidence will release the second half."
+  },
+  {
+   "_key": "pnbud215",
+   "question": "Is it better to increase paid media or content and SEO?",
+   "answer": "It depends on your data. If paid campaigns show a clear link to qualified leads, they can justify more budget. Content and search visibility compound over time and matter more as AI-generated answers reduce clicks, so many teams add to both, funded by reducing under-performing campaigns."
+  }
+ ]
+}

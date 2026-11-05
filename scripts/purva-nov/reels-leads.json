@@ -1,0 +1,1766 @@
+{
+ "key": "reels-leads",
+ "id": "insight-purva-reels-views-few-enquiries-short-video-lead-gap",
+ "slug": "reels-views-few-enquiries-short-video-lead-gap",
+ "title": "Why Your Reels Get Views but Few Enquiries, and How to Close the Short-Video-to-Lead Gap",
+ "seoTitle": "Reels Get Views, Few Enquiries? Close the Gap",
+ "excerpt": "Why Reels and Shorts earn views but few enquiries, and a six-step way to turn short video into real conversations for your business.",
+ "publishedAt": "2026-11-24T03:30:00.000Z",
+ "image": "Docs/Blogs/Purva/Nov-Dec-2026/Blog-2-Reels-Views-Few-Enquiries-Short-Video-Lead-Gap-24-Nov-26/Blog-2-Reels-Views-Few-Enquiries-Short-Video-Lead-Gap.jpg",
+ "imageAlt": "A phone showing a Reel with a large view count beside a short enquiry list, illustrating the gap between views and leads",
+ "tags": [
+  "short video lead generation",
+  "Instagram Reels enquiries",
+  "Reels not generating leads",
+  "short-video-to-lead gap"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "pnree002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree001",
+     "text": "Imagine a Reel your team is proud of. It runs for 28 seconds, opens with a strong hook, and reaches 60,000 views in a week. Likes are healthy, and a few people leave comments. Then you open the enquiry sheet for the same week and find two names, one of them a friend of the team. (These numbers are illustrative, but the pattern is one many marketing heads will recognise.)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree003",
+     "text": "If that sounds familiar, you are not doing short video wrong. You are doing what the platform rewards, and the platform rewards something slightly different from what your sales team needs. The gap between views and enquiries is a design gap, and design gaps can be closed.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree005",
+     "text": "This article explains why views and enquiries behave so differently, where the leak usually sits, and a six-step approach you can start this week. It is written for marketing heads and founders who post Reels or YouTube Shorts and want those videos to support short video lead generation, meaning real conversations with real buyers.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree007",
+     "text": "What a “View” Actually Counts",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree009",
+     "text": "In April 2025, Instagram replaced impressions and plays with a single metric called views, across Reels, Stories, photos, carousels and Live (Brandwatch Help Centre, 2025). A view counts every time your content is shown or played, including repeat views by the same person. Instagram head Adam Mosseri has explained that views differ from reach, because one person can view the same content several times, while reach counts unique people (AlternativeTo, 2024, reporting Mosseri’s announcement). Brandwatch also noted that engagement rates may look lower after the change, because views are typically higher than impressions (Brandwatch Help Centre, 2025).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree012",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree011",
+     "text": "So a view is a count of showings. It is not a count of people, and it is certainly not a count of buyers. That is useful to know, because it changes how you read the headline number on a Reel.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree013",
+     "text": "It also helps to know how the industry measures video. In Wyzowl’s 2026 survey, 67% of video marketers said they measure ROI through view counts, 63% through engagement such as likes and shares, 52% through leads or clicks, and 32% through bottom-line sales (Wyzowl, 2026, as reported by Teleprompter and Pitchavatar). In other words, the number most teams watch most closely sits furthest from revenue. That is good news in disguise: if you measure closer to the money, you will already be ahead of most.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree016",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree015",
+     "text": "What Instagram Is Trying to Reward",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree018",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree017",
+     "text": "In January 2025, Mosseri named the three signals that matter most for ranking: watch time, likes and sends. He suggested creators look at average watch time, likes per reach and sends per reach in their insights, and noted that likes count slightly more for people who already follow you, while sends count slightly more for reaching new people (Social Media Today, 2025, quoting Mosseri).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree020",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree019",
+     "text": "Look at that list again. Watch time, likes and sends all describe how a viewer feels about a video. None describes whether a viewer needs your service. The system is very good at finding people who will watch, enjoy and share. A Reel that entertains a wide audience will usually collect viewers from many cities, age groups and industries, and only a small share of them may ever be your buyers.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree022",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree021",
+     "text": "This is why a Reel can be genuinely good and still produce no enquiries. It did the job it was given: it earned attention. Turning attention into an enquiry is a second job, and it needs its own design.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree024",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree023",
+     "text": "Five Places the Gap Opens",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree026",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree025",
+     "text": "In most short-video programmes that have strong views but few enquiries, the leak sits in one of these five places. Each is fixable.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree029",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree027",
+     "text": "1. The audience is entertained but not in the market.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree028",
+     "text": " The Reel is built to be liked by anyone. Your buyers, who are a small slice of that audience, see nothing that tells them it is for them.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree032",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree030",
+     "text": "2. There is no next step.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree031",
+     "text": " The Reel ends with a logo or a “follow for more”. A viewer who is curious has nothing to do next, so they scroll on.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree035",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree033",
+     "text": "3. The path is long.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree034",
+     "text": " A typical route runs from the Reel to your profile, to the bio link, to your website, to a form. Each step loses people. Bio link click rates for most accounts are commonly quoted in the low single digits, around 1 to 3% of profile visitors (Hopp, 2025, aggregator data, so directional). Even a keen viewer may not make it through four steps.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree038",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree036",
+     "text": "4. The reply is slow.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree037",
+     "text": " Some viewers do message you. If the answer arrives the next day, or never, the interest cools and the enquiry is lost without anyone noticing.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree044",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree039",
+     "_type": "link",
+     "href": "/blog/leads-youre-losing-to-tracking"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree040",
+     "text": "5. The path is invisible.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree041",
+     "text": " Enquiries arrive with no source attached, so the Reel gets no credit and the programme looks weaker than it is. Our article ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree042",
+     "text": "The Leads You’re Losing to Tracking You Can’t See",
+     "marks": [
+      "pnree039"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree043",
+     "text": " describes how common this is.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree046",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree045",
+     "text": "Six Steps to Close the Gap",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree048",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree047",
+     "text": "Step 1: Decide what a good Reel means before you post it",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree050",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree049",
+     "text": "A Reel can have several jobs. Pick one per Reel and judge it by the right number.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree053",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree051",
+     "text": "Attention",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree052",
+     "text": ". Metric to watch: Average watch time. Where to find it: Instagram Insights. What a weak number suggests: The first three seconds do not promise enough.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree056",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree054",
+     "text": "Sharing",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree055",
+     "text": ". Metric to watch: Sends per reach. Where to find it: Instagram Insights. What a weak number suggests: The idea is interesting but not useful enough to pass on.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree059",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree057",
+     "text": "Interest",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree058",
+     "text": ". Metric to watch: Profile visits and link or button taps. Where to find it: Instagram Insights. What a weak number suggests: The Reel gives no reason to learn more.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree062",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree060",
+     "text": "Intent",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree061",
+     "text": ". Metric to watch: WhatsApp chats or DMs started. Where to find it: Your inbox or WhatsApp Business. What a weak number suggests: The next step is unclear or hard to find.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree063",
+     "text": "Result",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree064",
+     "text": ". Metric to watch: Qualified enquiries. Where to find it: Your CRM or enquiry sheet. What a weak number suggests: The wrong audience, or slow follow-up.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree067",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree066",
+     "text": "Reading the table from top to bottom shows you where viewers leave, which tells you what to fix.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree069",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree068",
+     "text": "Step 2: Build each Reel around one buyer question",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree071",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree070",
+     "text": "Entertainment Reels attract everyone. Buyer-question Reels attract people who have that exact question. Here is the difference for an interior design studio in Pune.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree074",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree072",
+     "text": "Weak:",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree073",
+     "text": " “A day at our studio. Meet the team and see what we do!”",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree077",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree075",
+     "text": "Strong:",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree076",
+     "text": " “What decides the price of a 2BHK interior in Pune? Three things, in 30 seconds.”",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree079",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree078",
+     "text": "The second Reel will usually get fewer views and more of the right ones. Collect your questions from your sales team and your WhatsApp inbox. Every question a buyer asks before they enquire is a Reel waiting to be made.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree081",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree080",
+     "text": "Step 3: Give one clear next step, spoken and on screen",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree083",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree082",
+     "text": "Choose a single action and say it aloud near the end, then show it as text. “Send us a message on WhatsApp for the checklist” works better than three options. A keyword prompt such as “Comment CHECKLIST and we will send it” also gives you a signal that a viewer is interested, and it opens a conversation you can continue in a message.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree085",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree084",
+     "text": "Step 4: Shorten the path",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree087",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree086",
+     "text": "Every step between the Reel and a conversation costs you people. Where you can, replace a long route with a short one.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree090",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree088",
+     "text": "Make your profile a contact point, not a poster.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree089",
+     "text": " Add the WhatsApp or call button, a clear one-line description of who you help, and a pinned Reel that explains your service.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree093",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree091",
+     "text": "Use messaging.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree092",
+     "text": " India is WhatsApp’s largest market, with over 500 million users by most estimates (Ozonetel, 2026, industry estimate), and Meta reported click-to-WhatsApp ads growing 60% year on year in its third quarter of 2025 (MediaNews4U, October 2025, citing Meta’s earnings call). A viewer who can start a chat in one tap is far more likely to ask their question than one who has to find a form.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree099",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree094",
+     "_type": "link",
+     "href": "/services/digital-marketing/meta-ads"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree095",
+     "text": "Boost your best Reels to the right people.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree096",
+     "text": " If a Reel earns strong watch time and sends, put a small budget behind it with a “Send message” button or an instant form, targeted to your buyer profile. This also solves the first leak, because paid targeting shows the Reel to people more likely to be in the market. Our ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree097",
+     "text": "Meta Ads service",
+     "marks": [
+      "pnree094"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree098",
+     "text": " runs this kind of Reel-to-conversation setup.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree101",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree100",
+     "text": "Step 5: Reply while the interest is warm",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree106",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree102",
+     "_type": "link",
+     "href": "/blog/ai-lead-qualification-b2b-india-sales-heads-2026"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree103",
+     "text": "Decide in advance who answers messages and how quickly. A same-day reply during working hours is a sensible internal target. Prepare two or three short qualifying questions, such as what the person needs and by when, so that your first reply starts a useful conversation. If your team is small, a simple rule of “first reply within one working hour” is easier to keep than a long policy. For a deeper look at qualifying enquiries before they reach sales, see ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree104",
+     "text": "AI Lead Qualification for B2B India",
+     "marks": [
+      "pnree102"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree105",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree108",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree107",
+     "text": "Step 6: Track the path",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree109",
+     "text": "You cannot improve what you cannot see. Three small habits make the path visible.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree113",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree111",
+     "text": "Use a tagged link or a dedicated WhatsApp number",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree112",
+     "text": " for each campaign, so enquiries carry a source.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree116",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree114",
+     "text": "Ask one question in the first message:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree115",
+     "text": " “How did you find us?” Record the answer in your CRM or sheet.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree119",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree117",
+     "text": "Review weekly,",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree118",
+     "text": " counting qualified enquiries by source, not only total enquiries.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree121",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree120",
+     "text": "Short Video Has a Job, and It Is Not Always the Last Click",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree123",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree122",
+     "text": "It helps to set the right expectation. In Wyzowl’s 2026 survey, 82% of video marketers said video has given them a good ROI (Wyzowl, 2026, as reported by Clickminded). HubSpot’s 2026 State of Marketing found short-form video was named the highest-ROI content format by 49% of marketers, ahead of long-form video at 29% (HubSpot, 2026, as reported by SocialPilot). These figures reflect marketers’ own views of their results, so they show sentiment rather than proof, but they point the same way.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree125",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree124",
+     "text": "For considered purchases, which describes most B2B and many local service decisions, short video often does early work. It builds familiarity, so that a later search, ad or call feels easier. That means a Reel may not be the last click, and still be part of the reason a buyer picked you.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree130",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree126",
+     "_type": "link",
+     "href": "/blog/corporate-video-for-b2b-what-gets-watched"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree127",
+     "text": "It also means you can read its impact beyond direct enquiries. Branded searches that rise after a good Reel, enquiries that mention a video, and warmer replies from people who say they have “been following you” are all signs the programme is working. If you also run longer videos, our article on ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree128",
+     "text": "what actually gets watched in B2B corporate video",
+     "marks": [
+      "pnree126"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree129",
+     "text": " explains how short and long formats can work together, including why the 30 seconds to 2 minutes range is the one most marketers rate as effective (Wyzowl, 2026).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree132",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree131",
+     "text": "A 90-Day Test You Can Run",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree134",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree133",
+     "text": "If you are deciding whether to keep investing in short video, a clear test gives you an answer from your own data.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree137",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree135",
+     "text": "Weeks 1 and 2: set the baseline.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree136",
+     "text": " Fix your profile contact options, add the WhatsApp link, pin a Reel that explains your service, and agree who replies to messages. Record your current number of qualified enquiries from social.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree140",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree138",
+     "text": "Weeks 3 to 8: publish with a purpose.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree139",
+     "text": " Post two buyer-question Reels a week, each with one next step. Log watch time, sends, profile visits, chats started and qualified enquiries.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree143",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree141",
+     "text": "Weeks 9 to 12: add a small paid push.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree142",
+     "text": " Boost your two or three strongest Reels with a message button. Compare your cost per qualified enquiry, including the cost of making the video, with your cost per qualified enquiry from Google Ads.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree148",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree144",
+     "_type": "link",
+     "href": "/blog/cheapest-lead-most-expensive-customer"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree145",
+     "text": "The decision rule is simple. If cost per qualified enquiry sits within a range you would accept next to your other channels, or if branded searches and warm conversations are rising, continue. If not, you now know which stage is weak, and you can fix that stage rather than abandon the format. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree146",
+     "text": "The Cheapest Lead Can Be Your Most Expensive Customer",
+     "marks": [
+      "pnree144"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree147",
+     "text": " explains why qualified enquiries, not total enquiries, should be your comparison.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree150",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree149",
+     "text": "For Marketing Heads and Founders: Where to Start This Week",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree153",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree151",
+     "text": "Open your last ten Reels.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree152",
+     "text": " For each one, note average watch time, sends per reach, profile visits and enquiries. You will quickly see which stage loses people.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree156",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree154",
+     "text": "Add one next step to every Reel you post from now on.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree155",
+     "text": " Say it aloud and show it on screen.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree159",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree157",
+     "text": "Check your profile.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree158",
+     "text": " A contact button, a WhatsApp link and a pinned explainer take under an hour.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree162",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree160",
+     "text": "Name an owner for messages,",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree161",
+     "text": " and agree a first-reply target.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree165",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree163",
+     "text": "Start asking “How did you find us?”",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree164",
+     "text": " Record every answer for a month.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree167",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree166",
+     "text": "What This Means for Your Business",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree169",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree168",
+     "text": "Views tell you your content is reaching people. Enquiries tell you it is reaching the right people and giving them an easy way to start a conversation. The two numbers will always differ, and the work lies in the space between them: a clear buyer question, one next step, a short path and a quick reply. Teams that design for that space tend to find their existing Reels were already doing more than they could see.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "callout",
+   "_key": "pnree170",
+   "variant": "key-takeaway",
+   "title": "Want Your Reels to Start Real Conversations",
+   "body": "MagicWorks sets up Reel-to-conversation journeys on Meta, with tracking that shows which videos bring qualified enquiries, and runs recurring video production for brands that want a steady cadence. Book a discovery call. Thirty minutes, no obligation. We will look at what you are posting today and give you honest next steps."
+  },
+  {
+   "_type": "block",
+   "_key": "pnree181",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree171",
+     "_type": "link",
+     "href": "/services/digital-marketing/meta-ads"
+    },
+    {
+     "_key": "pnree172",
+     "_type": "link",
+     "href": "/services/brand-research-publishing/video-retainer"
+    },
+    {
+     "_key": "pnree173",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree174",
+     "text": "Explore: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree175",
+     "text": "Meta Ads",
+     "marks": [
+      "pnree171"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree176",
+     "text": " and the ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree177",
+     "text": "Video Retainer service",
+     "marks": [
+      "pnree172"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree178",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree179",
+     "text": "book a discovery call",
+     "marks": [
+      "pnree173"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree180",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree183",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree182",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnree189",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree184",
+     "_type": "link",
+     "href": "https://social-media-management-help.brandwatch.com/en/articles/12767947"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree185",
+     "text": "Brandwatch Help Centre, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree186",
+     "text": "Deprecation of Instagram Impressions, Plays, and Video Views",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree187",
+     "text": " (2025): ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree188",
+     "text": "brandwatch.com",
+     "marks": [
+      "pnree184"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree195",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree190",
+     "_type": "link",
+     "href": "https://alternativeto.net/news/2024/8/instagram-shifts-to-views-as-primary-metric-for-content-performance-across-all-formats"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree191",
+     "text": "AlternativeTo, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree192",
+     "text": "Instagram shifts to Views as primary metric for content performance across all formats",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree193",
+     "text": " (August 2024), reporting Adam Mosseri’s announcement: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree194",
+     "text": "alternativeto.net",
+     "marks": [
+      "pnree190"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree201",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree196",
+     "_type": "link",
+     "href": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree197",
+     "text": "Social Media Today, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree198",
+     "text": "Instagram shares algorithm insights",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree199",
+     "text": " (January 2025), quoting Adam Mosseri: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree200",
+     "text": "socialmediatoday.com",
+     "marks": [
+      "pnree196"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree213",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree202",
+     "_type": "link",
+     "href": "https://www.teleprompter.com/blog/video-marketing-statistics"
+    },
+    {
+     "_key": "pnree203",
+     "_type": "link",
+     "href": "https://pitchavatar.com/interesting-statistics-about-video-content/"
+    },
+    {
+     "_key": "pnree204",
+     "_type": "link",
+     "href": "https://www.clickminded.com/video-marketing-statistics/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree205",
+     "text": "Wyzowl, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree206",
+     "text": "State of Video Marketing 2026",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree207",
+     "text": " (2026), as reported by ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree208",
+     "text": "Teleprompter",
+     "marks": [
+      "pnree202"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree209",
+     "text": ", ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree210",
+     "text": "Pitchavatar",
+     "marks": [
+      "pnree203"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree211",
+     "text": " and ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree212",
+     "text": "Clickminded",
+     "marks": [
+      "pnree204"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree219",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree214",
+     "_type": "link",
+     "href": "https://www.socialpilot.co/blog/video-marketing-statistic"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree215",
+     "text": "HubSpot, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree216",
+     "text": "State of Marketing 2026",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree217",
+     "text": " (2026), short-form video ROI ranking, as reported by SocialPilot: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree218",
+     "text": "socialpilot.co",
+     "marks": [
+      "pnree214"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree225",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree220",
+     "_type": "link",
+     "href": "https://www.hopp.co/post/understanding-ctr-and-clicks-on-your-link-in-bio"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree221",
+     "text": "Hopp, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree222",
+     "text": "Understanding CTR and clicks on your link in bio",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree223",
+     "text": " (2025), bio link click-through range (aggregator data, directional): ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree224",
+     "text": "hopp.co",
+     "marks": [
+      "pnree220"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree231",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree226",
+     "_type": "link",
+     "href": "https://ozonetel.com/whatsapp-for-marketing/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree227",
+     "text": "Ozonetel, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree228",
+     "text": "WhatsApp for Marketing",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree229",
+     "text": " (2026), India WhatsApp user estimate (industry estimate): ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree230",
+     "text": "ozonetel.com",
+     "marks": [
+      "pnree226"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnree237",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnree232",
+     "_type": "link",
+     "href": "https://www.medianews4u.com/?p=2478702"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnree233",
+     "text": "MediaNews4U, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree234",
+     "text": "Meta’s Messaging Bet Pays Off: Click-to-WhatsApp Ads Jump 60% YoY",
+     "marks": [
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnree235",
+     "text": " (30 October 2025), citing Meta’s Q3 2025 earnings call: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnree236",
+     "text": "medianews4u.com",
+     "marks": [
+      "pnree232"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "pnree238",
+   "question": "Why do my Reels get views but no enquiries?",
+   "answer": "Views count every showing of your Reel, including repeats, and Instagram ranks content on watch time, likes and sends rather than buying intent. A Reel can earn wide attention while giving buyers no clear next step. Building each Reel around a buyer question, adding one call to action and shortening the path to a chat usually closes the gap."
+  },
+  {
+   "_key": "pnree239",
+   "question": "Are Instagram Reels good for lead generation in B2B?",
+   "answer": "They can be, usually as part of a longer journey. Short video builds familiarity and trust early, and the enquiry often arrives later through search, a message or a call. Measure assisted signals such as branded searches and enquiries that mention a video, alongside direct enquiries."
+  },
+  {
+   "_key": "pnree240",
+   "question": "What is a good call to action for a Reel?",
+   "answer": "One that is specific and easy. “Send us a message on WhatsApp for the checklist” or “Comment CHECKLIST and we will send it” both give a viewer a single, low-effort step. Avoid offering several options in the same Reel."
+  },
+  {
+   "_key": "pnree241",
+   "question": "How long should I run a short-video test before deciding?",
+   "answer": "Around 90 days gives you time to set a baseline, publish consistently and add a small paid push. Compare cost per qualified enquiry, including production cost, with your other channels, and review weekly."
+  }
+ ]
+}
