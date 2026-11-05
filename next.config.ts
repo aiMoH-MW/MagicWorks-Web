@@ -14,6 +14,11 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
+        // Downloadable resources (PDF/XLSX) should not appear as search results (SEO audit 2026-11-05)
+        source: "/downloads/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
+      {
         // Apply security headers to all routes
         source: "/(.*)",
         headers: [
@@ -58,6 +63,20 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // ── SEO audit 2026-11-05: legacy/broken URLs reported as 404 in Search Console ──
+      // Broken internal service links found in blog/author content
+      { source: "/services/search-answer-engine-optimisation", destination: "/services/digital-marketing/seo-aeo", permanent: true },
+      { source: "/services/predictive-marketing-analytics", destination: "/services/ai-consultation", permanent: true },
+      { source: "/services/ai-consultation/literacy-workshop", destination: "/services/ai-consultation/workshop", permanent: true },
+      // Old WordPress-era URLs (sample from GSC "Not found (404)"; add the rest once Purva's full map is ready)
+      { source: "/tag/:path*", destination: "/blog", permanent: true },
+      { source: "/email-marketing", destination: "/services/digital-marketing/email-marketing", permanent: true },
+      { source: "/ppc-marketing-company", destination: "/services/digital-marketing/google-ads-search-marketing", permanent: true },
+      { source: "/ppc", destination: "/services/digital-marketing/google-ads-search-marketing", permanent: true },
+      { source: "/magic-for-startups", destination: "/services", permanent: true },
+      { source: "/mwits/terms-and-conditions", destination: "/terms", permanent: true },
+      { source: "/mwits/mobile-marketing", destination: "/services/digital-marketing", permanent: true },
+      { source: "/mwits/:path*", destination: "/services", permanent: true },
       // /insights/{article-slug} → /blog/{slug} (301 — /blog is now canonical for articles)
       // Excludes /insights/whitepapers and /insights/reports which stay where they are
       {

@@ -4,47 +4,31 @@ import { useEffect } from "react";
 const GTM_ID = "GTM-W75DJC";
 
 /**
- * Defers GTM loading until the first user interaction (or 5 seconds,
- * whichever comes first). This eliminates ~1500ms of Total Blocking Time
- * caused by GTM firing FB Pixel, Clarity, and Google Ads tags on main thread
- * before the user has done anything.
+ * Loads Google Tag Manager as soon as the page has hydrated.
  *
- * The consent dataLayer state set by the beforeInteractive consent script
- * is preserved because dataLayer is pre-initialized — GTM processes the
- * queued consent events when it loads.
+ * History: this used to wait for the first interaction or 5 seconds to save
+ * Total Blocking Time. That meant visitors who left within 5 seconds without
+ * scrolling were never tracked (GA4 showed 74 organic sessions vs 205 Search
+ * Console clicks, Nov 2026 review). Measurement accuracy now wins: GTM loads
+ * on mount, equivalent to next/script strategy="afterInteractive".
+ *
+ * The consent defaults set by the beforeInteractive script in app/layout.tsx
+ * are already in dataLayer, so GTM still starts with the visitor's consent state.
  */
 export default function LazyGTM() {
   useEffect(() => {
-    let fired = false;
+    type W = typeof window & { dataLayer: object[]; __mwGtmLoaded?: boolean };
+    const w = window as W;
+    if (w.__mwGtmLoaded) return;
+    w.__mwGtmLoaded = true;
 
-    function loadGTM() {
-      if (fired) return;
-      fired = true;
-      EVENTS.forEach((ev) => window.removeEventListener(ev, loadGTM));
-      clearTimeout(timer);
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
 
-      type W = typeof window & { dataLayer: object[] };
-      const w = window as W;
-      w.dataLayer = w.dataLayer || [];
-      w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-
-      const s = document.createElement("script");
-      s.async = true;
-      s.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
-      document.head.appendChild(s);
-    }
-
-    const EVENTS = ["scroll", "click", "keydown", "touchstart", "mousemove"] as const;
-    // Fallback: load after 5s for users who bounce without interacting
-    const timer = setTimeout(loadGTM, 5000);
-    EVENTS.forEach((ev) =>
-      window.addEventListener(ev, loadGTM, { once: true, passive: true })
-    );
-
-    return () => {
-      clearTimeout(timer);
-      EVENTS.forEach((ev) => window.removeEventListener(ev, loadGTM));
-    };
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+    document.head.appendChild(s);
   }, []);
 
   return null;

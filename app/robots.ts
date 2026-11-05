@@ -11,6 +11,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/studio", "/api"],
       },
     ],
-    sitemap: [`${BASE}/sitemap.xml`, `${BASE}/llms.txt`],
+    // llms.txt is not a sitemap (Google flagged it as invalid); it is still served at /llms.txt
+    sitemap: `${BASE}/sitemap.xml`,
   };
 }

@@ -55,6 +55,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
   { url: `${base}/insights/reports/ai-native-website-spec-sheet`,                changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/ai-readiness-playbook`,                       changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/manufacturers-growth-playbook`,               changeFrequency: "monthly", priority: 0.8 },
+  { url: `${base}/insights/reports/commission-tier-performance-marketing-playbook`, changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/platform-strategy-checklist`,                 changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/whitepapers/ai-automation-readiness-indian-smes`,     changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/whitepapers/performance-marketing-roi`,               changeFrequency: "monthly", priority: 0.8 },
@@ -68,8 +69,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
   { url: `${base}/group/magicflow-ai`,                                           changeFrequency: "monthly", priority: 0.6 },
   { url: `${base}/group/magic-pipeline`,                                         changeFrequency: "monthly", priority: 0.6 },
   { url: `${base}/group/magicworks-host`,                                        changeFrequency: "monthly", priority: 0.6 },
-  { url: `${base}/privacy`,                                                      changeFrequency: "yearly",  priority: 0.3 },
-  { url: `${base}/terms`,                                                        changeFrequency: "yearly",  priority: 0.3 },
+  // /privacy and /terms are noindex, so they are deliberately not listed here (SEO audit 2026-11-05)
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -127,13 +127,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
   );
 
-  // Static routes have no per-page CMS date — stamp with build time so Google
-  // still receives a lastmod signal (better than none) for freshness.
-  const buildTime = new Date();
-  const staticRoutesWithDate: MetadataRoute.Sitemap = staticRoutes.map((r) => ({
-    ...r,
-    lastModified: buildTime,
-  }));
+  // Static routes have no per-page CMS date. They used to be stamped with the build time,
+  // which told Google that 66 pages changed on every deploy (SEO audit 2026-11-05).
+  // A false lastmod is worse than none, so static routes now carry no lastmod.
+  const staticRoutesWithDate: MetadataRoute.Sitemap = staticRoutes;
 
   return [
     ...staticRoutesWithDate,

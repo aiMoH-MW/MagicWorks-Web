@@ -22,42 +22,9 @@ const contactSchema = {
   about: { "@id": "https://magicworksitsolutions.com/#organization" },
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "ProfessionalService"],
-  "@id": "https://magicworksitsolutions.com/#organization",
-  name: "MagicWorks IT Solutions Pvt. Ltd.",
-  url: "https://magicworksitsolutions.com",
-  telephone: "+91 97645 66644",
-  email: "hello@magicworksitsolutions.com",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Office 201, Vasant Bahawa, Bavdhan",
-    addressLocality: "Pune",
-    addressRegion: "Maharashtra",
-    postalCode: "411021",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 18.5195,
-    longitude: 73.7898,
-  },
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    opens: "09:30",
-    closes: "18:30",
-  },
-  areaServed: [
-    { "@type": "City", name: "Pune" },
-    { "@type": "City", name: "Mumbai" },
-    { "@type": "City", name: "Bangalore" },
-    { "@type": "City", name: "Hyderabad" },
-    { "@type": "State", name: "Maharashtra" },
-    { "@type": "Country", name: "India" },
-  ],
-};
+// The LocalBusiness / Organization node (#organization) is defined once, site-wide, in
+// app/layout.tsx. /contact used to redefine the same @id with a different type, email and
+// areaServed, which gave Google conflicting entity data (SEO audit 2026-11-05).
 
 const contactFaq = [
   { q: "How quickly do you respond to enquiries?", a: "A team member will reach out within one working day to schedule a discovery call." },
@@ -88,7 +55,6 @@ export default function ContactPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 

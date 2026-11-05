@@ -51,7 +51,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!article) return { title: "Article not found" };
 
   return {
-    title: article.seoTitle ?? article.title,
+    // Skip the " · MagicWorks" suffix when it would push the title past ~60 characters
+    // (74 titles were over 65 in the 2026-11-05 SEO audit).
+    title: (article.seoTitle ?? article.title).length > 47
+      ? { absolute: article.seoTitle ?? article.title }
+      : (article.seoTitle ?? article.title),
     description: article.excerpt ? (article.excerpt.length > 155 ? article.excerpt.slice(0, 152) + '...' : article.excerpt) : undefined,
     alternates: { canonical: `/blog/${slug}` },
     keywords: article.tags ?? [],

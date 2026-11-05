@@ -8,13 +8,23 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
+/** Meta descriptions should be ~140-155 characters; author bios run 365-812 (SEO audit 2026-11-05). */
+function shortDescription(bio: string | undefined | null, name: string): string {
+  const fallback = `Articles and insights by ${name} at MagicWorks IT Solutions.`;
+  if (!bio) return fallback;
+  const clean = bio.replace(/\s+/g, " ").trim();
+  if (clean.length <= 155) return clean;
+  const cut = clean.slice(0, 152);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.]$/, "") + "...";
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const author = await getTeamMemberBySlug(slug);
   if (!author) return { title: "Author not found" };
   return {
     title: `${author.name} · Author`,
-    description: author.bio ?? `Articles and insights by ${author.name} at MagicWorks IT Solutions.`,
+    description: shortDescription(author.bio, author.name),
     alternates: { canonical: `/authors/${slug}` },
   };
 }
@@ -26,8 +36,28 @@ export default async function AuthorPage({ params }: Props) {
 
   const articles = await getInsightsByAuthor(author.name);
 
+  const pageUrl = `https://magicworksitsolutions.com/authors/${slug}`;
+  // ProfilePage + Person, with the same @id BlogPosting authors already point to (#person).
+  const profileSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: pageUrl,
+    mainEntity: {
+      "@type": "Person",
+      "@id": `${pageUrl}#person`,
+      name: author.name,
+      url: pageUrl,
+      ...(author.role ? { jobTitle: author.role } : {}),
+      ...(author.bio ? { description: author.bio } : {}),
+      ...(author.photo ? { image: author.photo } : {}),
+      ...(author.linkedin ? { sameAs: [author.linkedin] } : {}),
+      worksFor: { "@id": "https://magicworksitsolutions.com/#organization" },
+    },
+  };
+
   return (
     <main className="bg-[#F7F3EA] min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }} />
       {/* Hero */}
       <section className="bg-[#2A1B5C] pt-20 pb-16">
         <div className="max-w-[900px] mx-auto px-8 flex flex-col sm:flex-row gap-8 items-center sm:items-start">
