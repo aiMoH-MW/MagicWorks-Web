@@ -14,10 +14,10 @@
  ],
  "imageAlt": "A shopkeeper counting the day’s cash at closing time while a busy market street blurs past outside.",
  "infographicAlt": "Infographic: the three layers of every dashboard (reach, intent, revenue), six swaps from easy metrics to useful ones, the four tiles page one needs, and a real account where page-one keywords were seen in only 0.35 percent of searches.",
- "chartAlt": "Bar chart: seven keywords ranked on page one in July 2026, yet the site appeared in under 1 percent of monthly searches for each, from 0.01 to 0.93 percent.",
+ "chartAlt": "Bar chart: seven of the eleven page-one keywords in July 2026, those with over 10,000 monthly searches that held page one for two weeks or more. The site appeared in under 1 percent of monthly searches for each, from 0.01 to 0.93 percent.",
  "folder": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_08_What-the-Dashboard-Hides/08_What-the-Dashboard-Hides",
  "download": {
-  "label": "Metrics-that-matter reference sheet",
+  "label": "Download the metrics-that-matter reference sheet",
   "href": "/downloads/metrics-that-matter-reference-sheet.pdf"
  },
  "body": [
@@ -295,7 +295,7 @@
    "_type": "image",
    "_key": "p08_039",
    "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_08_What-the-Dashboard-Hides/08_What-the-Dashboard-Hides/images/c1_rank_vs_visibility.png",
-   "alt": "Bar chart: seven keywords ranked on page one in July 2026, yet the site appeared in under 1 percent of monthly searches for each, from 0.01 to 0.93 percent."
+   "alt": "Bar chart: seven of the eleven page-one keywords in July 2026, those with over 10,000 monthly searches that held page one for two weeks or more. The site appeared in under 1 percent of monthly searches for each, from 0.01 to 0.93 percent."
   },
   {
    "_type": "block",
@@ -766,7 +766,7 @@
   {
    "_type": "image",
    "_key": "p08_104",
-   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_08_What-the-Dashboard-Hides/08_What-the-Dashboard-Hides/images/mw-what-the-dashboard-hides-infographic.jpg",
+   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_08_What-the-Dashboard-Hides/08_What-the-Dashboard-Hides/images/feature.jpg",
    "alt": "Infographic: the three layers of every dashboard (reach, intent, revenue), six swaps from easy metrics to useful ones, the four tiles page one needs, and a real account where page-one keywords were seen in only 0.35 percent of searches."
   },
   {
@@ -1205,8 +1205,8 @@
   {
    "_type": "callout",
    "_key": "p08_162",
-   "title": "Free download: Metrics-that-matter reference sheet",
-   "body": "A one-page map of which metrics belong in reach, intent, and revenue, and what to track instead of each easy number. Free to download, no sign-up.",
+   "title": "Download the metrics-that-matter reference sheet",
+   "body": ". A one-page map of which metrics belong in reach, intent, and revenue, and what to track instead of each easy number.",
    "variant": "info"
   },
   {
@@ -1230,7 +1230,7 @@
     {
      "_type": "span",
      "_key": "p08_166",
-     "text": "Metrics-that-matter reference sheet",
+     "text": "Download the metrics-that-matter reference sheet",
      "marks": [
       "p08_163",
       "strong"

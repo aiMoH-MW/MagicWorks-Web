@@ -17,7 +17,7 @@
  "chartAlt": "Line chart of monthly users from March to August 2026: direct traffic spiked to 2,299 in June, four times organic search, before organic overtook it by August.",
  "folder": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_10_Attribution_Is_a_Story_You_Tell_Yourself/10_Attribution-Is-a-Story-You-Tell-Yourself",
  "download": {
-  "label": "Attribution-reading guide",
+  "label": "Download the attribution-reading guide",
   "href": "/downloads/attribution-reading-guide.pdf"
  },
  "body": [
@@ -536,7 +536,7 @@
   {
    "_type": "image",
    "_key": "p10_072",
-   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_10_Attribution_Is_a_Story_You_Tell_Yourself/10_Attribution-Is-a-Story-You-Tell-Yourself/images/mw-ga4-attribution-infographic.jpg",
+   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_10_Attribution_Is_a_Story_You_Tell_Yourself/10_Attribution-Is-a-Story-You-Tell-Yourself/images/feature.jpg",
    "alt": "Infographic of one customer journey from a hoarding to a form fill, how attribution models assign credit, what no model can see, a real account where direct traffic was four times organic, and five habits for reading attribution."
   },
   {
@@ -1020,8 +1020,8 @@
   {
    "_type": "callout",
    "_key": "p10_136",
-   "title": "Free download: Attribution-reading guide",
-   "body": "A one-page guide to GA4’s three models, the five reading habits, and the checks to run before you move budget on an attribution report. Free to download, no sign-up.",
+   "title": "Download the attribution-reading guide",
+   "body": ". A one-page guide to GA4’s three models, the five reading habits, and the checks to run before you move budget on an attribution report.",
    "variant": "info"
   },
   {
@@ -1045,7 +1045,7 @@
     {
      "_type": "span",
      "_key": "p10_140",
-     "text": "Attribution-reading guide",
+     "text": "Download the attribution-reading guide",
      "marks": [
       "p10_137",
       "strong"

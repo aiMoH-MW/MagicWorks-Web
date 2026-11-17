@@ -17,7 +17,7 @@
  "chartAlt": "",
  "folder": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_11_The-Sunday-Problem/11_The-Sunday-Problem",
  "download": {
-  "label": "Dayparting analysis template",
+  "label": "Download the dayparting analysis template",
   "href": "/downloads/dayparting-analysis-template.xlsx"
  },
  "body": [
@@ -693,7 +693,7 @@
   {
    "_type": "image",
    "_key": "p11_091",
-   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_11_The-Sunday-Problem/11_The-Sunday-Problem/images/mw-sunday-problem-infographic.jpg",
+   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_11_The-Sunday-Problem/11_The-Sunday-Problem/images/feature.jpg",
    "alt": "Infographic on the Sunday problem: ads that run while the business is closed lose leads, how scheduling works with and without Smart Bidding, and how to fix it by matching the ad schedule to business hours."
   },
   {
@@ -1290,8 +1290,8 @@
   {
    "_type": "callout",
    "_key": "p11_171",
-   "title": "Free download: Dayparting analysis template",
-   "body": "A ready spreadsheet template to split your Google Ads data by day and hour, compare cost per lead and conversion rate, and spot the patterns that repeat. Free to download, no sign-up.",
+   "title": "Download the dayparting analysis template",
+   "body": ". A ready spreadsheet template to split your Google Ads data by day and hour, compare cost per lead and conversion rate, and spot the patterns that repeat.",
    "variant": "info"
   },
   {
@@ -1315,7 +1315,7 @@
     {
      "_type": "span",
      "_key": "p11_175",
-     "text": "Dayparting analysis template",
+     "text": "Download the dayparting analysis template",
      "marks": [
       "p11_172",
       "strong"
@@ -1327,7 +1327,7 @@
    "_type": "callout",
    "_key": "p11_176",
    "title": "Know which days are costing you?",
-   "body": "Our optimization sprint reads your account by day, hour, device, and audience, and turns the patterns into a short list of changes.",
+   "body": "Our optimisation sprint reads your account by day, hour, device, and audience, and turns the patterns into a short list of changes.",
    "variant": "stat"
   },
   {
@@ -1345,7 +1345,7 @@
     {
      "_type": "span",
      "_key": "p11_179",
-     "text": "→ Talk to us about an optimization sprint",
+     "text": "→ Talk to us about an optimisation sprint",
      "marks": [
       "p11_177",
       "strong"

@@ -17,7 +17,7 @@
  "chartAlt": "Two bar charts: awareness campaigns spent about 4.5 lakh rupees for 16.5 crore impressions and zero tracked leads, while Google Ads produced 385 leads and Meta lead ads produced 264.",
  "folder": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_09_Vanity-vs-Value/09_Vanity-vs-Value",
  "download": {
-  "label": "Vanity-metric audit checklist",
+  "label": "Download the vanity-metric audit checklist",
   "href": "/downloads/vanity-metric-audit-checklist.pdf"
  },
  "body": [
@@ -830,7 +830,7 @@
   {
    "_type": "image",
    "_key": "p09_109",
-   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_09_Vanity-vs-Value/09_Vanity-vs-Value/images/mw-vanity-vs-value-infographic.jpg",
+   "__file": "Docs/Blogs/Anjali/MagicWorks_SWNW_P2_09_Vanity-vs-Value/09_Vanity-vs-Value/images/feature.jpg",
    "alt": "Infographic comparing metrics that feel good with metrics that pay, the four-question vanity test ending in keep, move or drop, and a real account where 16.5 crore awareness impressions produced zero tracked leads while Google Ads produced 385."
   },
   {
@@ -1263,8 +1263,8 @@
   {
    "_type": "callout",
    "_key": "p09_167",
-   "title": "Free download: Vanity-metric audit checklist",
-   "body": "Run every metric in your current report through the four-question test and sort it into keep, move, or drop. Free to download, no sign-up.",
+   "title": "Download the vanity-metric audit checklist",
+   "body": ". Run every metric in your current report through the four-question test and sort it into keep, move, or drop.",
    "variant": "info"
   },
   {
@@ -1288,7 +1288,7 @@
     {
      "_type": "span",
      "_key": "p09_171",
-     "text": "Vanity-metric audit checklist",
+     "text": "Download the vanity-metric audit checklist",
      "marks": [
       "p09_168",
       "strong"

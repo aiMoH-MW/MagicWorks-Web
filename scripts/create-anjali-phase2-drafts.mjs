@@ -4,10 +4,12 @@
  * Creates the four "Same War, New Weapons" Phase 2 articles by Anjali Kalaskar
  * in Sanity as DRAFTS (not visible on the live site until promoted):
  *
- *   08  What the Dashboard Hides                      -> Tue 13 Oct 2026
- *   09  Vanity vs Value                               -> Tue 20 Oct 2026
- *   10  Attribution Is a Story You Tell Yourself      -> Tue 27 Oct 2026
- *   11  The Sunday Problem                            -> Tue  3 Nov 2026
+ *   08  What the Dashboard Hides                      -> Wed 18 Nov 2026
+ *   09  Vanity vs Value                               -> Wed 25 Nov 2026
+ *   10  Attribution Is a Story You Tell Yourself      -> Wed  2 Dec 2026
+ *   11  The Sunday Problem                            -> Wed  9 Dec 2026
+ *
+ * Rescheduled 2026-11-17 with Anjali's updated packs (post-Purva review).
  *
  * Each goes live at 8:00 AM IST on its date (publishedAt). Draft documents are
  * promoted by running publish-draft.mjs on the day (reminders are set up).
@@ -70,10 +72,10 @@ const AUTHOR_ID = "author-anjali-kalaskar";
 
 // 8:00 AM IST = 02:30 UTC
 const SCHEDULE = {
-  "08": "2026-10-13T02:30:00.000Z",
-  "09": "2026-10-20T02:30:00.000Z",
-  "10": "2026-10-27T02:30:00.000Z",
-  "11": "2026-11-03T02:30:00.000Z",
+  "08": "2026-11-18T02:30:00.000Z",
+  "09": "2026-11-25T02:30:00.000Z",
+  "10": "2026-12-02T02:30:00.000Z",
+  "11": "2026-12-09T02:30:00.000Z",
 };
 
 const MIME = { ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" };
@@ -150,6 +152,7 @@ async function createOne(id) {
     author: { _type: "reference", _ref: AUTHOR_ID },
     publishedAt: SCHEDULE[id],
     categories: ["digital-marketing"],
+    category: "digital-marketing", // legacy field still required by the deployed schema
     pillar: "digital-marketing",
     coverImage: { _type: "image", asset: { _type: "reference", _ref: coverId }, alt: coverAlt },
     body,

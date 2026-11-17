@@ -175,7 +175,7 @@ def table_rows(tbl):
 
 # ------------------------------------------------------------------ convert
 def convert(aid, folder_prefix):
-    folder = glob.glob(os.path.join(SRC, folder_prefix + "*"))[0]
+    folder = [d for d in glob.glob(os.path.join(SRC, folder_prefix + "*")) if os.path.isdir(d)][0]
     inner = [d for d in glob.glob(os.path.join(folder, "*")) if os.path.isdir(d)][0]
     docx = glob.glob(os.path.join(inner, "*.docx"))[0]
     imgdir = os.path.join(inner, "images")
@@ -189,6 +189,8 @@ def convert(aid, folder_prefix):
 
     # split at FAQ heading and backend heading
     def para_text(b):
+        if b["t"] == "Header":
+            return text_of(b["c"][2]).strip()
         return text_of(b["c"]).strip() if b["t"] in ("Para", "Plain") else ""
 
     idx_faq = next(i for i, b in enumerate(blocks) if para_text(b) == "Frequently asked questions")
@@ -206,7 +208,7 @@ def convert(aid, folder_prefix):
                     backend[blocks_text(row[0]).strip()] = blocks_text(row[1]).strip()
             break
 
-    title = text_of(article[1]["c"]).strip()
+    title = (text_of(article[1]["c"][2]) if article[1]["t"] == "Header" else text_of(article[1]["c"])).strip()
 
     # ---- article body
     i = 4  # skip eyebrow, title, byline, keyword line
@@ -224,7 +226,13 @@ def convert(aid, folder_prefix):
         b = article[i]
         t = b["t"]
 
-        if t == "Para":
+        if t == "Header":
+            lvl = b["c"][0]
+            blk = pt.block("h2" if lvl <= 2 else "h3", b["c"][2])
+            if blk: body.append(blk)
+            prev_was_eyebrow = False
+
+        elif t == "Para":
             inl = b["c"]
             if any(x["t"] == "Image" for x in inl):
                 img = next(x for x in inl if x["t"] == "Image")
@@ -289,7 +297,7 @@ def convert(aid, folder_prefix):
                 rest = [x for x in cell[1:] if x["t"] in ("Para", "Plain")]
                 if first.upper().startswith("IMAGE SLOT"):
                     pass  # feature image slot (supplied separately)
-                elif first.upper() == "FREE DOWNLOAD":
+                elif first.upper() in ("FREE DOWNLOAD", "DOWNLOAD"):
                     p0 = rest[0]["c"]
                     link = next((x for x in p0 if x["t"] == "Link"), None)
                     href = pt.rel(link["c"][2][0]) if link else None
@@ -309,7 +317,7 @@ def convert(aid, folder_prefix):
                     desc = desc.strip()
                     download = {"label": ltxt, "href": href}
                     body.append({"_type": "callout", "_key": pt.k(),
-                                 "title": "Free download: " + ltxt, "body": desc, "variant": "info"})
+                                 "title": ltxt, "body": desc, "variant": "info"})
                     # real link line below the callout
                     k = pt.k()
                     body.append({"_type": "block", "_key": pt.k(), "style": "normal",
@@ -352,7 +360,7 @@ def convert(aid, folder_prefix):
         i += 1
 
     # ---- FAQ
-    texts = [para_text(b) for b in faq_blocks if b["t"] in ("Para", "Plain") and para_text(b)]
+    texts = [para_text(b) for b in faq_blocks if b["t"] in ("Para", "Plain", "Header") and para_text(b)]
     for q, a in zip(texts[0::2], texts[1::2]):
         faq.append({"_key": pt.k(), "question": q, "answer": a})
 
