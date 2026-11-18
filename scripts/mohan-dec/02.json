@@ -1,0 +1,1097 @@
+{
+ "key": "02",
+ "id": "insight-mohan-planning-2027-ai-roadmap-before-budget",
+ "slug": "planning-2027-ai-roadmap-before-budget",
+ "title": "Planning Your 2027 AI Roadmap: Three Questions to Answer Before You Budget",
+ "seoTitle": "Plan Your 2027 AI Roadmap Before You Budget",
+ "excerpt": "Three questions for Indian founders and COOs to decide which AI outcomes to fund, what readiness costs to include, and who owns the result.",
+ "publishedAt": "2026-12-07T03:30:00.000Z",
+ "image": "Docs/Blogs/Mohan/MagicWorks_Mohan_December_AI_Content_Package/featured_images/02_2027_AI_Roadmap.png",
+ "imageAlt": "Three connected decision points illustrate the business outcome, readiness, and ownership questions in a 2027 AI roadmap.",
+ "body": [
+  {
+   "_type": "block",
+   "_key": "md02002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02001",
+     "text": "The budget meeting is often the point at which an AI idea becomes too expensive to question. A department has a vendor proposal, a senior sponsor wants visible progress, and the finance team asks for one number to put in next year's plan. Everyone can agree on the amount while disagreeing about what the company is buying.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02003",
+     "text": "For a business with ₹100 crore to ₹500 crore in revenue, that ambiguity is costly. The first year's spending may include licenses, integration, data cleaning, change management, and the time of employees who must review output. A budget line called “AI transformation” hides those decisions. A roadmap should expose them before the number is approved.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02005",
+     "text": "This article offers three questions for an Indian founder, COO, or CFO building a 2027 plan. It is a budgeting lens, not a list of technologies to buy. If you already have a general AI roadmap, use these questions to test whether it survives the realities of the next annual plan.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02007",
+     "text": "The short answer",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02009",
+     "text": "Before budgeting for AI in 2027, decide which business outcome will change, whether the process and data can support that change, and who will own the system once the pilot team leaves. Then price the whole operating model, including human review and maintenance. A proposed use case without those answers belongs in a discovery budget, not a full rollout budget.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02012",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02011",
+     "text": "Why a bigger budget is not automatically a better plan",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02017",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02014",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02013",
+     "text": "There is real pressure to spend. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02015",
+     "text": "Deloitte's 2026 India findings",
+     "marks": [
+      "md02014"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02016",
+     "text": " reported that 94 percent of surveyed Indian organisations expected to increase AI spending over the next year. The same findings ranked security and compliance controls, data storage and management, and scalable infrastructure among leading investment priorities. Those results come from a survey of participating organisations. They show direction, not the correct percentage of revenue for your company to allocate.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02019",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02018",
+     "text": "An organisation can increase AI expenditure while leaving its work exactly as it was. Employees may use writing assistants but still copy information between systems. A sales tool may classify enquiries while sales managers continue to allocate them manually because nobody trusts the classification. The invoice grows; the decision process does not improve.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02021",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02020",
+     "text": "The correct planning unit is a business process with a named owner and a measurable result. If the process is “respond to a customer's technical quotation request,” the outcome might be the time from receipt to an approved quote, adjusted for errors and rework. If the process is “prepare monthly management reports,” the outcome might be hours from data close to a reviewed report, with a check on the accuracy of reconciliations. These are better budget anchors than the number of AI tools in use.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02023",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02022",
+     "text": "Question one: What decision or outcome are we paying to improve?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02025",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02024",
+     "text": "Start with a sentence that can be checked later: “We will reduce the median time from a complete request for quotation to an approved quote from three working days to one, without increasing pricing errors.” That sentence identifies a customer event, a baseline, a target, and a quality condition. It may be too ambitious, but it can be tested.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02027",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02026",
+     "text": "Now compare it with “We will implement AI in sales.” The second sentence allows any tool purchase to look like progress. The first makes leaders confront process design. Where is the clock started? What is a complete request? How are pricing errors counted? Which product lines are included? If the data to answer those questions does not exist, a measurement project may need to precede the technology project.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02029",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02028",
+     "text": "The outcome can be commercial, operational, or protective. Commercial outcomes include faster response that improves the chance of winning a qualified opportunity. Operational outcomes include fewer repetitive hours spent transferring information, with the same or better quality. Protective outcomes include catching risky or incomplete submissions before they reach a customer. Avoid adding all three into one heroic financial estimate unless each has a different, defensible method of measurement.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02034",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02031",
+     "_type": "link",
+     "href": "/blog/do-not-start-with-ai-start-with-the-decision"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02030",
+     "text": "Not every bottleneck needs AI. If sales cannot quote quickly because prices have not been approved, automate price governance or fix the approval process first. If a report is late because subsidiaries submit inconsistent spreadsheets, standardise the data. The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02032",
+     "text": "decision first approach",
+     "marks": [
+      "md02031"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02033",
+     "text": " starts here. The new question for the budget meeting is how much funding that specific outcome deserves and what evidence would unlock the next tranche.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02036",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02035",
+     "text": "Write an outcome card before requesting funds",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02038",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02037",
+     "text": "An outcome card fits on one page. Include the current process boundary, baseline volume, baseline cycle time, error or rework rate, owner, target, measurement source, and deadline for a decision. Add a sentence about what will not be automated. That last line prevents a small, focused improvement from being sold as a replacement for an entire function.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02039",
+     "text": "For example, a CA firm may want to reduce time spent classifying and collecting routine client documents while keeping all professional review with qualified staff. The outcome card should say exactly that. It should not promise to automate the professional judgment that the engagement depends on.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02042",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02041",
+     "text": "Question two: Is the organisation ready to deliver the promised outcome?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02044",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02043",
+     "text": "Readiness is not a broad score attached to the company. A business can be ready to automate one document intake workflow and unready to use AI for customer advice. Test readiness against the particular process. Identify the data sources, permissions, exception types, volumes, language needs, integrations, and people who will review the result.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02049",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02046",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02045",
+     "text": "In a ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02047",
+     "text": "September 2026 Deloitte India analysis",
+     "marks": [
+      "md02046"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02048",
+     "text": ", only 29 percent of respondents in an earlier India study said they had scaled more than 30 percent of their proofs of concept. That finding is a reminder to test production conditions. It is not a prediction that your proposed project has a 29 percent chance of success.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02051",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02050",
+     "text": "Request twenty real examples before approving a broad build. Include ordinary cases and awkward ones: incomplete files, an old price list, a customer writing in more than one language, two product names that look similar, a disputed payment status. Ask the proposed system to show its source, uncertainty, and route for escalation. If the team only tests clean examples chosen by the vendor, the test is measuring the demo rather than the operation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02053",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02052",
+     "text": "The data questions are concrete. Can the company tell which document is current? Are customer identifiers consistent between CRM and ERP? Are there records that should never leave a particular system? Is there a named person to correct bad source data? Who gives and removes access? If the answer is “we will solve it during implementation,” put the cost and schedule in the budget now.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02058",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02055",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02054",
+     "text": "Privacy deserves the same specificity. The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02056",
+     "text": "Digital Personal Data Protection Rules, 2025",
+     "marks": [
+      "md02055"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02057",
+     "text": " have staged commencement dates. Your legal team should assess applicable requirements and timing for the actual data flow. The business case should also state where customer and employee information is processed and retained, even if no particular regulation forced the question.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02060",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02059",
+     "text": "Sort readiness into three budget decisions",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02062",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02061",
+     "text": "Ready to test means the process is bounded, examples are available, and a responsible owner can evaluate output. Ready to deploy means the workflow also has integration, review, support, data controls, and incident handling. Not ready means a missing prerequisite prevents a meaningful test or makes it unsafe. Fund the prerequisite as its own piece of work instead of pretending it is a minor task inside a large build.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02064",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02063",
+     "text": "That separation can save money. A ₹6 lakh process and data cleanup may reveal that a ₹40 lakh custom AI build is unnecessary. It may also show that a larger investment is justified. Either result is better than committing the larger sum before the underlying facts are known. These rupee figures are illustrative, not market prices or a MagicWorks quote.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02066",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02065",
+     "text": "Question three: Who owns the result after launch?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02068",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02067",
+     "text": "The project team is temporary. The process is not. Ask who is accountable for quality, adoption, costs, and changes six months after launch. A vendor can provide uptime and technical support. It cannot decide whether a customer should receive an unusual price or whether a professional review was sufficient. Those decisions remain inside the business.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02070",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02069",
+     "text": "An effective owner needs both authority and a practical routine. They should review a sample of outputs, see exceptions, approve changes to rules, know what the system costs, and hear from the people using it. If all of that sits with an enthusiastic engineer who cannot change the sales process, the system may work technically while the outcome remains out of reach.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02072",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02071",
+     "text": "There are at least four responsibilities to assign. The business process owner defines the result and resolves competing priorities. The data owner maintains sources and access. The technology owner manages integration, vendors, and reliability. The risk or compliance lead reviews sensitive use and incident response. In a smaller company, one person may hold more than one role, but no role should be assumed away.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02074",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02073",
+     "text": "The owner also needs a useful stop rule. If the system produces unacceptable errors, if staff abandon it for a spreadsheet, or if cost per useful transaction rises above the benefit, who can pause it? What is the manual fallback? A budget without a maintenance and exit path is a request for a permanent experiment.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02076",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02075",
+     "text": "Build the budget in stages",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02078",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02077",
+     "text": "The three questions lead to four funding stages. Each stage should purchase evidence for the next decision, not simply consume the annual allocation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02081",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02079",
+     "text": "Stage one, discovery.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02080",
+     "text": " Map the process, establish baseline data, collect real cases, identify data rights, and define the owner. The deliverable is a decision on whether a pilot is worth doing. An organisation that already knows these facts may move quickly; one that does not should not skip the work to meet a calendar date.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02084",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02082",
+     "text": "Stage two, controlled pilot.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02083",
+     "text": " Test a defined subset of cases against the old process. Keep human review. Record error categories and time spent correcting output. Agree in advance what constitutes success, failure, or an inconclusive result. Budget both vendor and employee time.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02087",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02085",
+     "text": "Stage three, operational rollout.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02086",
+     "text": " Pay for integration, access controls, training, monitoring, support, and the migration of work from the old path. Count the transition period when both systems run. Many budget estimates omit this temporary double cost.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02090",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02088",
+     "text": "Stage four, steady operation.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02089",
+     "text": " Forecast model usage, software contracts, infrastructure, evaluation, content or data updates, internal support, and periodic vendor review. Where volume is uncertain, show a base case and a higher volume case. Track cost per completed, useful outcome rather than cost per generated message.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02092",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02091",
+     "text": "This is a governance sequence, not a fixed duration. An urgent low risk internal workflow may move from discovery to pilot in weeks. A workflow involving sensitive personal data or consequential customer decisions may need longer checks.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02094",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02093",
+     "text": "A simple example for a ₹250 crore manufacturer",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02096",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02095",
+     "text": "Imagine that a manufacturer handles 1,200 complex quotation requests a month. The team estimates an average of 45 minutes of routine preparation per request and wants AI to draft a structured intake summary. At first glance, this looks like 900 hours a month. That number is a volume calculation, not a saving. Some requests are simple, some require extra work, and the tool will create its own review burden.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02098",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02097",
+     "text": "Suppose a controlled pilot of 100 requests finds 15 minutes of net time saved on 70 eligible requests, no saving on 20 requests, and ten requests that need 20 extra minutes of correction. The net pilot time saving is 850 minutes, or just over 14 hours, across those 100 cases. The calculation is 70 times 15 minus ten times 20. The other twenty contribute zero. These are hypothetical figures to show the method.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02100",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02099",
+     "text": "The finance team can now ask whether the case mix in the pilot resembles the monthly volume. It can estimate annual useful hours released, then compare them with software, integration, support, and the cost of maintaining correct data. It can separately test whether faster response affects conversion. If the organisation does not measure conversion well enough, that potential benefit belongs in an upside scenario, not the base case.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02102",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02101",
+     "text": "The process owner should also ask what happens to those released hours. If the same employees use them to respond to more enquiries or improve technical qualification, the value may be capacity and revenue. If the organisation intends a staffing change, it needs a different, explicit workforce plan. Counting both full capacity gain and full salary saving would double count the same hours.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02104",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02103",
+     "text": "How to discuss the roadmap with finance and the board",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02106",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02105",
+     "text": "A board does not need a slide for each model considered. It needs to understand which business problem is being solved, what the company has learned, what decisions remain open, and how management will know whether to continue. Start with the baseline, then the proposed change, the evidence to date, the risks, and the next funding request.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02108",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02107",
+     "text": "Show uncertainty honestly. If the baseline varies by branch, give a range. If the pilot used only one product line, label that limit. If the proposed vendor cannot yet explain data retention, say the purchase depends on resolving it. A qualified statement can earn more confidence than an exact return percentage built on missing information.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02109",
+     "text": "For board communication, a separate guide in this series explains how to brief your board on AI. It focuses on reporting and judgment after a roadmap has been proposed. This article is about the upstream budget decision.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02112",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02111",
+     "text": "Make room in the budget for the work around the model",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02114",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02113",
+     "text": "The model subscription is often the most visible line item because it has a price on a vendor page. The work that determines whether anyone benefits is less visible. Someone must prepare source data, agree on the process, test difficult cases, integrate the tool with the systems staff already use, train reviewers, maintain controls, and measure the result after launch. If those activities have no owner or budget, they become unpaid requests to already busy teams.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02116",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02115",
+     "text": "Ask each proposed initiative for a complete cost envelope. Include discovery and baseline measurement, data access and cleanup, configuration or integration, security and legal review, staff training, human review during operation, vendor support, and a reserve for changes. Separate one time setup costs from recurring costs. If usage charges depend on the number or length of requests, model the expected range rather than copying the pilot bill into a twelve month forecast.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02118",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02117",
+     "text": "The reserve should be tied to a specific uncertainty. It may cover a second data integration if the first branch uses a different system, additional review if accuracy falls on unusual cases, or a change in vendor pricing. An unexplained percentage added to every line can obscure weak estimates. A short note on what would cause the reserve to be used makes the budget easier to challenge and defend.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02120",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02119",
+     "text": "This also helps compare AI with simpler alternatives. If standardising a form or fixing a broken approval rule costs less and solves the same problem, choose that first. A roadmap earns its name by making choices in sequence. It is not a catalogue of every tool that could be bought.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02122",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02121",
+     "text": "Review the portfolio, not only individual business cases",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02124",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02123",
+     "text": "Three attractive use cases may all depend on the same data team, the same senior reviewer, or the same customer system. Approving each separately can overcommit a scarce resource. Put the initiatives on one page with the shared dependencies marked. A project that appears ready in isolation may need to wait until the master data is cleaned or the process owner has capacity.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02126",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02125",
+     "text": "Balance the portfolio across horizons. One initiative may improve a process this quarter. Another may build the data foundations for next year. A third may be an exploratory test with a low spending cap. Do not force the exploratory item to promise the same payback certainty as the mature one, but do not allow it to consume an unlimited budget under the label of innovation. State the question it must answer and the decision date.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02128",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02127",
+     "text": "At each quarterly review, move funding only when the evidence improves. If a pilot fails because the problem was misunderstood, record that and redirect the money. If it succeeds only because a small group manually fixes outputs behind the scenes, fund the redesign before expansion. The ability to stop or change an initiative is part of a strong roadmap. It keeps the annual budget from becoming a promise to defend every decision made in December.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02134",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02133",
+     "text": "A decision that can survive January",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02136",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02135",
+     "text": "The strongest 2027 AI budget is rarely the one with the most projects. It is the one in which a founder can explain the outcome, a COO can explain the workflow, a CFO can explain the costs, and the process owner can explain how the result will be maintained. When those explanations agree, the company has something more valuable than a list of tools.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02141",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02138",
+     "_type": "link",
+     "href": "/services/ai-consultation/process-audit"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02137",
+     "text": "MagicWorks offers a focused ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02139",
+     "text": "AI Process Audit and Roadmap",
+     "marks": [
+      "md02138"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md02140",
+     "text": " for leaders who need to map one or two processes and sequence the decisions before committing to implementation. The advice is independent of the eventual build partner.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02143",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02142",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md02147",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02145",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02144",
+     "text": "Deloitte India, State of AI in the Enterprise, India findings, 24 March 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02146",
+     "text": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html",
+     "marks": [
+      "md02145"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md02151",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02149",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02148",
+     "text": "Deloitte India, How can a data first approach prevent AI projects from failing, 1 September 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02150",
+     "text": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html",
+     "marks": [
+      "md02149"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md02155",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md02153",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md02152",
+     "text": "Ministry of Electronics and Information Technology, Digital Personal Data Protection Rules, 2025. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md02154",
+     "text": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+     "marks": [
+      "md02153"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "md02129",
+   "question": "What is the first AI budget line a company should create?",
+   "answer": "Usually the first line is discovery for a named process: baseline measurement, process mapping, data checks, and a decision on whether to test. A company with that work complete can budget a controlled pilot. A broad technology allocation without a named outcome is difficult to govern."
+  },
+  {
+   "_key": "md02130",
+   "question": "How much of the AI budget should go to software?",
+   "answer": "There is no reliable universal percentage. The split depends on process complexity, data quality, integration, volume, risk, and the maturity of internal capability. Price software, process work, people, and ongoing assurance separately before deciding the total."
+  },
+  {
+   "_key": "md02131",
+   "question": "Can an AI roadmap include projects without AI?",
+   "answer": "Yes. If a data cleanup, approval redesign, or simpler automation solves the stated problem, it belongs in the roadmap. The objective is a better operating result. Calling every change AI does not improve it."
+  },
+  {
+   "_key": "md02132",
+   "question": "Should every successful pilot receive rollout funds?",
+   "answer": "No. A pilot may succeed in a narrow setting but be uneconomic, difficult to support, or unsuitable for wider data and customer conditions. Require evidence about production fit before moving to rollout."
+  }
+ ]
+}

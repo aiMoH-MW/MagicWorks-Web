@@ -1,0 +1,1619 @@
+{
+ "key": "03",
+ "id": "insight-mohan-ai-pilot-to-scale-playbook",
+ "slug": "ai-pilot-to-scale-playbook",
+ "title": "The AI Pilot-to-Scale Playbook: Moving From One Successful Pilot to Company-Wide Rollout",
+ "seoTitle": "AI Pilot to Scale Playbook for Business Leaders",
+ "excerpt": "Six decision gates, a worked capacity example, and a 90 day expansion plan for COOs moving an AI pilot into normal operations.",
+ "publishedAt": "2026-12-10T03:30:00.000Z",
+ "image": "Docs/Blogs/Mohan/MagicWorks_Mohan_December_AI_Content_Package/featured_images/03_Pilot_to_Scale.png",
+ "imageAlt": "Six connected gates lead from a pilot test to a controlled company rollout.",
+ "body": [
+  {
+   "_type": "block",
+   "_key": "md03002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03001",
+     "text": "A pilot can be successful and still be unready for the rest of the business. In a trial, the project team can watch every case. The data can be cleaned by hand. A vendor engineer can correct an integration overnight. Users can tell the sponsor directly when something goes wrong. None of that is a production operating model.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03003",
+     "text": "This playbook begins after a company has completed one bounded pilot and has evidence that a specific process may improve. It helps a COO, process owner, finance lead, and technology team decide whether to expand, what to fund, and how to make the result repeatable. It is designed for midmarket Indian companies, especially manufacturers and professional services firms. The templates can be copied into a working document and filled with your own data.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03005",
+     "text": "The purpose is not to produce a bigger pilot deck. It is to change a real workflow without losing the control, quality, and judgment that made the pilot useful.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03007",
+     "text": "The decision in one page",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03009",
+     "text": "To scale an AI pilot, establish six things: a measured benefit against the old process, a defined population of eligible work, a named business owner, a dependable data and integration path, controls for errors and access, and a full operating cost. Roll out in waves with stop rules. If any one of those is missing, fund the missing prerequisite or narrow the rollout rather than declaring company wide readiness.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03015",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md03012",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03011",
+     "text": "A ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03013",
+     "text": "Deloitte India analysis from September 2026",
+     "marks": [
+      "md03012"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03014",
+     "text": " cited an earlier India study in which only 29 percent of respondents said they had scaled more than 30 percent of their AI proofs of concept. This is a survey finding about respondents, not a universal failure rate for projects. It captures a common operational gap: proving a narrow capability is easier than making it normal work.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03017",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03016",
+     "text": "Start with the pilot record, not the slide deck",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03019",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03018",
+     "text": "Before a scale meeting, request the underlying record of the pilot. What cases were included and excluded? Who chose them? How did the team measure the old process? What changed after the system was introduced? How much time was spent reviewing and correcting outputs? How many users chose to use it when they had an alternative? What happened on difficult cases?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03021",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03020",
+     "text": "A presentation that reports average time saved but has no record of exceptions cannot answer whether the gain will survive more volume. Ask the process owner to reconstruct ten ordinary cases and ten difficult ones from source material. If the claimed improvement disappears when the difficult cases are included, there may still be a useful narrow application. Scope it honestly.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03023",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03022",
+     "text": "Create a one page pilot record with the following fields:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "comparisonTable",
+   "_key": "md03024",
+   "colLabel": "Field",
+   "colA": "What to enter",
+   "colB": "",
+   "rows": [
+    {
+     "_type": "row",
+     "_key": "md03025",
+     "metric": "Process boundary",
+     "a": "The precise start and end event, such as complete enquiry received to quote approved",
+     "b": ""
+    },
+    {
+     "_type": "row",
+     "_key": "md03026",
+     "metric": "Baseline",
+     "a": "Volume, cycle time, staff time, error rate, and rework method before the pilot",
+     "b": ""
+    },
+    {
+     "_type": "row",
+     "_key": "md03027",
+     "metric": "Pilot population",
+     "a": "Dates, teams, locations, languages, case types, and exclusions",
+     "b": ""
+    },
+    {
+     "_type": "row",
+     "_key": "md03028",
+     "metric": "Measured result",
+     "a": "Net time or quality change after review and correction",
+     "b": ""
+    },
+    {
+     "_type": "row",
+     "_key": "md03029",
+     "metric": "Adoption",
+     "a": "Share of eligible cases actually handled in the new workflow",
+     "b": ""
+    },
+    {
+     "_type": "row",
+     "_key": "md03030",
+     "metric": "Material errors",
+     "a": "Error types, severity, detection point, and customer impact",
+     "b": ""
+    },
+    {
+     "_type": "row",
+     "_key": "md03031",
+     "metric": "Costs",
+     "a": "Vendor, internal staff, integration, review, and support time",
+     "b": ""
+    },
+    {
+     "_type": "row",
+     "_key": "md03032",
+     "metric": "Decision",
+     "a": "Expand, repeat a narrower test, redesign, or stop, with a named owner",
+     "b": ""
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03033",
+     "text": "If a field is unknown, write “not measured.” An empty field is a signal to do the work before making a larger claim.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03036",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03035",
+     "text": "Gate one: Define the repeatable unit of work",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03038",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03037",
+     "text": "The most important scaling decision is often the boundary. “Our chatbot worked” tells a team little. “The system reliably classifies inbound distributor enquiries in English for three standard product families and routes uncertain cases to sales operations” is a production candidate. It specifies what the system does, where it applies, and when it hands back control.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03039",
+     "text": "Write an eligibility rule that another team can apply without calling the pilot manager. Include the required inputs, excluded customer types, unusual cases, and thresholds for human review. If the workflow can accept incomplete inputs, say what happens next. A vendor demo may accept almost anything. An operating process needs a reliable way to say, “This request cannot be processed safely yet.”",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03042",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03041",
+     "text": "Then decide the expansion sequence. Start with the closest adjacent product line or location, not the most politically important one. The first wave should test whether the result can be reproduced when the original pilot team is less involved. The second wave should challenge assumptions: another language, different data quality, a more complex customer segment, or a different branch.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03045",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03043",
+     "text": "Gate one passes when",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03044",
+     "text": " a new team can classify a case as eligible or ineligible, explain the exception path, and reproduce the pilot's measurement method.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03047",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03046",
+     "text": "Gate two: Rebuild the data path for production",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03049",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03048",
+     "text": "During pilots, people clean data by hand and send files through informal channels. At scale, that approach becomes a hidden job. Map the actual data path: source system, transformations, model context, output destination, logs, retention, and deletion. Identify which documents are authoritative and who is allowed to change them.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03051",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03050",
+     "text": "A manufacturing example makes this concrete. If a quotation model refers to an outdated catalogue, a correct extraction step can still produce a wrong price suggestion. If two ERP product codes refer to the same physical item, an elegant prompt will not resolve the underlying master data issue. If technical specifications live in a senior engineer's mailbox, a retrieval system cannot treat that mailbox as a permanent knowledge base without consent, access rules, and upkeep.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03056",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md03053",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03052",
+     "text": "The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03054",
+     "text": "Deloitte India data analysis",
+     "marks": [
+      "md03053"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03055",
+     "text": " identifies data quality, ownership, metadata, silos, and feedback loops among common barriers. Turn those categories into named tasks. “Fix the data” is too vague to fund. “Assign an owner to the 400 most frequently quoted SKU descriptions and reconcile their approved specification versions” is a job with a boundary.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03058",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03057",
+     "text": "Use this production data checklist:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03060",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03059",
+     "text": "Identify the source of truth for each field the workflow needs.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03062",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03061",
+     "text": "Record the date and owner of each reference document.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03064",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03063",
+     "text": "Test missing, duplicate, contradictory, and stale records.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03066",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03065",
+     "text": "Apply permissions at the source and in the AI system.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03068",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03067",
+     "text": "Decide which data can be sent to a vendor and under what contract terms.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03070",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03069",
+     "text": "Set retention, audit log, correction, and deletion processes.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03072",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03071",
+     "text": "Create a route for frontline users to flag a wrong source or answer.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03075",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03073",
+     "text": "Gate two passes when",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03074",
+     "text": " the production team can trace an output to an approved source and correct the source without a one time intervention by the pilot team.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03077",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03076",
+     "text": "Gate three: Assign operational ownership",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03079",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03078",
+     "text": "Every live workflow needs an owner who can change the process. If the AI team owns the model but sales owns the outcome, name the person who can settle a disagreement about accuracy, speed, and customer treatment. Technical uptime and business usefulness are different responsibilities.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03081",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03080",
+     "text": "For a practical ownership sheet, specify the business process owner, data owner, technology or vendor owner, risk reviewer, and first line support contact. In a small business, these may be the same two or three people, but the duties should still be written. Give each owner a decision right. Who can change the reference material? Who approves a new product category? Who pauses the workflow after a serious error? Who signs off on a vendor price increase?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03083",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03082",
+     "text": "Build a review rhythm that can survive the launch excitement. In the first four weeks, review errors and usage weekly. After stability is demonstrated, shift to monthly operational review and periodic risk review. A process that relies on the founder reading every output has not scaled, even if the software handles a larger number of requests.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03086",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03084",
+     "text": "Gate three passes when",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03085",
+     "text": " the owners know their measures, have access to the records, and can make the necessary changes without waiting for the original project sponsor.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03088",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03087",
+     "text": "Gate four: Measure net value at production volume",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03090",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03089",
+     "text": "Start with the pilot's measured result, then adjust for the population of work at scale. An illustrative example shows why. A company handles 2,000 requests a month. The pilot suggests 60 percent are eligible. On eligible requests, the system saves 18 minutes of preparation but adds five minutes of review. That produces 13 net minutes, or 260 hours a month across 1,200 requests, before any additional support and exception burden. These numbers are hypothetical and should not be treated as a benchmark.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03092",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03091",
+     "text": "Now add 40 hours of monthly data and vendor support, 20 hours to investigate errors, and 10 hours of training and supervision. The net capacity estimate falls to 190 hours a month. If a realistic loaded staff hour costs ₹800, the capacity value would be ₹1.52 lakh a month. That is not necessarily cash saved. The company must say whether those hours replace overtime, avoid a planned hire, speed customer response, or enable additional volume. A finance case should choose the relevant outcome and avoid counting the same time twice.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03094",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03093",
+     "text": "The cost side includes model calls, software subscriptions, integrations, hosting, support, security, data upkeep, evaluation, and vendor management. Forecast both fixed and variable costs. If model usage costs ₹30 per eligible request at current volume, that would be ₹36,000 a month before the other costs. At twice the volume, variable cost doubles unless the contract changes. If the value depends on a conversion improvement, keep that assumption separate from measured time savings and run a scenario in which conversion does not improve.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03096",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03095",
+     "text": "Create a value table:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03098",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03097",
+     "text": "Track these measures across Baseline, Pilot, Wave one, Full scope forecast:",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03100",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03099",
+     "text": "Eligible requests per month",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03102",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03101",
+     "text": "Net staff minutes per request",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03104",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03103",
+     "text": "Consequential errors per 100 requests",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03106",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03105",
+     "text": "Customer cycle time",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03108",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03107",
+     "text": "Adoption among eligible cases",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03109",
+     "text": "Monthly fixed operating cost",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03112",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03111",
+     "text": "Variable cost per eligible request",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03114",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03113",
+     "text": "Choose a success threshold and a stop threshold before funding the rollout. A target might be 20 percent lower median cycle time with no increase in consequential errors at the first new branch. A stop threshold might be a specified error category appearing in more than an agreed share of cases. The exact thresholds depend on the business and harm of an error.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03117",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03115",
+     "text": "Gate four passes when",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03116",
+     "text": " management can explain the economics at realistic volume and can distinguish a measured benefit from a forecast.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03119",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03118",
+     "text": "Gate five: Build controls around failure, not just ideal outputs",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03121",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03120",
+     "text": "Use a test set that covers ordinary, rare, adversarial, and incomplete cases. Evaluate factual accuracy, appropriate refusal or escalation, privacy boundaries, and whether the system cites the correct internal source. A perfect looking answer with an incorrect source is a failure, not a partial success.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03123",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03122",
+     "text": "Create severity levels that match your business. A typo in an internal draft is different from a wrong price sent to a customer, a confidential record shown to an unauthorised employee, or a faulty professional conclusion. Specify who reviews which outputs before release. “Human in the loop” means little until the human has the time, context, authority, and training to catch a problem.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03131",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md03125",
+     "_type": "link",
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+     "_key": "md03128",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03124",
+     "text": "The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03126",
+     "text": "NIST AI Risk Management Framework",
+     "marks": [
+      "md03125"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03127",
+     "text": " offers a voluntary structure for governing, mapping, measuring, and managing AI risk. It is useful for organising controls but is not an Indian legal compliance certificate. Where personal data is involved, review the actual data flow and the ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03129",
+     "text": "staged DPDP rules",
+     "marks": [
+      "md03128"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03130",
+     "text": " with qualified counsel.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03133",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03132",
+     "text": "Test the fallback. If the service is unavailable, can staff complete the work through the old process? Are pending cases visible? Will two systems create duplicate records when the connection returns? A company that cannot answer those questions is relying on a pilot architecture for a production obligation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03136",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03134",
+     "text": "Gate five passes when",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03135",
+     "text": " the team has tested the controls on difficult cases, can detect and respond to serious errors, and can operate during an outage.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03138",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03137",
+     "text": "Gate six: Change the work with the people who do it",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03140",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03139",
+     "text": "A launch announcement is not adoption. Ask frontline staff to show where the new workflow saves time and where it adds friction. Measure the share of eligible work actually processed in the intended way. If people keep a shadow spreadsheet, find out why. They may be protecting themselves from a system that lacks an approval or history view.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03142",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03141",
+     "text": "Training should be role specific. A frontline user needs to know when to trust a suggestion, when to escalate, and how to report a bad source. A supervisor needs to examine samples and understand the error report. A data owner needs to update the reference material. A senior manager needs to decide whether the business result justifies continued spending. One general presentation cannot do all four jobs.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03144",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03143",
+     "text": "Explain what the technology changes about roles, and what remains human judgment. Do not promise that staffing will never change. Do not announce savings based on a pilot calculation as if they were already realised. Give employees a way to raise concerns without being labelled resistant.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03147",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03145",
+     "text": "Gate six passes when",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03146",
+     "text": " the intended users choose the workflow in ordinary work, know its limits, and can correct problems without privately rebuilding the old process.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03149",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03148",
+     "text": "A 90 day expansion plan",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03151",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03150",
+     "text": "The following sequence is illustrative. Adjust timing to the risk and complexity of the process.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03154",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03152",
+     "text": "Days 1 to 15: verify the pilot.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03153",
+     "text": " Audit the pilot record, recheck baselines, collect difficult examples, write the eligibility rule, and assign owners. Confirm whether to expand, repeat, or stop. Do not order a company wide license yet.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03157",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03155",
+     "text": "Days 16 to 30: prepare production.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03156",
+     "text": " Stabilise reference data, document access, contract terms, logging, support, and fallback. Create an evaluation set and the operating dashboard. The process owner signs off on what the system may do without approval.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03160",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03158",
+     "text": "Days 31 to 60: launch wave one.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03159",
+     "text": " Expand to one adjacent team or location. Run the new and old process in parallel where necessary. Compare results weekly and inspect every consequential error. Record staff feedback and the actual support load.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03163",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03161",
+     "text": "Days 61 to 75: decide on wave two.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03162",
+     "text": " Use measured wave one results to update eligibility, costs, and training. Expand only if the agreed thresholds have been met. If they have not, pause and explain why.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03166",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03164",
+     "text": "Days 76 to 90: set normal operation.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03165",
+     "text": " Confirm steady ownership, cadence, vendor support, budget, and the next review date. Retire the old path only for categories where the new one is demonstrably dependable.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03168",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03167",
+     "text": "The rollout decision memo",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03170",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03169",
+     "text": "End the process with a one page decision memo. It should be possible for a COO to read it without attending every workshop.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03185",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03171",
+     "text": "Problem:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03172",
+     "text": " State the customer or internal outcome and the baseline. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03173",
+     "text": "Scope:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03174",
+     "text": " List included work and exclusions. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03175",
+     "text": "Evidence:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03176",
+     "text": " Show pilot and wave results, sample sizes, dates, quality, adoption, and cost. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03177",
+     "text": "Operating design:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03178",
+     "text": " Name the process, data, technical, and risk owners. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03179",
+     "text": "Control:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03180",
+     "text": " State review boundaries, serious error response, and fallback. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03181",
+     "text": "Economics:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03182",
+     "text": " Show full setup and recurring cost alongside measured and forecast value. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03183",
+     "text": "Decision:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03184",
+     "text": " Expand, narrow, repeat, or stop, with the next milestone and responsible person.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03187",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03186",
+     "text": "If the memo cannot be written without vague promises, the project is not ready for an irreversible scale decision. A limited additional test may still be justified.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03189",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03188",
+     "text": "A one page readiness check for the steering group",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03191",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03190",
+     "text": "Before approving the next site, ask each owner to mark a gate green, amber, or red and attach the evidence. The process owner shows that the same unit of work exists in the new location. The data owner shows that permissions, definitions, and source quality have been checked. The technology owner demonstrates recovery from an outage. The risk owner shows the exception and incident process. Finance confirms that the calculation includes review and support. The people lead confirms training, feedback, and a route for escalation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03193",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03192",
+     "text": "An amber gate is not a failure. It is a reason to limit the next step and name the test that will resolve the uncertainty. A red gate means the proposed scope should not proceed until the underlying condition changes. A green gate requires evidence that another person can inspect, not a verbal assurance that the pilot team feels confident.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03195",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03194",
+     "text": "Record the decision in a dated note: what scope was approved, what was excluded, what would stop it, who owns each measure, and when the steering group will look again. This small discipline prevents the rollout from quietly widening each time a new department asks for access. It also makes it easier to explain why one branch is ready and another needs more preparation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03197",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03196",
+     "text": "If the result after expansion is weaker than the pilot, return to the gate evidence rather than blaming the front line. The new branch may use different forms, the review step may have moved to a busier team, or the pilot's expert may have been doing invisible cleanup. These are design findings. They are precisely what a controlled expansion is intended to discover.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03203",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03202",
+     "text": "Put the next decision on the calendar",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03205",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03204",
+     "text": "The pilot was evidence that one specific change might work. Scaling is the discipline of reproducing that change through ordinary people, ordinary data, and ordinary difficult days. If the business cannot sustain it without the original pilot team standing nearby, the project still has work to do.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03210",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md03207",
+     "_type": "link",
+     "href": "/services/ai-consultation/process-audit"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03206",
+     "text": "MagicWorks' ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03208",
+     "text": "AI Process Audit and Roadmap",
+     "marks": [
+      "md03207"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md03209",
+     "text": " can help leadership assess one or two processes, identify missing prerequisites, and sequence the decisions. Our advisory work does not require you to buy an implementation from us.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03212",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03211",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md03216",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md03214",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03213",
+     "text": "Deloitte India, How can a data first approach prevent AI projects from failing, 1 September 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03215",
+     "text": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html",
+     "marks": [
+      "md03214"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03220",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md03218",
+     "_type": "link",
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03217",
+     "text": "NIST, AI Risk Management Framework. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03219",
+     "text": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "marks": [
+      "md03218"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md03224",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md03222",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md03221",
+     "text": "Ministry of Electronics and Information Technology, Digital Personal Data Protection Rules, 2025. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md03223",
+     "text": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+     "marks": [
+      "md03222"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "md03198",
+   "question": "How do we know an AI pilot is ready to scale?",
+   "answer": "Look for a repeatable outcome under defined conditions, an eligibility rule, dependable data, named owners, realistic economics, tested controls, and actual user adoption. A strong demo or positive feedback alone does not establish those conditions."
+  },
+  {
+   "_key": "md03199",
+   "question": "Should we expand to every branch at once?",
+   "answer": "Usually no. A first adjacent wave tests repeatability; a second wave can test a different branch, language, case mix, or data condition. Broad deployment before those differences are understood can multiply errors and support work."
+  },
+  {
+   "_key": "md03200",
+   "question": "What if the pilot only works for simple cases?",
+   "answer": "That can still be valuable. Keep the scope narrow, make the eligibility boundary visible, and route the difficult cases to people. A reliable limited workflow is preferable to an unreviewed promise that it handles everything."
+  },
+  {
+   "_key": "md03201",
+   "question": "Can we use one vendor for all future use cases?",
+   "answer": "Only after comparing the needs of each process. Retain clear data ownership, export paths, and contractual flexibility. A vendor that fits document intake may not fit a consequential customer decision."
+  }
+ ]
+}

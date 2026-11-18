@@ -1,0 +1,1189 @@
+{
+ "key": "01",
+ "id": "insight-mohan-what-changed-ai-indian-businesses-2026",
+ "slug": "what-changed-ai-indian-businesses-2026",
+ "title": "What Changed in AI for Indian Businesses in 2026: A Year in Review",
+ "seoTitle": "AI in India 2026: What Changed for Businesses",
+ "excerpt": "A practical 2026 review of AI adoption in India, infrastructure, privacy, buying choices, pilots, and workforce questions for leaders planning 2027.",
+ "publishedAt": "2026-12-02T03:30:00.000Z",
+ "image": "Docs/Blogs/Mohan/MagicWorks_Mohan_December_AI_Content_Package/featured_images/01_2026_AI_Review.png",
+ "imageAlt": "Abstract data paths converge on six checkpoints representing the main AI business changes of 2026 in India.",
+ "body": [
+  {
+   "_type": "block",
+   "_key": "md01002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01001",
+     "text": "At the start of 2026, many Indian leadership teams still spoke about AI as a collection of experiments. A department bought a writing assistant. A manager demonstrated a chatbot. A technology team tested a model against a folder of documents. By the end of the year, a more demanding question had taken hold: which of these tools belongs in the way the business actually works?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01003",
+     "text": "The distinction matters because a useful demonstration can be built in an afternoon, while a dependable process requires clean inputs, clear ownership, testing, privacy controls, a route for exceptions, and people willing to use it when nobody is watching. The year did not deliver a universal answer to how businesses should use AI. It did give leaders better evidence about where adoption is moving and where their own plans are still thin.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01005",
+     "text": "This review is written for founders and operators in India, particularly those running manufacturing and professional services businesses. It separates developments we can document from choices each company still has to make for itself. The public figures below describe survey respondents or national programmes, not the performance of every Indian company.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01007",
+     "text": "The answer in brief",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01013",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01010",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01009",
+     "text": "In 2026, AI became more common inside Indian enterprises, but access to a tool was no longer a credible measure of progress. A ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01011",
+     "text": "Deloitte India survey",
+     "marks": [
+      "md01010"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01012",
+     "text": " reported that 40 percent of its Indian respondents had significant or full AI usage, compared with about 28 percent globally, and that 94 percent expected to raise AI spending over the following year. At the same time, its findings highlighted investment in security, data management, and infrastructure. The practical change for a midmarket business was to budget for an operating system around a use case, rather than a model subscription alone.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01015",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01014",
+     "text": "1. The conversation moved from access to adoption",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "image",
+   "_key": "md01016",
+   "__file": "Docs/Blogs/Mohan/MagicWorks_Mohan_December_AI_Content_Package/editorial_graphics/01_India_AI_adoption_2026.png",
+   "alt": "Deloitte India survey comparison: 40 percent of Indian respondents reported significant or full AI usage, compared with about 28 percent globally."
+  },
+  {
+   "_type": "block",
+   "_key": "md01018",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01017",
+     "text": "Figure: Survey respondents reporting significant or full AI usage. This is not a measure of all Indian businesses. Source: Deloitte India, 24 March 2026.",
+     "marks": [
+      "em"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01020",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01019",
+     "text": "It is tempting to read rising adoption as proof that a company without a large AI budget is behind. That is not what the evidence says. Deloitte's 2026 India findings reported AI deployment at scale in product development among 62 percent of respondents, strategy and operations among 56 percent, marketing and sales among 55 percent, and supply chain among 48 percent. These figures come from organisations participating in that study; they are not a census of Indian firms or a target every business ought to meet.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01022",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01021",
+     "text": "The more useful question is what those organisations mean by deployment. If a sales team uses AI to draft a first response but every lead still waits in the same unassigned inbox, the customer experience has not changed much. If the tool qualifies an enquiry, records why it prioritised the lead, alerts the correct salesperson, and leaves the person free to override it, the workflow has changed. Those are very different levels of adoption, even though both teams might report that they use AI.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01024",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01023",
+     "text": "For a manufacturing company, consider the path from a customer's request for quotation to an approved quote. Documents arrive in different formats. Product codes may be inconsistent. Discounts require commercial judgment. A model may extract specifications and suggest a draft, but operations still needs an owner for incomplete requests, a reference to the latest price list, and a person accountable for the final offer. In a professional services firm, a model may help sort research or prepare a first memo. The engagement partner remains responsible for its accuracy and for what the client actually needed.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01026",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01025",
+     "text": "The lesson of 2026 is not to automate every step. It is to define the work at the handoffs. Ask who starts the process, what information is required, how the output is checked, who handles exceptions, and what record remains afterward. Once those answers exist, technology selection becomes easier.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01028",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01027",
+     "text": "2. Indian AI infrastructure became a more concrete discussion",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01033",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01030",
+     "_type": "link",
+     "href": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150860&lang=3&reg=3"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01029",
+     "text": "The IndiaAI Mission did not begin in 2026, but its reported progress made the national conversation less abstract. A ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01031",
+     "text": "Government of India factsheet",
+     "marks": [
+      "md01030"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01032",
+     "text": " reported more than 45,000 GPUs in shared compute capacity as of June 2026, over 14,000 datasets and 331 models on AI Kosh as of July, and 237 projects that had accessed subsidised compute by August. These are programme milestones with different dates, not evidence that every company can immediately obtain suitable capacity at the same price or performance.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01035",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01034",
+     "text": "For a business deciding whether to train a model, buy a service, or connect an existing model to its own data, the shift matters. More domestic infrastructure can widen the set of possible vendors and research partners. It can support work on Indian languages and local use cases. Yet an operator should not turn national capacity into a mandate to build a proprietary model. Most midmarket companies will get more value by improving a specific process, connecting reliable data to an existing service, and preserving the freedom to switch providers.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01037",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01036",
+     "text": "The infrastructure question belongs in procurement, where it can be answered precisely. Where will data be processed? What is retained? What are the latency and availability commitments? Which portions of the system can be moved if costs or policies change? Can the team test Hindi, Marathi, or other languages used by its customers against real examples? These questions are less exciting than a model announcement, but they determine whether the service can be trusted in an actual business day.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01039",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01038",
+     "text": "3. Privacy and governance moved into the design meeting",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01044",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01041",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01040",
+     "text": "Some teams treated the Digital Personal Data Protection Act as a reason to halt all AI work. Others treated it as a legal problem to revisit after deployment. Neither approach is operationally sound. India's ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01042",
+     "text": "Digital Personal Data Protection Rules, 2025",
+     "marks": [
+      "md01041"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01043",
+     "text": " were notified with staged commencement dates. Different provisions come into force on different dates. A company should check the applicable rule and date with its counsel instead of assuming the entire framework started at once or that none of it matters yet.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01046",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01045",
+     "text": "AI adds practical questions to ordinary data handling. Employees may paste customer records into tools without understanding retention settings. A retrieval system may surface a confidential document to someone who should not see it. A vendor may use logs to improve its service under terms the buyer never examined. Generated text can contain personal data copied from inputs. Good governance begins with a map of what the workflow receives, where the information travels, what gets stored, who can see it, and how errors are reported.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01051",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01048",
+     "_type": "link",
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01047",
+     "text": "The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01049",
+     "text": "NIST AI Risk Management Framework",
+     "marks": [
+      "md01048"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01050",
+     "text": " is voluntary and not an Indian legal requirement. It is nevertheless a useful way to structure a management conversation: govern the system, map the context and risks, measure its behavior, then manage those risks over time. For an Indian operations team, this might mean a one page register for each live use case: purpose, owner, data categories, vendor, approval boundary, testing results, incident contact, and review date.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01053",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01052",
+     "text": "You do not need a forty page policy to prevent an obvious failure. You do need somebody able to answer who can turn the system off and what happens to the underlying work if it is offline.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01055",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01054",
+     "text": "4. The buying decision became more nuanced",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01057",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01056",
+     "text": "Deloitte's India findings reported that 31 percent of respondents preferred ready made tools, 49 percent a blend of buying and building, and 19 percent custom solutions built internally. These categories describe preferences in the survey, not a universal recommendation. A company can use a third party model, build its own workflow layer, and retain internal control over data and approval. That arrangement is neither a simple purchase nor a foundation model project.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01059",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01058",
+     "text": "In practice, there are three layers to decide separately. The first is the model or service that performs a language, prediction, or classification task. The second is the business workflow that supplies context, routes work, and records decisions. The third is the organisational capability to maintain both. Buyers often spend all their attention on the first layer because it is easy to compare demos. The second and third layers create the long term cost.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01061",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01060",
+     "text": "Take a distributor with ten thousand product enquiries a month. A commercial platform might be perfectly adequate for extracting product names from emails. The company may still need its own rules for territory assignment, stock checks, credit limits, and escalation. Building those rules around a purchased extraction service can be a sensible hybrid. It also leaves the company with a clearer exit if the extraction vendor changes pricing.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01063",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01062",
+     "text": "Before approving any 2027 build, calculate the complete cost: subscription or model calls, integration, data preparation, evaluation, user training, monitoring, vendor review, internal support, and rework when the process changes. Separate fixed setup cost from cost per transaction. For a use case with small volume, an elegant custom system may never pay back. For a high volume process with expensive delays, the opposite may be true. Use the actual volume and the cost of an error, not a generic ROI calculator.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01065",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01064",
+     "text": "5. Pilot success and company scale proved to be different achievements",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01070",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01067",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01066",
+     "text": "A pilot can show that a model performs a narrow task under controlled conditions. It does not show that the business can repeat the result across branches, customers, languages, or months. In a ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01068",
+     "text": "Deloitte India analysis published in September 2026",
+     "marks": [
+      "md01067"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01069",
+     "text": ", only 29 percent of respondents in an earlier India study said they had scaled more than 30 percent of their AI proofs of concept. The statistic does not mean that 71 percent of all pilots failed. It illustrates how much narrower successful scaling can be than an impressive pilot presentation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01072",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01071",
+     "text": "Where do the additional problems come from? A process changes between locations. The reference data contains duplicate customer IDs. The only person who understood an exception has left. One team uses a model responsibly while another copies its output straight to a customer. A production system has to withstand those conditions without quietly shifting the burden to a hidden group of reviewers.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01077",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01074",
+     "_type": "link",
+     "href": "/blog/ai-pilot-trap-portfolio-strategy"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01073",
+     "text": "Our existing article on ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01075",
+     "text": "the AI pilot trap",
+     "marks": [
+      "md01074"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01076",
+     "text": " examines the cost of running too many experiments. The question after one pilot succeeds is different: can the organisation make the same result repeatable? That requires standard inputs, tested exception rules, a named process owner, a support path, and a way to compare the result with the old process after launch. The companion playbook in this series works through that transition in detail.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01079",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01078",
+     "text": "6. Workforce planning became a task question",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01084",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01081",
+     "_type": "link",
+     "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01080",
+     "text": "Anxiety about job replacement is understandable. The evidence is more complex than either a promise of universal job losses or a promise that nobody's work will change. The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01082",
+     "text": "International Labour Organization's 2025 exposure study",
+     "marks": [
+      "md01081"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01083",
+     "text": " estimated that one in four workers globally were in an occupation with some exposure to generative AI, while 3.3 percent were in the highest exposure category. Exposure measures what the technology could affect. It is not a forecast that those jobs will disappear.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01089",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01086",
+     "_type": "link",
+     "href": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01085",
+     "text": "A ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01087",
+     "text": "2026 ILO review of empirical evidence",
+     "marks": [
+      "md01086"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01088",
+     "text": " found that large scale displacement remained limited in the evidence available then, and that reported time savings had not automatically become higher measured output, earnings, or employment. That makes it even more important to examine how work is organised. If AI reduces the time needed for routine checking, who now handles judgment, exceptions, customer conversations, and training for newer staff? If junior employees stop doing the work that once taught them the craft, how will they gain expertise?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01091",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01090",
+     "text": "In 2026, the responsible headcount question moved from “How many jobs can the tool replace?” to “Which tasks will change, what new work appears, and what capabilities do we need?” We discuss a practical role mapping method in the headcount article in this series.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01093",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01092",
+     "text": "A practical example from a 2027 planning meeting",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01095",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01094",
+     "text": "Consider an illustrative ₹250 crore manufacturer that tested AI assisted quotation preparation in one product line. Before the pilot, a sales coordinator spent 40 minutes gathering technical details and another 20 minutes checking the price list for a standard enquiry. During the pilot, the first draft took less time, but 15 percent of requests still required technical clarification. Those figures are an example for planning, not MagicWorks client results or industry benchmarks.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01097",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01096",
+     "text": "The team has two possible stories to tell. The easy one is that a sixty minute task has been automated. The more accurate one is that a portion of routine preparation was shortened for a defined class of enquiries, while exceptions and final approval still require people. To scale, the company must classify incoming requests, maintain product data, measure time from enquiry to approved quote, record revisions, test difficult categories, and decide what happens when the model is uncertain.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01099",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01098",
+     "text": "The financial model should compare total annual hours released with implementation and running costs. It should also test revenue or customer experience effects, such as fewer late responses. Those benefits should not be claimed until measured. If the released time simply becomes unrecorded checking, the apparent saving was an accounting illusion. If experienced staff spend that time on high value technical conversations, the benefit may appear in a different line of the business.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01101",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01100",
+     "text": "What to take into the 2027 budget discussion",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01103",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01102",
+     "text": "The quiet change: evidence became part of the product",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01105",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01104",
+     "text": "The question “Does the model work?” sounds simple until the team asks what counts as working. A fluent answer can be wrong. A correct draft can arrive too late to matter. A system may perform well on clean historical records and struggle with today's incomplete customer files. During 2026, more leadership teams began to see evaluation as part of the operating design rather than a final test before purchase.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01107",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01106",
+     "text": "For a document workflow, that means keeping a representative set of cases, including exceptions, and checking whether the output is supported by the source. For a service workflow, it means measuring the customer's wait, the employee's review and correction time, and the number of cases escalated. For a manufacturing workflow, it may mean following a request through to a correct quotation or a resolved supplier issue. The model's score is only one part of the result.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01109",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01108",
+     "text": "Evidence should be collected at the unit of work that the business recognises. If a sales team needs a usable opportunity record, count accepted records, not merely generated summaries. If a claims team needs a sound decision, measure the accuracy of the final decision and the time taken to reach it. The employee who checks the output must be part of the measurement. A system that saves fifteen minutes drafting but adds twenty minutes of verification has changed the process, though not in the way its sponsor hoped.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01111",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01110",
+     "text": "This may sound less exciting than another model announcement. It is also the reason a midmarket company can make a sensible investment without owning a research lab. A disciplined baseline, an agreed quality threshold, and a clear owner reveal whether a modest workflow tool is useful. They also reveal when a sophisticated tool is answering the wrong business question.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01113",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01112",
+     "text": "What remained stubbornly human",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01115",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01114",
+     "text": "The year did not erase the importance of trust between teams. A finance leader still needs to believe that a new output can be traced to a source. A sales manager still needs someone to explain why an unusual customer request was handled differently. Employees still need to understand whether the new system removes a frustrating step or simply creates another screen to monitor.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01117",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01116",
+     "text": "The difference becomes obvious in handoffs. An AI generated summary may help a service agent prepare for a call, but an angry customer may need the agent to listen, make a judgment within policy, and take responsibility for the next step. A tool can identify a possible production anomaly, but a plant manager must decide whether to stop a line and investigate. The most useful AI designs make those boundaries clear instead of pretending every task can be folded into one automated flow.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01119",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01118",
+     "text": "That is a useful way to remember 2026. More systems became available, more enterprises reported using them, and the infrastructure around them grew. Yet the decisive questions inside a company remained practical: what work changes, how do we know the result is better, and who is accountable when it is not?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01121",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01120",
+     "text": "Start with the work already in motion. For each use case, ask five questions: Which outcome changed? How was it measured against a baseline? Who owns the workflow? What information and approvals does it need? What will it cost to run and maintain at full volume? If one of those answers is missing, fund the discovery work before a larger deployment.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01123",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01122",
+     "text": "Separate your proposed spend into four pots: process and data preparation, technology and integration, people and training, and ongoing assurance. The last pot includes evaluation, access review, monitoring, and time for staff to handle exceptions. A budget with only software licenses is incomplete even if the quoted license price is accurate.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01125",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01124",
+     "text": "Finally, set a stop rule. If the proposed system cannot improve the defined outcome within a realistic test period, or if its errors cannot be reviewed at an acceptable cost, do not scale it out of momentum. A stopped experiment that taught you where the process breaks can be a better use of 2026 than an unreliable tool carried into 2027.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01131",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01130",
+     "text": "The decision for leaders",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01133",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01132",
+     "text": "The honest 2026 review is a set of operational questions, not a list of model launches. What changed in the process? What did people use? What happened when the input was incomplete? Did customers or staff experience a better outcome? Can the business maintain the result when the pilot team steps away?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01138",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01135",
+     "_type": "link",
+     "href": "/services/ai-consultation/process-audit"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01134",
+     "text": "If your leadership team cannot answer those questions yet, a focused ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01136",
+     "text": "AI Process Audit and Roadmap",
+     "marks": [
+      "md01135"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md01137",
+     "text": " can help map one or two processes and sequence the next decisions. MagicWorks' AI Consultation is advisory. The build decision and execution partner remain yours.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01140",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01139",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md01144",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01142",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01141",
+     "text": "Deloitte India, State of AI in the Enterprise, India findings, 24 March 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01143",
+     "text": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html",
+     "marks": [
+      "md01142"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md01148",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01146",
+     "_type": "link",
+     "href": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150860&lang=3&reg=3"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01145",
+     "text": "Press Information Bureau, IndiaAI Mission factsheet, 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01147",
+     "text": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150860&lang=3&reg=3",
+     "marks": [
+      "md01146"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md01152",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01150",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01149",
+     "text": "Ministry of Electronics and Information Technology, Digital Personal Data Protection Rules, 2025. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01151",
+     "text": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+     "marks": [
+      "md01150"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md01156",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01154",
+     "_type": "link",
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01153",
+     "text": "NIST, AI Risk Management Framework. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01155",
+     "text": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "marks": [
+      "md01154"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md01160",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01158",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01157",
+     "text": "Deloitte India, How can a data first approach prevent AI projects from failing, 1 September 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01159",
+     "text": "https://www.deloitte.com/in/en/services/consulting/perspectives/how-can-a-data-first-approach-prevent-ai-projects-from-failing.html",
+     "marks": [
+      "md01158"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md01164",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01162",
+     "_type": "link",
+     "href": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01161",
+     "text": "International Labour Organization, Generative AI and Jobs, 20 May 2025. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01163",
+     "text": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+     "marks": [
+      "md01162"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md01168",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md01166",
+     "_type": "link",
+     "href": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md01165",
+     "text": "International Labour Organization, The impact of GenAI on jobs, productivity and work organization, 1 June 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md01167",
+     "text": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical",
+     "marks": [
+      "md01166"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "md01126",
+   "question": "What changed most for Indian businesses using AI in 2026?",
+   "answer": "The main shift was from access and demonstrations toward repeatable deployment. Surveys showed greater adoption and spending intent, while operators faced harder questions about data quality, integration, security, cost, and who owns the final decision."
+  },
+  {
+   "_key": "md01127",
+   "question": "Did the DPDP framework make AI use illegal or impossible?",
+   "answer": "No. The framework has staged commencement dates and obligations that depend on the situation. A business should map the personal data in a proposed workflow and seek advice on applicable requirements rather than make a blanket assumption about every AI tool."
+  },
+  {
+   "_key": "md01128",
+   "question": "Should a midmarket company build its own AI model in 2027?",
+   "answer": "Only if a specific commercial or technical reason justifies that expense. Many firms need a dependable workflow around an existing service more than they need a proprietary foundation model. Compare full cost, control, data handling, and exit options."
+  },
+  {
+   "_key": "md01129",
+   "question": "How should we judge whether our 2026 pilots were worthwhile?",
+   "answer": "Compare each pilot with its original baseline and decision rule. Include user adoption, error and review costs, process changes, and what the company learned. A successful demo without a route to production is useful learning, but it is not yet an operating benefit."
+  }
+ ]
+}

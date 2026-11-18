@@ -1,0 +1,1159 @@
+{
+ "key": "05",
+ "id": "insight-mohan-how-to-brief-board-on-ai",
+ "slug": "how-to-brief-board-on-ai",
+ "title": "How to Brief Your Board on AI Without Overselling or Underselling It",
+ "seoTitle": "How to Brief Your Board on AI with Evidence",
+ "excerpt": "A six slide structure for founders and COOs to explain AI progress, costs, risks, decisions, and stop conditions without overstating results.",
+ "publishedAt": "2026-12-22T03:30:00.000Z",
+ "image": "Docs/Blogs/Mohan/MagicWorks_Mohan_December_AI_Content_Package/featured_images/05_Board_Briefing.png",
+ "imageAlt": "A boardroom decision path links evidence, risk, cost, and an approval gate.",
+ "body": [
+  {
+   "_type": "block",
+   "_key": "md05002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05001",
+     "text": "A board pack can make a small AI pilot look bigger than it is. A screenshot of a fluent answer, a percentage reduction in task time, and a list of proposed uses can fill five impressive slides. Then a director asks how many employees actually use the system, what went wrong, and what it will cost at full volume. If management cannot answer, the presentation has promoted a demonstration into a business result.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05003",
+     "text": "The reverse mistake is possible too. A company may have quietly removed a recurring bottleneck, improved response times, and built a valuable internal capability, yet report only “AI pilot completed.” The board cannot allocate resources intelligently if it cannot see what changed.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05005",
+     "text": "For a founder or COO preparing a January 2027 board meeting, the objective is to give directors the evidence needed to make the next decision. The best briefing is neither a technology showcase nor a defensive list of caveats. It is a clear account of the business problem, measured outcome, cost, limitations, risks, and proposed next step.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05007",
+     "text": "The answer in brief",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05009",
+     "text": "Brief the board on AI as a portfolio of operating decisions. For each material use case, show the baseline, scope, evidence from real use, total cost, adoption, errors, risk controls, and the next decision requested. Distinguish a tested pilot from a live workflow. Label forecasts as forecasts. If the evidence is not strong enough to request a rollout, request a bounded discovery or test instead.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05012",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05011",
+     "text": "What a board should be able to decide",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05013",
+     "text": "Board members do not need to choose a prompt or compare model demos. They do need to understand where management is changing a consequential business process, how customer or employee data is handled, what controls exist, and what resources the change requires. They also need a way to tell whether the initiative is getting better or quietly accumulating cost.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05016",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05015",
+     "text": "Frame each item as a decision. “Continue the quotation pilot for another eight weeks with two additional product lines.” “Approve a capped integration budget subject to a security review.” “Stop the general chatbot trial and redirect its owner to the customer support knowledge base.” An information update can have no funding request, but it should still state what management will learn next.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05018",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05017",
+     "text": "This article is about the communication of a proposed or existing AI programme. A separate 2027 AI roadmap guide in this series addresses the decisions before the budget is set. A board briefing should not be used to conceal an unresolved strategy question behind polished slides.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05020",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05019",
+     "text": "Start with the operating problem",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05022",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05021",
+     "text": "In the first paragraph of the board note, say what the company is trying to improve. For example: “Our standard industrial quotations take a median of 2.8 working days from complete enquiry to approved response. Delays are concentrated in gathering product details and checking price versions. We tested AI assisted intake on one product line to see whether routine preparation can be shortened without increasing errors.”",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05024",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05023",
+     "text": "That paragraph gives the board a reason to care and a limit on the claim. The pilot was not an experiment in every aspect of sales. It was a test of routine preparation in one process. A director can now ask sensible questions about the baseline, the product line, the error definition, and whether those customers are representative.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05026",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05025",
+     "text": "If the problem is stated as “we must become an AI first organisation,” almost any spending will appear relevant. The board cannot judge whether the investment is proportionate or whether a simpler process change would have achieved the same result. Name the actual work.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05028",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05027",
+     "text": "Use a four column evidence table",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05030",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05029",
+     "text": "An effective use case summary can fit in four columns: baseline, observed result, limitation, and next decision. For a customer service workflow, baseline might be median resolution time and rework rate. Observed result might be the same measures for the subset of cases handled with AI assistance. Limitation might be that the trial involved only English requests and excluded escalations. Next decision might be whether to test two more languages and higher complexity cases.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05032",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05031",
+     "text": "Do not show only the best example. Provide the denominator: number of cases, share eligible, period observed, and comparison method. If you sampled 40 cases from one branch, say so. If the baseline came from a different season or team, say that too. The board may still support further testing, but it should know what the evidence can and cannot establish.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05033",
+     "text": "Beware the single productivity percentage. “Task time fell 50 percent” may exclude review and correction. “Accuracy reached 95 percent” may conceal the severity of the remaining five percent. “Employees use the tool” may mean that accounts were provisioned rather than that the system changed routine work. Pair each headline with the method and a quality measure.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05036",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05035",
+     "text": "Separate four stages of maturity",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05038",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05037",
+     "text": "Use consistent language across the portfolio. An idea has a defined problem but no test. A pilot has been tried with a bounded group and agreed measures. A production workflow is in actual use with support and controls. A scaled workflow operates across the planned locations or units and is monitored as normal business practice. A tool can be technically live without being adopted. Conversely, staff may use a general tool informally without the company having a governed production workflow.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05039",
+     "text": "One of the most consequential slides can be a simple count of use cases in each stage, with the cost and owner beside them. Directors can see whether the company has ten pilots and no route to production. They can also see whether management is concentrating on a few processes with evidence.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05042",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05041",
+     "text": "Do not call an initiative “scaled” because it has been offered to every employee. Ask whether a meaningful share of the target work is handled with it, whether the intended outcome improved, and whether the controls continue to work outside the original team.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05044",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05043",
+     "text": "Report what the board may not ask about first",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05046",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05045",
+     "text": "The first question from a director may be savings. Management should be ready with quality, adoption, and risk even if nobody asks. A tool that saves time but creates unreviewed customer errors is not delivering the outcome promised. A model that produces accurate drafts for a pilot team but is ignored elsewhere is not a company wide capability.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05051",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md05048",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05047",
+     "text": "The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05049",
+     "text": "Deloitte 2026 India findings",
+     "marks": [
+      "md05048"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05050",
+     "text": " reported that 94 percent of respondent organisations expected to increase AI spend over the following year, while security and compliance controls, data management, and compute ranked as leading scale priorities. The report describes its survey respondents, not your company's risk profile. Its relevance to the board is that controls and data costs are part of an operating investment, not optional expenses to reveal after the pilot.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05059",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md05053",
+     "_type": "link",
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+     "_key": "md05056",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05052",
+     "text": "For each material use case, include a short risk register. State the data involved, where it goes, what output could cause harm, who reviews it, how access is controlled, and what happens after an incident. The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05054",
+     "text": "NIST AI Risk Management Framework",
+     "marks": [
+      "md05053"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05055",
+     "text": " can help structure this review, although it is voluntary and not a substitute for the legal duties applicable in India. If personal data is involved, ask counsel to review the ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05057",
+     "text": "staged commencement of India's DPDP rules",
+     "marks": [
+      "md05056"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05058",
+     "text": " for the actual workflow.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05061",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05060",
+     "text": "Treat cost as an operating forecast",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05063",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05062",
+     "text": "A board paper should distinguish sunk pilot spending, requested one time investment, and forecast annual running cost. Show a base case and a plausible higher volume case where model or vendor costs depend on usage. Include the internal work of maintaining the process. The price on the vendor proposal is only one part of the cost.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05064",
+     "text": "If management claims time released, state what the organisation did with that time. Did it increase capacity without an additional hire? Did it shorten a queue? Did overtime fall? Did payroll expense actually change? A planning model can assign a value to capacity, but it must not describe a theoretical hour as cash saved. The distinction is especially important when the board is being asked to fund a wider rollout.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05067",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05066",
+     "text": "Suppose a pilot saved a measured 12 minutes of net preparation on 600 eligible monthly requests. That is 120 hours of capacity per month. If those hours were used to clear an overdue backlog, report the backlog change and the service effect. Do not call the 120 hours an equivalent salary saving unless the company has changed a real cost. These figures are illustrative, not a MagicWorks case study.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05069",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05068",
+     "text": "Tell the board what failed",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05071",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05070",
+     "text": "A good board briefing includes projects that stopped. If a tool performed poorly on mixed language customer requests, or if the necessary data could not be made reliable at a reasonable cost, the honest conclusion may be to stop or narrow the use case. That is an example of governing investment, not a confession that management made an error by testing.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05073",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05072",
+     "text": "Give the board a short account: what hypothesis was tested, what evidence contradicted it, what was spent, what can be reused, and what decision followed. A small failed test may prevent a large unproductive contract. If every initiative in the pack is green, the board should ask whether the thresholds are meaningful.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05078",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md05075",
+     "_type": "link",
+     "href": "/blog/ai-pilot-trap-portfolio-strategy"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05074",
+     "text": "The ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05076",
+     "text": "AI pilot trap",
+     "marks": [
+      "md05075"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05077",
+     "text": " on our site explores the cost of too many pilots. For a board, the related question is whether management has the discipline to end a pilot when evidence is weak and concentrate resources on the ones that can change an operating result.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05080",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05079",
+     "text": "A six slide structure for the January meeting",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05083",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05081",
+     "text": "Slide one: purpose and decisions.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05082",
+     "text": " List the decisions the board is being asked to make and any items for information only. Avoid an opening slide about AI market size unless it affects a specific company choice.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05086",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05084",
+     "text": "Slide two: portfolio at a glance.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05085",
+     "text": " Show each material use case, owner, maturity stage, spend to date, and next milestone. An item without an owner should be flagged as unresolved.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05089",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05087",
+     "text": "Slide three: evidence for the two or three most important cases.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05088",
+     "text": " Show the baseline, pilot or production result, volume, quality, adoption, and limitations. Use the four column format above.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05092",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05090",
+     "text": "Slide four: economics.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05091",
+     "text": " Separate setup, running cost, and the basis for any value estimate. Include a higher volume sensitivity. Do not add projected benefits from unrelated processes to make one project appear attractive.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05095",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05093",
+     "text": "Slide five: risk and people.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05094",
+     "text": " State data categories, third party dependencies, review boundaries, incident route, training, and the possible effect on roles. Explain which items need legal or security approval before launch.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05098",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05096",
+     "text": "Slide six: decision and next review.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05097",
+     "text": " Specify the amount, stage, owner, milestones, stop rule, and date the board will see the results again. A board request should be possible to approve, amend, or reject without guessing what management intends.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05100",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05099",
+     "text": "Additional technical details can sit in an appendix. A director who wants to inspect an evaluation set or vendor architecture should be able to find it, but the main narrative should remain about the business decision.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05102",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05101",
+     "text": "An illustrative board update",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05104",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05103",
+     "text": "Imagine a professional services firm that tested AI assisted document intake for three months. It handled 300 files from 20 engagements. Staff used the system on 210 eligible files. Net preparation time fell from an average of 28 minutes to 19 minutes on those eligible files after review and correction. The firm found two high severity classification errors, both caught before client delivery. It spent ₹4 lakh on setup and internal time and expects an annual running cost of ₹3 lakh at current volume. These are hypothetical figures for demonstration.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05106",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05105",
+     "text": "A weak board slide would say “AI reduced intake time by 32 percent, with 70 percent adoption.” A useful board slide would say that nine net minutes were saved on eligible files, 90 files were outside scope, two serious errors showed why review must remain, and the next test should expand the file types while preserving the approval boundary. The board can now decide whether another bounded test is justified. It cannot responsibly infer a full firm return from three months of partial data.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05108",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05107",
+     "text": "The briefing should also show the people consequence. If junior staff previously learned document structures during intake, management should explain how that learning will be preserved. If the new workflow makes a senior reviewer the bottleneck, the cost model must include the review work.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05115",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05114",
+     "text": "What good judgment looks like in the boardroom",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05117",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05116",
+     "text": "Put a decision threshold beside every request",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05119",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05118",
+     "text": "The board may approve discovery, a controlled pilot, a limited expansion, or a full operating commitment. These approvals should not use the same evidence threshold. A small discovery budget may be justified by an important unresolved question and a clear plan to answer it. A larger rollout budget needs evidence of repeatable quality, ownership, risk controls, user adoption, and economics under normal operating conditions.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05121",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05120",
+     "text": "Write the proposed threshold in the pack before the meeting. For a controlled pilot, management might commit to measuring response time, human correction time, and unacceptable error categories over a defined set of cases. For expansion, it might require the result to remain inside an agreed error limit across two sites and a seasonal peak. These are examples, not universal targets. The company must choose thresholds from the stakes of its own process.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05123",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05122",
+     "text": "This turns an abstract debate about whether AI is promising into a concrete choice about what the next tranche of money will buy. It also gives the board a reason to say yes to a smaller test while withholding approval for a premature rollout. If the threshold is missed, management can explain whether the cause was data, process design, vendor performance, or an unsuitable use case. The next action then follows the evidence.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05125",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05124",
+     "text": "Report a downside scenario without turning it into a scare story",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05127",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05126",
+     "text": "Directors need to know what happens when a model produces a plausible mistake or when the provider is unavailable. Show the worst credible operational consequence for the proposed use case, the control that would detect it, and the person who can stop the workflow. If the use case drafts internal meeting summaries, the downside may be correction effort and misplaced confidence. If it influences a customer commitment or a regulated decision, the consequences and controls are more serious.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05129",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05128",
+     "text": "Describe an incident response in ordinary language. Who receives an alert? How are affected outputs identified? Can staff return to a manual process? Who informs a customer if an error has crossed the boundary? How is the system restarted after the cause is understood? A risk register with dozens of labels is less useful than a clear answer to these questions.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05131",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05130",
+     "text": "The board should also see concentration risk. If several workflows depend on one model provider, one data pipeline, or one person who maintains prompts and integrations, a local pilot can create a company wide dependency. The cost of that dependency belongs in the investment case. Management does not need to claim it can remove every risk. It needs to demonstrate that it knows which risks it is accepting and how it will find out when conditions change.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05133",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05132",
+     "text": "Give the board a way to check the story next quarter",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05135",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05134",
+     "text": "End the briefing with a short list of promises that can be checked. State the owner, baseline, target range, evidence date, and stop condition for each initiative. Avoid targets such as “increase AI adoption” without saying what useful work the adoption is meant to produce. A team can generate thousands of outputs while making a process slower or less trustworthy.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05137",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05136",
+     "text": "At the next meeting, show the same measures and explain changes. If a pilot was stopped, say what was learned and what money was saved by stopping it. If the model's cost rose or the quality fell, show the revised economics. If staff found a safer use case, describe why the plan changed. This continuity gives directors a way to distinguish disciplined learning from a fresh presentation designed to make every quarter look successful.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05139",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05138",
+     "text": "The board's confidence should come from management's ability to distinguish a useful trial from a durable operating result. It should hear what changed, what remained difficult, and which decision is now justified. A small, credible gain with a clear next step is more valuable than a large, unsupported return percentage.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05144",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md05141",
+     "_type": "link",
+     "href": "/services/ai-consultation"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05140",
+     "text": "If you need an independent assessment of a proposed AI programme before the next board meeting, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05142",
+     "text": "MagicWorks AI Consultation",
+     "marks": [
+      "md05141"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "md05143",
+     "text": " can help map the processes, challenge assumptions, and build a defensible sequence of decisions. The advice is separate from implementation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05146",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05145",
+     "text": "Editorial note on the example",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05148",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05147",
+     "text": "The board update above is illustrative. It is designed to show the level of specificity a director can question, not to imply that a MagicWorks client has achieved those numbers. Before using the structure in an actual meeting, replace every example with an approved baseline, a named owner, and evidence from the company's own records. Where a measure is unavailable, say that it is unavailable and give the date on which management expects to collect it. A blank cell can be honest. A made up percentage is a governance problem.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05150",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05149",
+     "text": "The board pack should travel with a short appendix containing definitions of each metric and the exceptions excluded from the headline figure. If different departments count “completed requests” differently, agree on a definition before comparing their results. Directors should be able to ask for a small sample of source records and trace the reported outcome. That is what makes the briefing useful after the meeting is over.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05152",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05151",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "md05156",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md05154",
+     "_type": "link",
+     "href": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05153",
+     "text": "Deloitte India, State of AI in the Enterprise, India findings, 24 March 2026. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05155",
+     "text": "https://www.deloitte.com/in/en/about/press-room/indian-enterprises-lead-global-peers-in-at-scale-ai-adoption-across-most-functions.html",
+     "marks": [
+      "md05154"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md05160",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md05158",
+     "_type": "link",
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05157",
+     "text": "NIST, AI Risk Management Framework. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05159",
+     "text": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "marks": [
+      "md05158"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "md05164",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "md05162",
+     "_type": "link",
+     "href": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "md05161",
+     "text": "Ministry of Electronics and Information Technology, Digital Personal Data Protection Rules, 2025. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "md05163",
+     "text": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+     "marks": [
+      "md05162"
+     ]
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "md05109",
+   "question": "How does this differ from ordinary software automation?",
+   "answer": "Explain the specific task in which the model interprets or generates content, and what the surrounding workflow does with that output. If fixed rules can solve the problem more reliably, the board should know why AI was proposed."
+  },
+  {
+   "_key": "md05110",
+   "question": "What evidence supports the return estimate?",
+   "answer": "Show the baseline, eligible volume, measured time or quality change, review cost, and assumptions for full operation. Separate measured results from forecasts and identify the range of outcomes."
+  },
+  {
+   "_key": "md05111",
+   "question": "What can go wrong at scale?",
+   "answer": "Discuss data quality, access, inaccurate output, vendor cost, staff adoption, and process exceptions. Identify controls and a named owner for each material risk. Do not offer a generic assurance that humans remain in the loop without explaining what they check."
+  },
+  {
+   "_key": "md05112",
+   "question": "What would make management stop?",
+   "answer": "State the threshold before the next stage begins. Examples include an unacceptable rate of consequential errors, net cost above the value of the process improvement, or usage so low that the promised outcome cannot be reached."
+  },
+  {
+   "_key": "md05113",
+   "question": "Will the system change staffing?",
+   "answer": "Say what has been measured, which tasks change, and what decisions remain open. A pilot's time savings do not automatically translate into a headcount decision. A separate AI headcount guide in this series gives a method for reviewing roles."
+  }
+ ]
+}
