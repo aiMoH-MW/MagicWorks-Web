@@ -54,6 +54,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
   { url: `${base}/insights/reports/ai-for-professional-services`,                changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/ai-native-website-spec-sheet`,                changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/ai-readiness-playbook`,                       changeFrequency: "monthly", priority: 0.8 },
+  { url: `${base}/insights/reports/ai-pilot-to-scale-playbook`,                  changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/manufacturers-growth-playbook`,               changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/commission-tier-performance-marketing-playbook`, changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/platform-strategy-checklist`,                 changeFrequency: "monthly", priority: 0.8 },

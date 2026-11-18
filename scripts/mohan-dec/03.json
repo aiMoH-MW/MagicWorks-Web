@@ -1592,6 +1592,54 @@
    ],
    "listItem": "number",
    "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mdcta001",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mdcta002",
+     "text": "Download the full playbook",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mdcta003",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mdcta004",
+     "_type": "link",
+     "href": "/insights/reports/ai-pilot-to-scale-playbook"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mdcta005",
+     "text": "This article is the short version. The full 14 page playbook includes the six gates, the 90 day plan, a rollout decision memo and a steering group checklist. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "mdcta006",
+     "text": "Get the free AI Pilot to Scale Playbook (PDF)",
+     "marks": [
+      "mdcta004"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mdcta007",
+     "text": ".",
+     "marks": []
+    }
+   ]
   }
  ],
  "faq": [

@@ -77,6 +77,23 @@ const PLAYBOOKS: Playbook[] = [
     ],
   },
   {
+    cat: "ai",
+    catLabel: "AI Consultation",
+    title: "The AI Pilot to Scale Playbook",
+    description:
+      "How to move one successful AI pilot into company wide operation. Six scale gates, a 90 day expansion plan, and a rollout decision memo for COOs and operators.",
+    meta: ["14 pages", "20 min read", "COOs, process owners, finance leads"],
+    href: "/insights/reports/ai-pilot-to-scale-playbook",
+    cta: "Get the playbook",
+    preview: [
+      "Six gates to test scale readiness",
+      "Net capacity and full operating cost",
+      "90 day expansion plan in waves",
+      "Stop rules and ownership",
+      "Rollout decision memo and checklist",
+    ],
+  },
+  {
     cat: "platform",
     catLabel: "Platform Consultation",
     title: "Platform Strategy Checklist: 22 Decisions Before You Build",
