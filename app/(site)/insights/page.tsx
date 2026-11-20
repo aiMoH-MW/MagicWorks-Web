@@ -99,7 +99,7 @@ export default async function InsightsPage() {
                     className="group bg-white border border-[#D8D8DE] rounded-[10px] overflow-hidden no-underline hover:-translate-y-[3px] hover:shadow-[0_14px_40px_rgba(42,27,92,0.10)] transition-all flex flex-col"
                   >
                     {thumb && (
-                      <div className="relative h-[200px] overflow-hidden">
+                      <div className="relative aspect-[5/2] overflow-hidden bg-[#EDE9F7]">
                         <Image
                           src={thumb}
                           alt={a.coverImageAlt ?? a.title}
