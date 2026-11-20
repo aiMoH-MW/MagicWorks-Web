@@ -117,12 +117,15 @@ export default function ContactForm() {
             htmlFor="phone"
             className="block text-[12px] uppercase tracking-[0.12em] text-[#3F3F4A] mb-1"
           >
-            Phone
+            Phone *
           </label>
           <input
             id="phone"
             name="phone"
             type="tel"
+            required
+            pattern="[+0-9 ()\-]{10,}"
+            title="Please enter a valid phone number (at least 10 digits)"
             value={form.phone}
             onChange={handleChange}
             className="w-full border border-[#D8D8DE] rounded-[6px] px-4 py-3 text-[15px] text-[#1A1A22] focus:outline-none focus:border-[#5B3FBE] transition-colors"
@@ -134,12 +137,13 @@ export default function ContactForm() {
             htmlFor="company"
             className="block text-[12px] uppercase tracking-[0.12em] text-[#3F3F4A] mb-1"
           >
-            Company
+            Company *
           </label>
           <input
             id="company"
             name="company"
             type="text"
+            required
             value={form.company}
             onChange={handleChange}
             className="w-full border border-[#D8D8DE] rounded-[6px] px-4 py-3 text-[15px] text-[#1A1A22] focus:outline-none focus:border-[#5B3FBE] transition-colors"
@@ -153,11 +157,12 @@ export default function ContactForm() {
           htmlFor="pillar"
           className="block text-[12px] uppercase tracking-[0.12em] text-[#3F3F4A] mb-1"
         >
-          What are you most interested in?
+          What are you most interested in? *
         </label>
         <select
           id="pillar"
           name="pillar"
+          required
           value={form.pillar}
           onChange={handleChange}
           className="w-full border border-[#D8D8DE] rounded-[6px] px-4 py-3 text-[15px] text-[#1A1A22] bg-white focus:outline-none focus:border-[#5B3FBE] transition-colors"
@@ -176,11 +181,12 @@ export default function ContactForm() {
           htmlFor="message"
           className="block text-[12px] uppercase tracking-[0.12em] text-[#3F3F4A] mb-1"
         >
-          Tell us about your goals
+          Tell us about your goals *
         </label>
         <textarea
           id="message"
           name="message"
+          required
           rows={4}
           value={form.message}
           onChange={handleChange}
@@ -189,7 +195,7 @@ export default function ContactForm() {
         />
       </div>
 
-      {/* Honeypot — hidden from humans, bots fill it */}
+      {/* Honeypot: hidden from humans, bots fill it */}
       <input
         name="_gotcha"
         type="text"

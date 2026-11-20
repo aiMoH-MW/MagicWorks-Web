@@ -82,7 +82,7 @@ export default function BlogClient({ articles }: { articles: Article[] }) {
               >
                 <Link href={"/blog/" + a.slug.current} className="no-underline flex flex-col flex-1">
                   {thumb && (
-                    <div className="relative h-[200px] overflow-hidden">
+                    <div className="relative aspect-[5/2] overflow-hidden bg-[#EDE9F7]">
                       <Image
                         src={thumb}
                         alt={a.coverImageAlt ?? a.title}
