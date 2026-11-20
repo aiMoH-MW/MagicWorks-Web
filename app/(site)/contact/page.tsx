@@ -156,7 +156,7 @@ export default function ContactPage() {
                 Serving clients across India: Mumbai, Bangalore, Hyderabad, Delhi-NCR. Offshore: Europe & USA.
               </p>
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=18.5195,73.7898"
+                href="https://www.google.com/maps/dir/?api=1&destination=MagicWorks+IT+Solutions+Pvt.+Ltd.,+Office+201,+Vasant+Bahawa,+Chandani+Chowk,+Bavdhan,+Pune+411021"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 mt-4 text-[#5B3FBE] font-semibold text-[13px] no-underline hover:underline"
@@ -165,7 +165,7 @@ export default function ContactPage() {
               </a>
               <iframe
                 title="MagicWorks IT Solutions office location"
-                src="https://www.google.com/maps?q=18.5195,73.7898&z=15&output=embed"
+                src="https://www.google.com/maps?q=MagicWorks+IT+Solutions+Pvt.+Ltd.,+Office+201,+Vasant+Bahawa,+Chandani+Chowk,+Bavdhan,+Pune+411021&z=16&output=embed"
                 width="100%"
                 height="220"
                 style={{ border: 0, marginTop: "16px", borderRadius: "10px" }}

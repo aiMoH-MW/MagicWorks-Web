@@ -233,7 +233,7 @@ export default function CookiesPage() {
               <div className="bg-white border border-[#D8D8DE] border-l-4 border-l-[#5B3FBE] rounded-[10px] p-6">
                 <p className="font-semibold text-[15px] text-[#2A1B5C] mb-3">MagicWorks IT Solutions Pvt. Ltd.</p>
                 <div className="space-y-2 text-[14px]">
-                  <p className="text-[#3F3F4A]">201, Vasant Bahawa, Survey No. 20, Near La Valle Casa, Bavdhan, Pune, Maharashtra, India</p>
+                  <p className="text-[#3F3F4A]">201, Vasant Bahawa, Survey No. 20, Near CCD, Chandani Chowk, Bavdhan, Pune, Maharashtra, India</p>
                   <p className="flex items-center gap-2 flex-wrap">
                     <span className="text-[#9A9AA8]">Email:</span>
                     <ContactImage text="info@magicworksitsolutions.com" href="mailto:info@magicworksitsolutions.com" />
@@ -251,7 +251,7 @@ export default function CookiesPage() {
           <div className="border-t border-[#D8D8DE] pt-10">
             <div className="space-y-1 text-[13px] text-[#9A9AA8] leading-[1.7]">
               <p><strong className="text-[#3F3F4A]">MagicWorks IT Solutions Pvt. Ltd.</strong></p>
-              <p>201, Vasant Bahawa, Survey No. 20, Near La Valle Casa, Bavdhan, Pune, Maharashtra, India</p>
+              <p>201, Vasant Bahawa, Survey No. 20, Near CCD, Chandani Chowk, Bavdhan, Pune, Maharashtra, India</p>
               <p>CIN: U72200PN2012PTC144846 &nbsp;·&nbsp; GSTIN: 27AAICM2623C1ZT</p>
             </div>
           </div>

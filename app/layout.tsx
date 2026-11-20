@@ -89,7 +89,7 @@ const organizationSchema = {
     addressCountry: "IN",
     postalCode: "411021",
   },
-  geo: { "@type": "GeoCoordinates", latitude: 18.5195, longitude: 73.7898 },
+  geo: { "@type": "GeoCoordinates", latitude: 18.509751, longitude: 73.781758 },
   areaServed: [
     { "@type": "Country", name: "India" },
     { "@type": "City", name: "Pune" },

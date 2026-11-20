@@ -167,7 +167,7 @@ export default function DisclaimerPage() {
           <div className="border-t border-[#D8D8DE] pt-10">
             <div className="space-y-1 text-[13px] text-[#9A9AA8] leading-[1.7]">
               <p><strong className="text-[#3F3F4A]">MagicWorks IT Solutions Pvt. Ltd.</strong></p>
-              <p>201, Vasant Bahawa, Survey No. 20, Near La Valle Casa, Bavdhan, Pune, Maharashtra, India</p>
+              <p>201, Vasant Bahawa, Survey No. 20, Near CCD, Chandani Chowk, Bavdhan, Pune, Maharashtra, India</p>
               <p>CIN: U72200PN2012PTC144846 &nbsp;·&nbsp; GSTIN: 27AAICM2623C1ZT</p>
             </div>
           </div>

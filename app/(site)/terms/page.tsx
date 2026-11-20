@@ -356,7 +356,7 @@ export default function TermsPage() {
                 <div className="space-y-2 text-[14px]">
                   <p><span className="text-[#9A9AA8]">Name:</span> <span className="text-[#3F3F4A] font-medium">Sudhir Dilip Dixit</span></p>
                   <p><span className="text-[#9A9AA8]">Organisation:</span> <span className="text-[#3F3F4A]">MagicWorks IT Solutions Pvt. Ltd.</span></p>
-                  <p><span className="text-[#9A9AA8]">Address:</span> <span className="text-[#3F3F4A]">201, Vasant Bahawa, Survey No. 20, Near La Valle Casa, Bavdhan, Pune, Maharashtra, India</span></p>
+                  <p><span className="text-[#9A9AA8]">Address:</span> <span className="text-[#3F3F4A]">201, Vasant Bahawa, Survey No. 20, Near CCD, Chandani Chowk, Bavdhan, Pune, Maharashtra, India</span></p>
                   <p className="flex items-center gap-2 flex-wrap">
                     <span className="text-[#9A9AA8]">Email:</span>
                     <ContactImage text="info@magicworksitsolutions.com" href="mailto:info@magicworksitsolutions.com" />
@@ -374,7 +374,7 @@ export default function TermsPage() {
           <div className="border-t border-[#D8D8DE] pt-10">
             <div className="space-y-1 text-[13px] text-[#9A9AA8] leading-[1.7]">
               <p><strong className="text-[#3F3F4A]">MagicWorks IT Solutions Pvt. Ltd.</strong></p>
-              <p>201, Vasant Bahawa, Survey No. 20, Near La Valle Casa, Bavdhan, Pune, Maharashtra, India</p>
+              <p>201, Vasant Bahawa, Survey No. 20, Near CCD, Chandani Chowk, Bavdhan, Pune, Maharashtra, India</p>
               <p>CIN: U72200PN2012PTC144846 &nbsp;·&nbsp; GSTIN: 27AAICM2623C1ZT</p>
             </div>
           </div>

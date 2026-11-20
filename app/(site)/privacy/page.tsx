@@ -414,7 +414,7 @@ export default function PrivacyPage() {
                 <div className="space-y-2 text-[14px]">
                   <p><span className="text-[#9A9AA8]">Name:</span> <span className="text-[#3F3F4A] font-medium">Sudhir Dilip Dixit</span></p>
                   <p><span className="text-[#9A9AA8]">Organisation:</span> <span className="text-[#3F3F4A]">MagicWorks IT Solutions Pvt. Ltd.</span></p>
-                  <p><span className="text-[#9A9AA8]">Address:</span> <span className="text-[#3F3F4A]">201, Vasant Bahawa, Survey No. 20, Near La Valle Casa, Bavdhan, Pune, Maharashtra, India</span></p>
+                  <p><span className="text-[#9A9AA8]">Address:</span> <span className="text-[#3F3F4A]">201, Vasant Bahawa, Survey No. 20, Near CCD, Chandani Chowk, Bavdhan, Pune, Maharashtra, India</span></p>
                   <p className="flex items-center gap-2 flex-wrap">
                     <span className="text-[#9A9AA8]">Email:</span>
                     <ContactImage text="info@magicworksitsolutions.com" href="mailto:info@magicworksitsolutions.com" />
