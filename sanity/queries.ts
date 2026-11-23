@@ -11,7 +11,9 @@ export async function getAllInsights() {
         externalCoverImageUrl,
         "author": author->{ name, role, "photo": photo.asset->url, "slug": slug.current },
         "coverImage": coverImage.asset->url,
-        "coverImageAlt": coverImage.alt
+        "coverImageAlt": coverImage.alt,
+        "cardImage": cardImage.asset->url,
+        "cardImageAlt": cardImage.alt
       }`
     );
     console.log("[Sanity] getAllInsights returned:", results?.length ?? 0, "docs");

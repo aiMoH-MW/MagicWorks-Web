@@ -22,6 +22,8 @@ type Article = {
   publishedAt: string;
   coverImage?: string;
   coverImageAlt?: string;
+  cardImage?: string;
+  cardImageAlt?: string;
   externalCoverImageUrl?: string;
   author?: { name: string; slug?: string; photo?: string };
 };
@@ -74,7 +76,7 @@ export default function BlogClient({ articles }: { articles: Article[] }) {
       ) : (
         <div className="grid md:grid-cols-3 gap-8">
           {filtered.map((a, index) => {
-            const thumb = a.coverImage ?? a.externalCoverImageUrl;
+            const thumb = a.cardImage ?? a.coverImage ?? a.externalCoverImageUrl;
             return (
               <div
                 key={a._id}
@@ -82,10 +84,10 @@ export default function BlogClient({ articles }: { articles: Article[] }) {
               >
                 <Link href={"/blog/" + a.slug.current} className="no-underline flex flex-col flex-1">
                   {thumb && (
-                    <div className="relative aspect-[5/2] overflow-hidden bg-[#EDE9F7]">
+                    <div className={`relative ${a.cardImage ? "aspect-[3/2]" : "aspect-[5/2]"} overflow-hidden bg-[#EDE9F7]`}>
                       <Image
                         src={thumb}
-                        alt={a.coverImageAlt ?? a.title}
+                        alt={(a.cardImage ? a.cardImageAlt : a.coverImageAlt) ?? a.title}
                         fill
                         className="object-cover"
                         sizes="(max-width: 768px) 100vw, 33vw"

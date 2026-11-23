@@ -101,6 +101,16 @@ export const insight = defineType({
       ],
     }),
     defineField({
+      name: "cardImage",
+      title: "Card Image (blog listing only, 1200 x 800)",
+      description: "Optional. Shown only on blog and insights listing cards. The article page keeps using the Cover Image.",
+      type: "image",
+      options: { hotspot: true },
+      fields: [
+        defineField({ name: "alt", title: "Alt text", type: "string" }),
+      ],
+    }),
+    defineField({
       name: "body",
       title: "Body",
       type: "array",
