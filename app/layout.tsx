@@ -6,6 +6,7 @@ import ChatWidget from "@/components/ChatWidget";
 import CookieBanner from "@/components/CookieBanner";
 import AttributionCapture from "@/components/AttributionCapture";
 import LazyGTM from "@/components/LazyGTM";
+import WebVitalsReporter from "@/components/WebVitalsReporter";
 import "./globals.css";
 
 const GTM_ID = "GTM-W75DJC";
@@ -234,6 +235,7 @@ try{
         <CookieBanner />
         <AttributionCapture />
         <LazyGTM />
+        <WebVitalsReporter />
       </body>
     </html>
   );
