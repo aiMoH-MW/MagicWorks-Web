@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { NEWSLETTERS } from "@/lib/newsletters";
 import { getInsightSlugs, getAllCaseStudies, getActiveJobOpenings, getGatedInsights, getTeamMemberSlugs } from "@/sanity/queries";
 
 const base = "https://magicworksitsolutions.com";
@@ -49,6 +50,8 @@ const staticRoutes: MetadataRoute.Sitemap = [
   { url: `${base}/work`,                                                         changeFrequency: "weekly",  priority: 0.85 },
   { url: `${base}/blog`,                                                         changeFrequency: "daily",   priority: 0.85 },
   { url: `${base}/insights/reports`,                                             changeFrequency: "monthly", priority: 0.7 },
+  { url: `${base}/newsletter`,                                                    changeFrequency: "monthly", priority: 0.7 },
+  ...NEWSLETTERS.map((n) => ({ url: `${base}/newsletter/${n.slug}`, changeFrequency: "yearly" as const, priority: 0.6 })),
   { url: `${base}/insights/whitepapers`,                                         changeFrequency: "monthly", priority: 0.7 },
   { url: `${base}/insights/reports/ai-search-visibility-playbook`,               changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/ai-for-professional-services`,                changeFrequency: "monthly", priority: 0.8 },
