@@ -1,0 +1,1280 @@
+{
+ "key": "pricing",
+ "id": "insight-swapnil-marketplace-pricing-models-india-commission-subscription-hybrid",
+ "slug": "marketplace-pricing-models-india-commission-subscription-hybrid",
+ "title": "Marketplace Pricing Models in India: Commission, Subscription, or Hybrid, What Actually Works by Category",
+ "seoTitle": "Marketplace Pricing Models India: Commission vs Subscription",
+ "excerpt": "Commission, subscription or hybrid? What works for Indian marketplaces across edtech, B2B sourcing and wellness, with the trade-offs named honestly.",
+ "subtitle": "Three pricing models, honestly described, then applied by category to edtech, B2B sourcing and wellness. Written for the founder making the monetisation decision for the first time or revisiting it for 2027.",
+ "publishedAt": "2026-12-08T02:30:00.000Z",
+ "image": "Docs/Blogs/Swapnil/Dec/Blog_Marketplace_Pricing_Models_India_Commission_Subscription/MWITS_Blog_banner_image.jpg",
+ "card": "Docs/Blogs/Swapnil/Dec/Blog_Marketplace_Pricing_Models_India_Commission_Subscription/MWITS_Blog_ Thumnail_Image.png",
+ "imageAlt": "Three differently sized jars on a shelf with handwritten price tags, comparing three marketplace pricing approaches",
+ "tags": [
+  "marketplace pricing models india",
+  "marketplace commission vs subscription",
+  "marketplace monetization india",
+  "two-sided marketplace pricing",
+  "platform business pricing model",
+  "marketplace take rate india",
+  "marketplace revenue model"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "sdpri002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri001",
+     "text": "Within the first three months of a marketplace's life, the founder usually makes the pricing decision. Commission on every transaction, subscription for platform access, or some combination of the two. The decision is almost always made quickly, often by borrowing the pricing model of the most visible competitor in the category, and rarely revisited until the unit economics start pushing back.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri003",
+     "text": "By month twelve to eighteen, roughly a third of marketplace founders we work with in Pillar 04 are quietly wondering whether they made the right call. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri004",
+     "text": "The pricing model decides who pays, how often, for what, and whether the business captures value durably or captures it once and watches it leak.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri005",
+     "text": " It is one of the three or four decisions that genuinely compounds across the life of the marketplace, and it is the one most commonly made by copying somebody else rather than by reasoning from the specifics.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri008",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri007",
+     "text": "This piece is written as a reset on that decision. The three main pricing models for Indian marketplaces, honestly described. The specific variables that decide which one fits your business. And then the direct recommendations for three categories MagicWorks works in: edtech, B2B sourcing, and wellness. The piece is opinionated, by design. A pricing-models piece that refuses to recommend anything is a taxonomy, not a decision aid.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri010",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri009",
+     "text": "The three models · honestly described",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri012",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri011",
+     "text": "Commission (transaction-based)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri013",
+     "text": "The marketplace earns a percentage of each transaction that happens through the platform. Take-rates in Indian marketplaces typically range between 5 and 25 percent depending on category, with higher take-rates where the platform adds more operational value (fulfilment, verification, dispute resolution) and lower where the platform is largely a matching mechanism.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri017",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri015",
+     "text": "Where it works:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri016",
+     "text": " high-frequency transactions, clear transaction value, situations where the buyer and seller cannot easily transact without the platform, and where the platform's operational work per transaction scales reasonably with transaction value.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri020",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri018",
+     "text": "Where it fails:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri019",
+     "text": " low-frequency transactions (the platform has to re-earn revenue every time), relationships that move off-platform after the first match, categories where the transaction value is ambiguous or negotiated outside the platform, and marketplaces that operate as discovery engines without fulfilment.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri023",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri021",
+     "text": "The hidden failure mode:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri022",
+     "text": " commission pricing creates a direct incentive for the two sides to transact outside the platform after they have met. For any marketplace where the buyer and seller end up with ongoing direct contact (phone numbers, email, WhatsApp), commission alone is a leaky business model.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri025",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri024",
+     "text": "Subscription (access-based)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri027",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri026",
+     "text": "One or both sides of the market pays a flat or tiered fee for platform access, typically monthly or annual. Pricing varies widely, from low-tier access at a few hundred rupees per month for individual users to high-tier enterprise pricing at several lakh rupees per month for business accounts.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri030",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri028",
+     "text": "Where it works:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri029",
+     "text": " platforms where ongoing access to the platform itself is the value (discovery, data, tools, community), categories where users would use the platform frequently if it were free, and situations where the paying side has clear budget authority for a recurring line item.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri033",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri031",
+     "text": "Where it fails:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri032",
+     "text": " platforms where usage is sporadic (users forget to use what they are paying for and churn), categories where the paying side resists recurring fees culturally or structurally, and situations where value capture should be aligned to transaction volume rather than to time.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri036",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri034",
+     "text": "The hidden failure mode:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri035",
+     "text": " subscription pricing decouples the platform's revenue from its utility delivery. A subscriber who pays and does not use the platform is still generating revenue, which can mask product problems that would be visible under a transaction-based model.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri038",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri037",
+     "text": "Hybrid (combination)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri039",
+     "text": "A base subscription plus transaction commission, or free access plus transaction commission with premium subscription tiers, or any other structured combination. In practice, most Indian marketplaces that scale successfully end up here, but many arrive by accident rather than design.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri043",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri041",
+     "text": "Where it works:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri042",
+     "text": " categories where the platform wants to align incentives (subscription makes access committed, commission aligns revenue to activity), situations where one side is budget-constrained and the other is transaction-sensitive, and marketplaces that provide different value at different engagement levels.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri046",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri044",
+     "text": "Where it fails:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri045",
+     "text": " when the two components are poorly scoped and either feels like a tax on top of the other. Hybrid models require clearer value articulation than either pure model, and founders who implement them without that articulation tend to get the worst of both complaints.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri049",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri047",
+     "text": "The hidden failure mode:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri048",
+     "text": " complexity. A clean commission or subscription model can be explained in one sentence. A hybrid model that requires a pricing-page comparison table to understand is a model that will be mis-remembered by buyers, mis-explained by the sales team, and under-bought at every tier.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri051",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri050",
+     "text": "What decides which model fits your marketplace",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri053",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri052",
+     "text": "Before the category-specific recommendations, five variables that decide the choice. The founder who can answer these honestly can usually arrive at the right pricing model without needing the category recommendations at all.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri056",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri054",
+     "text": "Transaction frequency per user per period.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri055",
+     "text": " Daily transactions (gig platforms, food delivery) support commission cleanly. Monthly or quarterly transactions (B2B sourcing, real estate) usually need subscription or hybrid because commission alone leaves too much revenue dependent on a transaction that may or may not happen in any given month.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri059",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri057",
+     "text": "Transaction value.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri058",
+     "text": " High-value, low-frequency transactions often support higher commissions because the platform's work per transaction justifies it. Low-value, high-frequency transactions need low commissions and work best with clean execution rather than hybrid complexity.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri062",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri060",
+     "text": "Which side has the pain and the budget.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri061",
+     "text": " The side that is paying should be the side that gets the most ongoing value and has clear budget authority. Platforms that charge the side without budget authority typically underperform.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri063",
+     "text": "Does the relationship continue off-platform.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri064",
+     "text": " If buyer and seller tend to move the ongoing relationship off-platform after the first match, commission pricing leaks. Either add fulfilment and value to keep the relationship on-platform, or move to subscription where the leakage does not matter.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri068",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri066",
+     "text": "What operational value does the platform add per transaction.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri067",
+     "text": " Pure matching (introduction, nothing else) supports low take-rates only. Matching plus verification, payments, fulfilment, dispute resolution supports higher take-rates and defends them against competitive pressure.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri070",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri069",
+     "text": "Edtech marketplaces · What actually works",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri072",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri071",
+     "text": "For Indian edtech marketplaces, the honest answer is that the model has to shift based on what the platform is actually selling.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri075",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri073",
+     "text": "For self-paced content libraries:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri074",
+     "text": " subscription remains the correct model, but with the strategic caveat that subscription pricing is under pressure through 2027 as the category shifts from library-size value to outcome-accountability value, as covered in the December trends piece. Subscription-only edtech marketplaces will need to defend pricing by investing in reporting, outcomes measurement, and curated-path depth rather than library breadth.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri080",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri076",
+     "text": "For live-tutoring and 1:1 coaching marketplaces:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri077",
+     "text": " commission works better, because the transaction is high-value, the platform adds real operational value (scheduling, payments, dispute resolution, quality control), and the buyer-tutor relationship, left to commission alone, is prone to moving off-platform. The specific move that defends commission in this category is ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri078",
+     "text": "variable commission tied to platform-value retention",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri079",
+     "text": ": lower commission on repeat sessions with the same tutor, higher commission on new introductions, which keeps the acquisition economics working even when some ongoing relationships leak.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri083",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri081",
+     "text": "For enterprise L&D marketplaces:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri082",
+     "text": " hybrid is almost always correct. Subscription for the enterprise buyer (access to the catalogue, admin tools, reporting), commission or per-seat fees on the delivery side. The enterprise buyer has clear budget authority for recurring software fees. The learning-provider side has clear per-transaction economics. The hybrid aligns both.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri086",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri084",
+     "text": "The 2027 edtech-specific recommendation:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri085",
+     "text": " edtech marketplaces entering 2027 with pure subscription models should test an outcome-tied revenue component. Not necessarily full outcome-based pricing, which is difficult to operate, but a premium tier that includes outcome reporting and defends subscription pricing against the category shift.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri088",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri087",
+     "text": "B2B sourcing and trade marketplaces · What actually works",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri090",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri089",
+     "text": "For Indian B2B sourcing and trade marketplaces, the pricing-model question has become more specific than the generic commission-vs-subscription debate suggests.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri093",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri091",
+     "text": "Pure commission has largely failed in this category",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri092",
+     "text": " because the buyer-vendor relationship routinely moves off-platform after the first match, as covered in both the July 2026 piece on B2B sourcing trust and the October 2026 piece on first vendor-call discipline. Commission-only marketplaces earn once per match and leave the ongoing economics on the table.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri096",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri094",
+     "text": "Pure subscription on the vendor side works modestly",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri095",
+     "text": " but caps at the willingness-to-pay of the median vendor, which in most B2B Indian categories is lower than founders assume. Vendors will pay for lead generation if the leads convert; they will not pay for directory listing alone.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri099",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri097",
+     "text": "The pricing model that works in B2B sourcing in 2027 is hybrid, with the subscription component buying the vendor something concrete.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri098",
+     "text": " Specifically: subscription tiers that include verification badges, priority placement, enhanced analytics, or early access to RFQs; plus transaction commission on verified fulfilment-layer transactions where the marketplace has actually added value beyond the match.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri101",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri100",
+     "text": "The key insight for B2B sourcing in 2027 is the one covered in the December trends piece: the marketplaces that will defend take-rate are those that move from pure matching to transaction fulfilment. The pricing model has to reflect that shift. A matching-only marketplace cannot defend hybrid pricing because it has not added enough value for both components to feel justified. A fulfilment-integrated marketplace can.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri103",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri102",
+     "text": "Wellness and lifestyle marketplaces · What actually works",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri105",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri104",
+     "text": "Wellness marketplaces have the hardest pricing-model problem of the three categories, for structural reasons that compound.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri107",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri106",
+     "text": "The buyer-practitioner relationship in wellness is especially prone to moving off-platform. Once a client has met a therapist, coach, nutritionist or yoga teacher through a marketplace and attended two or three sessions, the natural dynamic is to continue the relationship directly. The marketplace earned a match fee and watches a year of ongoing sessions happen off-platform.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri109",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri108",
+     "text": "Commission-only models leak badly in this category. Pure subscription on the provider side often fails because individual practitioners resist fixed recurring fees. Subscription on the buyer side is possible but only in specific sub-categories (enterprise wellness, premium holistic-care subscriptions) rather than as a general model.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri111",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri110",
+     "text": "The pricing model that actually works for Indian wellness marketplaces is hybrid, structured carefully:",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri114",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri112",
+     "text": "Low-tier subscription for providers",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri113",
+     "text": " (low enough to be accepted culturally, maybe Rs 500 to Rs 2,000 per month), which buys them platform presence, basic tools and continuity of client records.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri117",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri115",
+     "text": "Commission on new-client introductions",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri116",
+     "text": " at a higher rate, which captures the acquisition value the marketplace actually delivers.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri120",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri118",
+     "text": "Reduced or zero commission on returning clients",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri119",
+     "text": " booked through the platform, which aligns incentives for the practitioner to bring clients back through the platform rather than move them off.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri122",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri121",
+     "text": "The structural insight that makes this work: the marketplace captures value at the point where it genuinely adds value (new-client acquisition), and provides enough ongoing utility (practitioner tools, client-record continuity, buyer discovery) that the ongoing relationship has a reason to continue happening on-platform.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri125",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri123",
+     "text": "The wellness-specific recommendation for 2027:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri124",
+     "text": " combine this pricing model with the category-authority content strategy covered in both the December trends piece and the earlier wellness trust-building playbook. Pricing model and acquisition strategy are inseparable in this category.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri127",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri126",
+     "text": "Three pricing-model mistakes to avoid",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri130",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri128",
+     "text": "Copying the pricing model of the biggest competitor.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri129",
+     "text": " The biggest competitor's pricing model works for them because of their scale, their category position, and their operational investment. A new entrant copying that model inherits the complexity without the scale that justifies it.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri133",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri131",
+     "text": "Changing pricing model too frequently.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri132",
+     "text": " Marketplaces that change pricing every six months to chase the current growth problem usually make the underlying problem worse. Pricing should be allowed to settle for at least twelve months before being changed, unless the change is a deliberate pivot (covered in the November piece on pivot warning signs).",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri136",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri134",
+     "text": "Treating pricing as a feature.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri135",
+     "text": " Pricing is architecture. A marketplace whose pricing model is one line in the pitch deck has not spent enough time thinking about who pays, how often, for what, and why they continue paying. The pricing-model conversation is a quarterly strategic review item, not a one-time launch decision.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri138",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri137",
+     "text": "How to test a pricing model before committing to it",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri140",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri139",
+     "text": "A short section on operational discipline before the FAQ.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri142",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri141",
+     "text": "For pre-launch or early-stage marketplaces, test pricing on real transactions for at least ninety days before locking in the model. Specifically: run one pricing structure for ninety days, then switch and run an alternative for the next ninety days, and compare the three unit-economics numbers from the November piece across the two periods. The marketplaces that run this discipline typically arrive at a pricing model that is 20 to 40 percent different from the one they would have chosen at launch. The difference is the value of the test.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "callout",
+   "_key": "sdpri151",
+   "variant": "key-takeaway",
+   "title": "Talk to MagicWorks about your platform",
+   "body": "MagicWorks advises platform and marketplace founders on strategy, audits and vendor evaluation. Founder-led, with no execution conflict."
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri159",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdpri153",
+     "_type": "link",
+     "href": "/services/platform-consultation"
+    },
+    {
+     "_key": "sdpri156",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri152",
+     "text": "Explore ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri154",
+     "text": "Platform & Marketplace Consultation",
+     "marks": [
+      "sdpri153"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri155",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri157",
+     "text": "book a discovery call",
+     "marks": [
+      "sdpri156"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri158",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri161",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri160",
+     "text": "Related reading on MagicWorks",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri165",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdpri162",
+     "_type": "link",
+     "href": "/blog/marketplace-unit-economics-three-numbers-seed-round"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri163",
+     "text": "Marketplace Unit Economics: The Three Numbers Every Platform Founder Must Know Before Raising a Seed Round",
+     "marks": [
+      "strong",
+      "sdpri162"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri164",
+     "text": " · companion piece. The three unit economics numbers every pricing model has to defend.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri169",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdpri166",
+     "_type": "link",
+     "href": "/blog/when-to-pivot-marketplace-business-model-five-warning-signs"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri167",
+     "text": "When to Pivot a Marketplace Business Model: Five Warning Signs Founders Ignore",
+     "marks": [
+      "strong",
+      "sdpri166"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri168",
+     "text": " · companion piece. The pricing-model pivot is one of the three patterns that actually work.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri172",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri170",
+     "text": "Wellness & Lifestyle Marketplaces in India: The Trust-Building Playbook for a Low-Awareness Category",
+     "marks": [
+      "strong",
+      "em"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri171",
+     "text": " · the deeper wellness-category read that informs the pricing recommendations above.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdpri150",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdpri148",
+     "text": "Swapnil Ughade",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdpri149",
+     "text": " is the Founder and Managing Director of MagicWorks IT Solutions Pvt. Ltd., an AI-first digital marketing agency based in Pune. Founded in 2009 and now in its seventeenth year, MagicWorks runs its Platform and Marketplace Consultation practice on a strict no-execution discipline: the firm advises, audits, and evaluates vendors for platform businesses across edtech, B2B sourcing, wellness and D2C, but does not build the platforms it advises on. Swapnil leads the practice personally and has 17+ years of experience across digital marketing, web development and AI consultation.",
+     "marks": []
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "_key": "sdpri143",
+   "question": "What is the most common marketplace pricing model in India?",
+   "answer": "Commission, by a wide margin, mostly because it is the easiest to set up and explain. Whether it is the right model for a specific marketplace is a separate question. Commission is common because of inertia, not because it is universally correct. For most high-value, low-frequency Indian marketplaces, pure commission underperforms a hybrid structure."
+  },
+  {
+   "_key": "sdpri144",
+   "question": "Should a pre-launch marketplace commit to a pricing model before launch?",
+   "answer": "Yes, but with the explicit understanding that it will be tested in the first 90 to 180 days and may change. Launching without any pricing is more expensive than launching with a provisional pricing model, because unpaid platforms attract users with low intent to pay later. A clearly provisional, time-bounded pricing model that both sides understand will be revisited is better than no pricing at all."
+  },
+  {
+   "_key": "sdpri145",
+   "question": "How high can commission rates go in Indian marketplaces?",
+   "answer": "In most Indian B2B and consumer marketplaces, commission rates above 25 percent face competitive pressure unless the platform adds substantial operational value (fulfilment, verification, dispute resolution, payments). Specialised niche marketplaces with high operational involvement can reach 30 to 40 percent commission, but these are the exceptions. For most new marketplaces, commissions in the 8 to 18 percent range are defensible if the value justification is clear."
+  },
+  {
+   "_key": "sdpri146",
+   "question": "Is it ever right to charge both sides of the marketplace?",
+   "answer": "Occasionally, but rarely as a primary strategy. Charging both sides tends to dilute the value proposition to both and increase total friction without proportional benefit. The exceptions are mature marketplaces where both sides derive clear, differentiated value from the platform (B2B sourcing with verified fulfilment on vendor side plus enterprise procurement tools on buyer side, for example) and are willing to pay for it. Early-stage marketplaces should usually focus revenue extraction on one side."
+  },
+  {
+   "_key": "sdpri147",
+   "question": "When should a marketplace change its pricing model?",
+   "answer": "When the current pricing model is preventing a specific business outcome, not when the founder is uncertain. Pricing changes have real friction (buyer surprise, seller resistance, sales confusion), and should be made deliberately. The right triggers for a pricing change: the contribution margin per transaction is persistently below what the category supports, the pricing model is causing supply or demand to leave, or the business is undergoing a deliberate pivot of the kind covered in the November piece on pivot warning signs."
+  }
+ ]
+}

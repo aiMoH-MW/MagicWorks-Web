@@ -1,0 +1,1104 @@
+{
+ "key": "hiring",
+ "id": "insight-swapnil-marketplace-hiring-plan-2027-first-roles-after-product-market-fi",
+ "slug": "marketplace-hiring-plan-2027-first-roles-after-product-market-fit",
+ "title": "The Marketplace Hiring Plan for 2027: Which Roles to Fill First After Product-Market Fit",
+ "seoTitle": "Marketplace Hiring Plan 2027: Which Roles to Fill First",
+ "excerpt": "You found product-market fit. Now you need a real team. The five marketplace roles to fill first, in order, and three everyone hires too early.",
+ "subtitle": "Five specific first hires, in order, written for the marketplace founder who has found traction and now has to stop doing everything personally. Plus three roles that look urgent and almost always should wait.",
+ "publishedAt": "2026-12-11T02:30:00.000Z",
+ "image": "Docs/Blogs/Swapnil/Dec/Blog_Marketplace_Hiring_Plan_2027_First_Roles_After_Product/MWITS_Blog_banner_image.jpg",
+ "card": "Docs/Blogs/Swapnil/Dec/Blog_Marketplace_Hiring_Plan_2027_First_Roles_After_Product/MWITS_Blog_ Thumnail_Image.png",
+ "imageAlt": "Five empty desks arranged around a founder's workspace, each with a draft nameplate, planning the first marketplace team",
+ "tags": [
+  "marketplace hiring plan india",
+  "marketplace first hires",
+  "platform business hiring",
+  "startup hiring after product market fit",
+  "marketplace operations lead",
+  "platform team building india",
+  "two-sided marketplace team"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "sdhir002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir001",
+     "text": "The moment a marketplace founder can honestly say \"we have product-market fit\" is one of the most dangerous moments in the business's life. Not because the risk of failure goes up. Because the risk of building the wrong team goes up, and the wrong team, assembled during the twelve-month window after PMF, usually sets the ceiling for everything that follows.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir005",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir003",
+     "text": "The pattern we see in Pillar 04 work is consistent. A founder spends twelve to eighteen months validating the marketplace with a lean team, often four to six people, often doing every function personally. Then traction arrives, the data starts moving, and the founder's calendar breaks. The first instinct is to hire the role the founder is most tired of doing. The second instinct is to hire the role the pitch deck says a Series A company should have. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir004",
+     "text": "Both instincts produce teams that look good on paper and fail to generate the leverage the founder was hiring for.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir007",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir006",
+     "text": "This piece is written for the marketplace founder at that specific moment. The first five roles to fill, in order. Three roles that look urgent in year one and almost always should wait. And a short discipline on timing. The piece is opinionated by design, because a hiring-plan piece that refuses to recommend a sequence is useless to the founder actually making the decisions.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir009",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir008",
+     "text": "The question is sequence, not headcount",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir013",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir010",
+     "text": "Before the roles, a framing move. Marketplace founders at PMF often think the hiring question is \"how many people do I need and at what budget.\" That is the wrong question. The right question is ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir011",
+     "text": "which specific role, hired in the right sequence, unlocks the most leverage per rupee of salary",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir012",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir015",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir014",
+     "text": "A marketplace is a two-sided business whose defensibility usually comes from operations, trust, and data, not from technology alone. The hiring sequence has to reflect that. Teams that over-index on product and engineering in the first five hires, because that is what SaaS templates recommend, typically end up with excellent technology that nobody has operated into a working marketplace. Teams that sequence operations, data and trust before product end up with marketplaces that scale.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir017",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir016",
+     "text": "The five roles below are given in the order we would recommend hiring them, not the order of importance. All five matter. The sequence matters more.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir019",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir018",
+     "text": "Role 1 · Marketplace Operations Lead · the \"second founder\" hire",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir021",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir020",
+     "text": "The first hire after PMF, in most Indian marketplaces we have worked with, should be a marketplace operations lead. This is the role that takes half of what the founder is currently doing and runs it with the same understanding of the business the founder has.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir024",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir022",
+     "text": "What this role actually does:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir023",
+     "text": " manages the supply-side operations (vendor onboarding, quality, performance), the demand-side operations (customer experience, escalations, retention), and the daily running of the marketplace machinery. This person is not the chief of staff and not the head of operations in the traditional sense. They are the operator who understands both sides of the marketplace and can make daily decisions in the founder's absence without needing to check in.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir027",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir025",
+     "text": "Why this hire comes first:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir026",
+     "text": " the founder's time is the scarcest resource in the business. Every hour the founder spends on routine operational decisions is an hour not spent on strategy, fundraising, or the one or two moves that only the founder can make. A marketplace operations lead who can take 40 to 50 percent of the founder's calendar in the first ninety days is worth more than any other hire in the first year.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir030",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir028",
+     "text": "What to look for:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir029",
+     "text": " marketplace experience specifically, at a similar scale to where your business is now. Not a VP from a unicorn, not a head of ops from a D2C brand. Someone who has lived inside a marketplace at your current stage and understands the specific dynamics. Pedigree matters less than scale-fit.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir033",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir031",
+     "text": "The common mistake:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir032",
+     "text": " hiring a chief of staff instead. A chief of staff organises the founder's work. A marketplace operations lead replaces it. Both have their place; the first-hire role is the second one.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir035",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir034",
+     "text": "Role 2 · Marketplace Data Lead · not a data scientist, a marketplace analyst",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir037",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir036",
+     "text": "The second hire, usually within three to four months of the first, should be a marketplace data lead. Specifically a senior analyst or BI engineer, not a data scientist.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir038",
+     "text": "What this role actually does:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir039",
+     "text": " owns the three unit economics numbers (contribution margin per transaction, repeat GMV share, liquidity) covered in the November 2026 Pillar 04 piece. Builds and maintains the dashboards that let the founder and the ops lead make decisions from data rather than intuition. Runs cohort analysis, pricing experiments, and the behaviour-level analytics that reveal where the marketplace is leaking.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir043",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir041",
+     "text": "Why this hire comes second:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir042",
+     "text": " after PMF, intuition stops being enough to run the business. The founder has been making decisions based on direct observation of a small number of transactions. At scale, that observation window closes and the business needs instrumentation. Without a dedicated data lead in the first six months, every subsequent hiring decision, pricing decision, and investment decision is being made from incomplete information.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir046",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir044",
+     "text": "What to look for:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir045",
+     "text": " someone who can work in SQL and a BI tool fluently, has shipped at least one marketplace or e-commerce analytics stack, and understands cohort analysis as a specific skill rather than a buzzword. Senior analysts from marketplaces or fintech platforms typically fit better than people from pure SaaS backgrounds.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir049",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir047",
+     "text": "The common mistake:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir048",
+     "text": " hiring a data scientist or ML engineer at this stage. A data scientist builds models. A marketplace analyst answers business questions. At the first-team stage, the business needs answers, not models. The data scientist hire makes sense later, often in year two or three.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir051",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir050",
+     "text": "Role 3 · Trust, Safety and Supply Quality Lead",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir053",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir052",
+     "text": "The third hire, usually in month four to six, should be a dedicated trust, safety and supply quality lead. This is the role that is least appreciated at the hiring stage and most important by the end of year one.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir056",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir054",
+     "text": "What this role actually does:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir055",
+     "text": " owns the integrity of the marketplace. For a B2B sourcing marketplace, this means vendor verification, document authentication, dispute resolution, and fraud prevention. For a wellness marketplace, this means practitioner credential verification, session-quality monitoring, and client-safety processes. For an edtech marketplace, this means instructor vetting, content-quality standards, and outcome verification.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir059",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir057",
+     "text": "Why this hire comes third:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir058",
+     "text": " marketplace integrity is the thing that fails slowly and then suddenly. A few bad transactions that get mishandled become a pattern. The pattern becomes a reputation. The reputation becomes a business risk that is expensive to reverse. Founders who delay this hire past month six typically end up firefighting integrity issues as a founder-level task through year two, which is exactly what the operations lead hire was supposed to prevent.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir062",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir060",
+     "text": "What to look for:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir061",
+     "text": " someone with operational experience in marketplace trust and safety, fraud prevention, or an analogous regulated environment (payments, insurance, verified transactions). The role requires judgement under pressure more than it requires management experience. Often the right hire is a strong senior individual contributor, not a VP.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir063",
+     "text": "The common mistake:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir064",
+     "text": " treating this as part of the operations role and leaving it to the ops lead. The operations lead has a day job; trust and safety under scale needs dedicated ownership. Sharing the responsibility produces inconsistent enforcement, which is worse than not enforcing at all.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir067",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir066",
+     "text": "Role 4 · Content and GEO Lead · the 2027-specific recommendation",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir069",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir068",
+     "text": "The fourth hire, usually by month six to eight, should be a content and generative-engine-optimisation lead. This is the role that produces the acquisition compounding effect the December 2026 trends piece covered under category authority.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir072",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir070",
+     "text": "What this role actually does:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir071",
+     "text": " owns the marketplace's content library and the systematic work of making that content the source AI answer engines cite. Named-author content strategy, editorial calendar, GEO-specific structural discipline, internal citation graph, and the Partner conversation with sales, product, and the founder on topics. Not a content marketer in the generic sense. A content strategist with explicit GEO fluency and the ability to produce or commission author-signed, substantive, verifiable work.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir075",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir073",
+     "text": "Why this hire comes fourth and why it specifically matters for 2027:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir074",
+     "text": " the acquisition shift in Indian marketplaces, particularly in wellness and specialised B2B categories, is moving toward GEO-driven discovery. Marketplaces without a named author strategy and a systematic content investment are entering 2027 structurally behind peers who have one. This is a role where delay compounds against the business, because GEO authority takes nine to eighteen months to build. Starting the hire in Q1 produces results in Q4. Delaying to Q3 produces results in 2028.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir078",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir076",
+     "text": "What to look for:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir077",
+     "text": " a content strategist with experience in B2B or subject-matter-depth content, demonstrable understanding of how AI answer engines cite sources, and the ability to run editorial processes with contributor authors. Someone who has shipped at least one measurable GEO or organic-authority programme, not someone whose experience is primarily paid content distribution.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir081",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir079",
+     "text": "The common mistake:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir080",
+     "text": " confusing this hire with a performance marketer. Performance marketing is the founder's problem to solve through an agency or a specialist freelancer in year one. The content and GEO lead is a different role entirely, with a different time horizon and a different measurement framework.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir083",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir082",
+     "text": "Role 5 · Product Manager · and why this usually comes later than founders think",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir085",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir084",
+     "text": "The fifth hire, often month eight to twelve, is the first dedicated product manager. Most founders hire this role earlier. In most cases, that is a mistake.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir088",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir086",
+     "text": "What this role actually does:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir087",
+     "text": " owns the product roadmap in detail, works with engineering on specification and prioritisation, and translates the operational and data insights the earlier hires generate into product decisions. In a marketplace, the PM role is heavier on operational understanding and lighter on pure product-management-framework fluency than in a SaaS business.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir091",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir089",
+     "text": "Why this hire comes fifth, not first:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir090",
+     "text": " before the operations lead, data lead, trust lead, and content lead are in place, a product manager has no infrastructure to work from. They end up either running the roadmap from founder intuition (which the founder could do without them) or running it from guesses (which is worse). With the four earlier roles in place, the PM has data to prioritise from, ops to validate with, and an acquisition engine to feed. The role becomes genuinely leveraged.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir094",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir092",
+     "text": "What to look for:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir093",
+     "text": " someone with marketplace or two-sided platform product experience specifically. Not a SaaS PM, not a consumer product PM. A PM who has shipped features into a two-sided dynamic and understands the specific conflicts that produces.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir097",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir095",
+     "text": "The common mistake:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir096",
+     "text": " hiring an impressive-pedigree PM from a large tech company to be employee number one or two after PMF. The seniority-to-scope mismatch leaves the PM unable to produce leverage, and they usually leave within twelve months.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir099",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir098",
+     "text": "Three roles to defer in the first year",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir101",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir100",
+     "text": "Three roles that founders commonly hire in the first team build and almost always should wait on.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir104",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir102",
+     "text": "Head of Engineering",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir103",
+     "text": " (if the founder is not technical). This hire feels urgent because the founder cannot code and the technical debt is growing. In most cases, the right year-one answer is to strengthen the existing lead engineer with contract specialists for specific challenges, and hire the head of engineering only when the engineering team is at least five people and the lead engineer has demonstrably plateaued as a manager.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir107",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir105",
+     "text": "Chief Revenue Officer or VP Sales.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir106",
+     "text": " Impressive-sounding title, premature role for most marketplaces. A marketplace that needs a CRO in its first team build usually has a sales-dependency problem that the hire will not solve. Direct sales roles should be hired by function (one or two BDRs or account managers) rather than through an expensive senior hire whose direct reports do not yet exist.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir108",
+     "text": "Chief of Staff.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir109",
+     "text": " As covered under Role 1, a chief of staff organises the founder's work. In the first team build, the founder needs someone to replace the operational work they are doing, not to coordinate it. The chief of staff role becomes useful later, typically after the operations lead is in place and the founder has a team of fifteen to twenty people.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir112",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir111",
+     "text": "How to time these hires",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir114",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir113",
+     "text": "A short section on sequencing discipline.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir116",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir115",
+     "text": "In our experience across Pillar 04 work, the right cadence for the first five hires is one every ten to fourteen weeks. Faster than that, and the founder cannot properly onboard, and each hire's leverage gets diluted by the chaos of the next arrival. Slower than that, and the founder stays in the operational role for too long and the business velocity flattens.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir119",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir117",
+     "text": "Each hire should produce measurable leverage within sixty days",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir118",
+     "text": " of arrival. If the ops lead has not freed 30 percent of the founder's calendar by day sixty, the match is wrong. If the data lead has not produced the first honest cohort analysis by day ninety, the match is wrong. Fast feedback on the match protects the business from the slow expensive mistake of carrying a wrong hire through year one.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "callout",
+   "_key": "sdhir128",
+   "variant": "key-takeaway",
+   "title": "Talk to MagicWorks about your platform",
+   "body": "MagicWorks advises platform and marketplace founders on strategy, audits and vendor evaluation. Founder-led, with no execution conflict."
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir136",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdhir130",
+     "_type": "link",
+     "href": "/services/platform-consultation"
+    },
+    {
+     "_key": "sdhir133",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir129",
+     "text": "Explore ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir131",
+     "text": "Platform & Marketplace Consultation",
+     "marks": [
+      "sdhir130"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir132",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir134",
+     "text": "book a discovery call",
+     "marks": [
+      "sdhir133"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir135",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir138",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir137",
+     "text": "Related reading on MagicWorks",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir142",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdhir139",
+     "_type": "link",
+     "href": "/blog/marketplace-unit-economics-three-numbers-seed-round"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir140",
+     "text": "Marketplace Unit Economics: The Three Numbers Every Platform Founder Must Know Before Raising a Seed Round",
+     "marks": [
+      "strong",
+      "sdhir139"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir141",
+     "text": " · companion piece. The three numbers the data lead has to own from day one.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir146",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdhir143",
+     "_type": "link",
+     "href": "/blog/marketplace-pricing-models-india-commission-subscription-hybrid"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir144",
+     "text": "Marketplace Pricing Models in India: Commission, Subscription, or Hybrid, What Actually Works by Category",
+     "marks": [
+      "strong",
+      "sdhir143"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir145",
+     "text": " · companion piece. The pricing-model choice that shapes which commercial roles to hire first.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir150",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdhir147",
+     "_type": "link",
+     "href": "/blog/platform-founder-outside-counsel"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir148",
+     "text": "The Platform Founder's Dilemma: When to Bring in Outside Counsel",
+     "marks": [
+      "strong",
+      "sdhir147"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir149",
+     "text": " · explicit contrast. When to hire versus when to bring in outside advisory help instead.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdhir127",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdhir125",
+     "text": "Swapnil Ughade",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdhir126",
+     "text": " is the Founder and Managing Director of MagicWorks IT Solutions Pvt. Ltd., an AI-first digital marketing agency based in Pune. Founded in 2009 and now in its seventeenth year, MagicWorks runs its Platform and Marketplace Consultation practice on a strict no-execution discipline: the firm advises, audits, and evaluates vendors for platform businesses across edtech, B2B sourcing, wellness and D2C, but does not build the platforms it advises on. Swapnil leads the practice personally and has 17+ years of experience across digital marketing, web development and AI consultation.",
+     "marks": []
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "_key": "sdhir120",
+   "question": "Should the first hire after product-market fit be an engineer?",
+   "answer": "Usually no. The pattern in Pillar 04 work is that marketplace founders who hire operations first and engineering later generally scale cleaner than those who do the reverse. The exception is marketplaces where the technology is genuinely the bottleneck, which is less common than founders assume. Most marketplaces at PMF have operational bottlenecks, not technology ones. Engineering hires become more urgent in year two, once the operational scaffolding is in place."
+  },
+  {
+   "_key": "sdhir121",
+   "question": "Can we hire multiple roles in parallel to move faster?",
+   "answer": "Possible, but risky. The discipline of hiring one role, onboarding them, and letting them produce leverage before the next hire arrives is what separates founders who scale cleanly from founders who build teams that look impressive and underperform. If the business is genuinely funded to hire four roles simultaneously, do it with one caveat: the founder has to give each role enough time and authority to produce leverage individually. Parallel hiring without parallel onboarding bandwidth produces diluted hires."
+  },
+  {
+   "_key": "sdhir122",
+   "question": "What if we cannot afford five senior hires in year one?",
+   "answer": "Very few marketplaces can, and the piece is written with that in mind. The right answer is to sequence tightly rather than to hire junior across the board. One senior marketplace operations lead with real experience produces more leverage than three junior generalists. The budget conversation in year one is almost always about priority, not scale. Pick the top three roles in your specific context, hire those at the right seniority, and defer the other two."
+  },
+  {
+   "_key": "sdhir123",
+   "question": "Should we hire from marketplaces, or is cross-industry experience fine?",
+   "answer": "For the operations lead specifically, marketplace experience is close to non-negotiable. The dynamics of running a two-sided business are different enough that cross-industry hires at this role usually take six to nine months to get productive, by which time the founder has lost much of the leverage the hire was supposed to produce. For the other four roles, marketplace experience is preferred but not essential; strong subject-matter fit (data, trust, content, product) matters more."
+  },
+  {
+   "_key": "sdhir124",
+   "question": "How do we know when to hire the sixth role?",
+   "answer": "By the time the first five are in place and producing leverage, the sixth role usually names itself because the business has grown enough to reveal a new bottleneck. Often it is engineering management, sometimes a dedicated growth or paid-media lead, occasionally a finance hire for the Series A conversation. The deliberate point of this piece is that none of those are first-five hires for most Indian marketplaces, and founders who treat them as such usually regret the sequence."
+  }
+ ]
+}
