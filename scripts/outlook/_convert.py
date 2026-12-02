@@ -57,6 +57,8 @@ def main(src):
     # Podcast not launched yet: drop the secondary link
     body = re.sub(r'\s*<a class="secondary" href="\{PODCAST_URL\}">.*?</a>', "", body, flags=re.S)
     body = re.sub(r'href="https?://(www\.)?magicworksitsolutions\.com/?"', 'href="/"', body)
+    body = body.replace("By <strong>Swapnil Ughade</strong>",
+        'By <a href="/authors/swapnil-ughade" style="color:inherit;text-decoration:underline;text-underline-offset:3px;"><strong>Swapnil Ughade</strong></a>')
 
     left = re.findall(r"\{[A-Z_]+\}", body)
     if left:

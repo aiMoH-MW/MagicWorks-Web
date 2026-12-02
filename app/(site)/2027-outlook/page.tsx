@@ -27,6 +27,7 @@ const jsonLd = {
   author: {
     "@type": "Person",
     name: "Swapnil Ughade",
+    url: "https://magicworksitsolutions.com/authors/swapnil-ughade",
     jobTitle: "Founder and Managing Director",
     worksFor: { "@id": "https://magicworksitsolutions.com/#organization" },
     sameAs: ["https://www.linkedin.com/in/swapnilughade"],
