@@ -1,0 +1,1016 @@
+{
+ "key": "board",
+ "id": "insight-swapnil-marketplace-founders-board-meeting-review-january",
+ "slug": "marketplace-founders-board-meeting-review-january",
+ "title": "Marketplace Founders: What to Review Before Your Board Meeting in January",
+ "seoTitle": "Marketplace Board Meeting Prep: What Founders Must Review",
+ "excerpt": "Five things to review honestly, three hard questions your board will ask, and two things to leave out of the January board meeting.",
+ "subtitle": "Five things to review honestly before you open the deck. Three hard questions your board will ask that founders routinely under-prepare for. And two things that should never make it into the January meeting.",
+ "publishedAt": "2026-12-21T02:30:00.000Z",
+ "image": "Docs/Blogs/more/Marketplace_Founders_Board_Meeting_Review_January/Marketplace_Founders_Board_Meeting_Review_January.jpg",
+ "card": "Docs/Blogs/more/Marketplace_Founders_Board_Meeting_Review_January/Marketplace_Founders_Board_Meeting_Review_January 1200x800.jpg",
+ "imageAlt": "A notebook open on a table with handwritten notes and a cup of tea beside it in late afternoon light, for an honest year-end review",
+ "tags": [
+  "marketplace board meeting preparation india",
+  "marketplace board review january",
+  "platform founder board deck",
+  "marketplace strategic review",
+  "year-end marketplace review",
+  "marketplace board questions",
+  "startup board meeting january"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "sdboa002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa001",
+     "text": "Every January, Indian marketplace founders walk into board meetings carrying two things. A deck they built in the previous two weeks, and a quiet suspicion that at least one number in the deck will not hold up to scrutiny. The deck is usually fine. The suspicion is almost always accurate. The gap between what the founder knows honestly about the business and what the deck presents is where most January board meetings go sideways.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa003",
+     "text": "This piece is not about building a better board deck. The internet is saturated with slide templates and board-pack guides, and most of them are useful. The piece is about the honest review a founder should run ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa004",
+     "text": "before",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa005",
+     "text": " opening the deck template, so that whatever gets built on top of the review stands up to the questions the board will actually ask.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa008",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa007",
+     "text": "For marketplace founders specifically, the discipline matters more than for most other business categories. The board of a marketplace is usually evaluating a two-sided business whose unit economics are more complex than a SaaS business and whose defensibility is harder to articulate than a D2C business. A founder who walks into the January meeting having honestly reviewed the five items below, prepared for the three hard questions below, and left out the two things named at the end will leave the meeting with a stronger strategic position than a founder who spent twice as much time on the deck and skipped the review.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa010",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa009",
+     "text": "Five things to review honestly before you open the deck",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa012",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa011",
+     "text": "The sequence matters. Review these in order, over three to four quiet hours, by yourself, with the actual data in front of you. Do not do this review in a group; the honesty discipline requires solitude. The deck comes after.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa014",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa013",
+     "text": "Review item 1 · The three unit economics numbers, honestly computed",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa016",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa015",
+     "text": "Open your actual transaction data for the last six months. Compute, without inflation, the three marketplace unit economics numbers covered in the November 2026 Pillar 04 piece: contribution margin per transaction, repeat GMV share from prior-period users, and liquidity by sub-category.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa022",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa017",
+     "text": "For each of the three, ask two questions. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa018",
+     "text": "Where is the number today, honestly?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa019",
+     "text": " And ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa020",
+     "text": "where was it six months ago?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa021",
+     "text": " The direction matters as much as the level. A contribution margin that has moved from 3 percent to 5 percent over six months is a stronger story than one sitting at 8 percent that has been flat for the whole period. A repeat GMV share that is climbing is more valuable than one that is higher but stagnant.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa024",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa023",
+     "text": "If any one of the three numbers is going in the wrong direction and you have not been tracking why, the board will press on it. Have the honest answer ready before the meeting, not during it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa026",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa025",
+     "text": "Review item 2 · The business model decision",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa028",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa027",
+     "text": "The second review item is harder. Sit with the question: is the business model you launched with still the right business model for 2027?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa030",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa029",
+     "text": "Specifically, run through the five warning signs covered in the November 2026 pivot piece. Are transactions happening off-platform after the first match? Is the best cohort the oldest, with newer cohorts never catching up? Is growth requiring linear increases in subsidies? Is the strongest use case one you did not launch for? Are investors (or the board) asking the same structural question in every meeting?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa033",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa031",
+     "text": "If one of these warning signs applies, the January board meeting is where you should name it.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa032",
+     "text": " Not after the board has caught it. Not in a follow-up conversation. Founders who volunteer the pivot thesis at the board meeting, with data, are rated more highly than those who defend the current model until the pivot is obvious to everyone in the room.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa035",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa034",
+     "text": "Review item 3 · The hiring plan and team gap analysis",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa037",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa036",
+     "text": "Using the December 2026 Pillar 04 piece on the first five marketplace hires after PMF, do a gap analysis of your current team.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa039",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa038",
+     "text": "Of the five priority roles (marketplace operations lead, data lead, trust and safety lead, content and GEO lead, product manager), which do you have in place? Which are vacant? For the roles you have filled, honestly evaluate whether the 60-day leverage test was met. Did the hire free the capacity the business expected? Did the data lead produce the honest cohort analysis? Did the operations lead replace 40 to 50 percent of the founder's calendar?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa041",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa040",
+     "text": "The board will ask about hiring plans for 2027. The founder who has already done the gap analysis, named the next two hires with specific profiles, and can articulate why those hires in that order is operating the business. The founder who presents a generic \"we plan to hire ten people this year\" is not.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa043",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa042",
+     "text": "Review item 4 · The category position against the 2027 shifts",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa045",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa044",
+     "text": "The fourth review item uses the December 2026 trends piece as a framework. For your specific marketplace category, name the category-level shift that is underway through 2027. Then ask: how prepared is the business for it?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa047",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa046",
+     "text": "For an edtech marketplace, the shift is from content aggregation to outcome accountability. How much of your current product is aligned to outcome measurement versus library breadth?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa049",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa048",
+     "text": "For a B2B sourcing marketplace, the shift is from pure matching to transaction fulfilment. How much of the ongoing transaction value is still happening off-platform?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa051",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa050",
+     "text": "For a wellness marketplace, the shift is from provider aggregation to category authority through generative engine optimisation. How much of your acquisition is driven by named-author content presence versus paid channels?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa053",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa052",
+     "text": "The board is probably aware of these shifts, or will be soon. A founder who names the shift, assesses honestly where the business stands, and has a specific move for 2027 wins the credibility conversation. A founder who presents a growth plan that ignores the category shift is asking the board to ignore it too, and most boards will not.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa055",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa054",
+     "text": "Review item 5 · The pricing model and its evidence",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa057",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa056",
+     "text": "The fifth review item is the pricing model decision, using the December 2026 pricing models piece as a reference. Open the actual data on pricing performance over the last six to twelve months. Is the pricing model working? Specifically: is contribution margin per transaction improving or deteriorating at the current price points? Are specific vendor or buyer segments resisting the pricing structure? Has the ninety-to-180-day pricing test actually been run?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa059",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa058",
+     "text": "The honest answer here often surfaces one of three things. The pricing model is working and should be defended. The pricing model needs a specific adjustment within the same model (change the commission tier, adjust the subscription floor). Or the pricing model needs to change categorically (commission to hybrid, or paying side swap).",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa061",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa060",
+     "text": "Whichever answer surfaces, the board needs to hear it in the January meeting with the data behind it. Pricing changes have real friction and should not be made casually, but the board will have less patience for the sixth consecutive quarter of a pricing model whose unit economics are not improving.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa063",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa062",
+     "text": "The three hard questions boards actually ask",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa064",
+     "text": "Having run the five reviews, prepare specifically for the three board questions that routinely land founders off-balance in January meetings.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa067",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa066",
+     "text": "Hard question 1 · \"What have you learned about your market in the last six months that changes your strategy?\"",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa069",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa068",
+     "text": "The question tests whether the founder learns. Boards distrust founders who describe their business the same way across three consecutive quarters, because it signals either that the founder is not paying attention or that the founder is not willing to update in public. The founder who answers this question with a specific, named learning, backed by data, and with a specific strategic adjustment that follows from it, is operating as the board wants.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa071",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa070",
+     "text": "The question that fails is the deflection: \"a lot, but it's hard to summarise in one answer.\" Boards hear this as evasion.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa073",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa072",
+     "text": "Hard question 2 · \"What specifically would need to go wrong for us to miss 2027 targets?\"",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa075",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa074",
+     "text": "A pre-mortem question. Tests whether the founder has thought seriously about failure modes rather than assuming the plan will execute cleanly. The founder who names three to five specific, concrete risks (a particular hire that does not land, a specific competitor move, a regulatory tightening, a vendor concentration risk) and has a plan for each is credible. The founder who answers \"many things could go wrong\" or \"we're confident in our plan\" is not.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa078",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa076",
+     "text": "For Indian marketplaces specifically in 2027, three risk themes are worth pre-preparing answers for:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa077",
+     "text": " DPDP Act enforcement affecting data operations; GEO-driven acquisition from an adjacent category peer leapfrogging your content strategy; and capital-market tightening affecting the next round's valuation and terms. Having an honest answer to each demonstrates that the founder has absorbed the strategic environment covered across the recent Pillar 04 library.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa080",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa079",
+     "text": "Hard question 3 · \"What is the one hire, investment or decision you most regret deferring?\"",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa082",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa081",
+     "text": "The founder's honesty on their own blind spots. Boards want to see self-awareness because self-awareness is what makes a founder coachable. The founder who deflects this question (\"nothing comes to mind\") is either not reflecting or not sharing, and both are negative signals. The founder who names one specific deferral honestly, briefly explains the reasoning behind the deferral and what has changed since, comes across as thoughtful and operating the business.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa085",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa083",
+     "text": "Most founders have an honest answer to this question when they ask themselves. The failure mode is being unwilling to share it. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa084",
+     "text": "Being wrong once in a year is normal; being unwilling to name it is a signal the board tracks.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa087",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa086",
+     "text": "Two things that should not be in the January board meeting",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa089",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa088",
+     "text": "Having done the review and prepared for the hard questions, two more disciplines matter.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa091",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa090",
+     "text": "Do not bring projections you cannot defend under pressure",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa094",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa092",
+     "text": "The most common January board meeting mistake is presenting 2027 targets that are optimistic enough to look exciting but weak enough to crack under investor questioning. A founder who commits to a GMV number that assumes everything goes right has set up the April and July board meetings to be defensive conversations. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa093",
+     "text": "Projections you cannot defend are worse than lower projections you can.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa096",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa095",
+     "text": "The honest version: present targets that would represent genuine success, be explicit about the assumptions underneath them, and name the two or three things that would move the targets up or down. Boards reward this approach because it enables honest quarterly tracking against the plan.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa098",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa097",
+     "text": "Do not use the board meeting as a decision-deferral mechanism",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa101",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa099",
+     "text": "The second discipline is about the role of the board meeting itself. Marketplace founders sometimes bring decisions to the board that should have been made internally, hoping that board input will unstick the founder's own uncertainty. Boards are not decision-makers for operating decisions; they are oversight, strategy, and capital-related decision-makers. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa100",
+     "text": "Bringing operational decisions to the board for the board to decide is a sign that the founder has not run the earlier decision process cleanly.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa103",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa102",
+     "text": "If a decision is genuinely strategic (a pivot, a capital raise, a major hire at the C-level), the board belongs in the decision. If it is operational (pricing adjustment within the current model, mid-level hires, product roadmap sequencing), the decision should already be made before the meeting, and the board should be informed rather than consulted.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa105",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa104",
+     "text": "How to use the review to set up the full 2027 plan",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa107",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa106",
+     "text": "The five reviews above, honestly completed, are the input to the 2027 strategic plan. The output should be a short document, not more than three or four pages, that the founder shares with the board a week before the meeting. It covers: where the business stands honestly against the three unit economics numbers; the business-model assessment; the team gap analysis; the category position; and the pricing performance. With each one, it names the decision taken, deferred or escalated.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa108",
+     "text": "Boards receiving this document in advance arrive at the meeting having already absorbed the honest position of the business. The meeting then becomes about strategic decisions rather than status reporting. ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa109",
+     "text": "This shift, from status to strategy, is the single highest-leverage thing a founder can do in the January meeting to make the rest of 2027 easier.",
+     "marks": [
+      "strong"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "callout",
+   "_key": "sdboa119",
+   "variant": "key-takeaway",
+   "title": "Talk to MagicWorks about your platform",
+   "body": "MagicWorks advises platform and marketplace founders on strategy, audits and vendor evaluation. Founder-led, with no execution conflict."
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa127",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdboa121",
+     "_type": "link",
+     "href": "/services/platform-consultation"
+    },
+    {
+     "_key": "sdboa124",
+     "_type": "link",
+     "href": "/contact"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa120",
+     "text": "Explore ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa122",
+     "text": "Platform & Marketplace Consultation",
+     "marks": [
+      "sdboa121"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa123",
+     "text": ", or ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa125",
+     "text": "book a discovery call",
+     "marks": [
+      "sdboa124"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa126",
+     "text": ".",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa129",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa128",
+     "text": "Related reading on MagicWorks",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa133",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdboa130",
+     "_type": "link",
+     "href": "/blog/marketplace-unit-economics-three-numbers-seed-round"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa131",
+     "text": "Marketplace Unit Economics: The Three Numbers Every Platform Founder Must Know Before Raising a Seed Round",
+     "marks": [
+      "strong",
+      "sdboa130"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa132",
+     "text": " · the three numbers that anchor Review Item 1.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa137",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdboa134",
+     "_type": "link",
+     "href": "/blog/when-to-pivot-marketplace-business-model-five-warning-signs"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa135",
+     "text": "When to Pivot a Marketplace Business Model: Five Warning Signs Founders Ignore",
+     "marks": [
+      "strong",
+      "sdboa134"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa136",
+     "text": " · the business-model review that anchors Review Item 2.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa141",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "sdboa138",
+     "_type": "link",
+     "href": "/blog/marketplace-hiring-plan-2027-first-roles-after-product-market-fit"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa139",
+     "text": "The Marketplace Hiring Plan for 2027: Which Roles to Fill First After Product-Market Fit",
+     "marks": [
+      "strong",
+      "sdboa138"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa140",
+     "text": " · the hiring sequence that anchors Review Item 3.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "sdboa118",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "sdboa116",
+     "text": "Swapnil Ughade",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "sdboa117",
+     "text": " is the Founder and Managing Director of MagicWorks IT Solutions Pvt. Ltd., an AI-first digital marketing agency based in Pune. Founded in 2009 and now in its seventeenth year, MagicWorks runs its Platform and Marketplace Consultation practice on a strict no-execution discipline: the firm advises, audits, and evaluates vendors for platform businesses across edtech, B2B sourcing, wellness and D2C, but does not build the platforms it advises on. Swapnil leads the practice personally and has 17+ years of experience across digital marketing, web development and AI consultation.",
+     "marks": []
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "_key": "sdboa111",
+   "question": "How long should a marketplace founder spend on this review?",
+   "answer": "Three to four hours of focused solitude, done once, approximately two weeks before the January board meeting. If the review takes longer, the founder is probably drifting into deck-building rather than reviewing, which is a different activity and should be done separately. The review discipline depends on not being interrupted by presentation-making instincts."
+  },
+  {
+   "_key": "sdboa112",
+   "question": "Should the leadership team participate in the review?",
+   "answer": "The honest review is best done by the founder alone, with the data. Team participation introduces the natural impulse to soften findings and manage perceptions. After the review is complete, specific findings can be validated with the operations lead or the data lead before the board meeting; this validation is different from running the review as a group exercise."
+  },
+  {
+   "_key": "sdboa113",
+   "question": "What if the review surfaces that the business is in worse shape than the founder thought?",
+   "answer": "This happens in about a third of Pillar 04 reviews. The right response is to bring the honest position to the board meeting with a credible recovery plan, rather than to soften the findings in the deck. Boards generally respect founders who surface bad news with ownership and a plan. Boards do not respect founders who present a sanitised version that unravels under questioning."
+  },
+  {
+   "_key": "sdboa114",
+   "question": "What is the one metric most boards will press on in Q1 2027 marketplace meetings?",
+   "answer": "In the specific environment of early 2027, most boards will press hardest on contribution margin per transaction, honestly computed. The reason: investors have seen enough Indian marketplace unit economics now to recognise the methodology games, and they will test whether the founder is presenting the honest number or a construction of it. A founder who leads with contribution margin, names the methodology, and explains the trajectory wins this conversation. A founder who buries contribution margin behind GMV growth loses it."
+  },
+  {
+   "_key": "sdboa115",
+   "question": "Should the pre-board-meeting review be shared with the board in writing?",
+   "answer": "Yes, as a three to four page document shared approximately one week before the meeting. This gives the board time to absorb the honest position, formulate questions, and arrive at the meeting ready for strategic conversation rather than status reporting. Founders who use this discipline consistently report that their January meetings become materially more useful as a result."
+  }
+ ]
+}

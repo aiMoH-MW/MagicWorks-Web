@@ -7,6 +7,7 @@
  *   trends   2027 Marketplace Trends in India                   -> Thu  3 Dec 2026, 8:00 AM IST
  *   pricing  Marketplace Pricing Models in India                -> Tue  8 Dec 2026, 8:00 AM IST
  *   hiring   The Marketplace Hiring Plan for 2027               -> Fri 11 Dec 2026, 8:00 AM IST
+ *   board    Marketplace Founders: Board Meeting Review         -> Mon 21 Dec 2026, 8:00 AM IST
  *
  * ORDER MATTERS: hiring links to pricing, so publish in date order.
  * Each post gets the 2500x1000 banner as coverImage and the 1200x800 thumbnail as cardImage.
@@ -48,7 +49,7 @@ if (!TOKEN)      { console.error("❌  SANITY_API_TOKEN missing"); process.exit(
 
 const client = createClient({ projectId: PROJECT_ID, dataset: DATASET, apiVersion: "2024-01-01", token: TOKEN, useCdn: false });
 
-const KEYS = ["trends", "pricing", "hiring"];
+const KEYS = ["trends", "pricing", "hiring", "board"];
 
 async function createOne(key, author) {
   const data = JSON.parse(readFileSync(path.join(__dirname, "swapnil-dec", `${key}.json`), "utf8"));
@@ -66,7 +67,7 @@ async function createOne(key, author) {
     return (await client.assets.upload("image", fs.createReadStream(p), { filename }))._id;
   };
   const coverId = await upload(data.image, `${data.slug}.jpg`);
-  const cardId = await upload(data.card, `${data.slug}-card.png`);
+  const cardId = await upload(data.card, `${data.slug}-card${path.extname(data.card)}`);
 
   const doc = {
     _id: `drafts.${data.id}`,

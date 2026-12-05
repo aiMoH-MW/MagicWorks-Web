@@ -1,0 +1,1949 @@
+{
+ "key": "year-end-audit",
+ "id": "insight-purva-year-end-marketing-audit-keep-cut-test",
+ "slug": "year-end-marketing-audit-keep-cut-test",
+ "title": "The Year-End Marketing Audit: What to Keep, Cut and Test Before 2027 Planning Locks In",
+ "seoTitle": "Year-End Marketing Audit: What to Keep, Cut and Test",
+ "excerpt": "A seven-step year-end marketing audit for Indian businesses, with a five-day schedule, a scorecard and clear keep, cut and test lists for 2027.",
+ "publishedAt": "2026-12-15T03:30:00.000Z",
+ "image": "Docs/Blogs/more/Year-End-Marketing-Audit-Keep-Cut-Test/Year-End-Marketing-Audit-Keep-Cut-Test.jpg",
+ "card": "Docs/Blogs/more/Year-End-Marketing-Audit-Keep-Cut-Test/Year-End-Marketing-Audit-Keep-Cut-Test 1200x800.jpg",
+ "imageAlt": "Feature image for The Year-End Marketing Audit: What to Keep, Cut and Test Before 2027 Planning Locks In",
+ "tags": [
+  "year-end marketing audit",
+  "marketing audit checklist India",
+  "2027 marketing planning",
+  "keep cut test",
+  "digital marketing review"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "pnyea002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea001",
+     "text": "It is early December, and your calendar is filling up with planning meetings. Before anyone asks what you want to do in 2027, there is a better question to ask first: what did 2026 actually teach you?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea003",
+     "text": "A year-end marketing audit is the quiet, unglamorous step that makes the next twelve months cheaper and sharper. Done well, it takes a small team about a week. It leaves you with three clear lists: what to keep, what to cut, and what to test. This guide walks through the audit we recommend, in the order we would run it, so your 2027 plan starts from evidence and not from habit.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea006",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea005",
+     "text": "Why Audit Before You Plan",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea008",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea007",
+     "text": "Most plans are built by adding. A new channel here, a new tool there, a higher target on top. Very few are built by subtracting. Yet the fastest way to create budget room is to stop funding what is not earning its place.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea009",
+     "text": "Context makes this timely. According to dentsu's Digital Advertising Report 2026, India's ad spend is projected to reach Rs 1,30,416 crore in 2026, and digital's share is projected to climb from 59% in 2025 to 70% by 2027. As more money enters the market, wasted spend gets costlier, because competition raises the price of every click, view and impression. An audit is how you make sure your share goes to what works.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea012",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea011",
+     "text": "Step 1: Fix the Numbers You Trust",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea013",
+     "text": "An audit is only as good as its data. Before you judge a channel, check that you can believe its numbers.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea017",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea015",
+     "text": "Conversion tracking:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea016",
+     "text": " Confirm every form, call button and WhatsApp click is being counted, and that duplicates are not inflating results.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea020",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea018",
+     "text": "Source and medium hygiene:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea019",
+     "text": " Look for traffic filed under \"direct\" or \"unassigned\" that should have a source. Consistent campaign tagging fixes most of this.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea023",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea021",
+     "text": "Lead status in the CRM:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea022",
+     "text": " Check that leads are marked as qualified, lost or won consistently. Without this, you can only judge channels on lead volume.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea026",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea024",
+     "text": "Data retention:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea025",
+     "text": " In Google Analytics 4, event data retention defaults to two months and can be extended to fourteen months in the property settings. Please check your own setting, so that detailed comparisons do not disappear.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea028",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea027",
+     "text": "A quick test: pick one lead from last month and trace it from first click to CRM entry. If the trail breaks, fix the trail before the audit goes further.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea030",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea029",
+     "text": "Step 2: Judge Every Channel on Business Outcomes",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea032",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea031",
+     "text": "For each channel you ran in 2026, build one line with the same five columns: spend, qualified leads, pipeline or revenue, cost per qualified lead, and trend through the year.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea033",
+     "text": "Then sort channels into three groups.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea037",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea035",
+     "text": "Keep:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea036",
+     "text": " Clear, steady returns. Protect the budget. Look for ways to scale gently.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea038",
+     "text": "Fix:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea039",
+     "text": " Promising signs but weak execution, such as good traffic with a poor landing page.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea043",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea041",
+     "text": "Cut or pause:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea042",
+     "text": " Spend with no qualified results after a fair test, or results that depend on one lucky month.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea045",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea044",
+     "text": "Be honest about \"fair test\". Four weeks of weak data on a new campaign tells you little. Six months of flat results on an established one tells you a lot.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea047",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea046",
+     "text": "A helpful habit is to ask of each channel, \"if this stopped tomorrow, what would we feel in pipeline within sixty days?\" If the honest answer is \"very little\", you have found savings.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea049",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea048",
+     "text": "Step 3: Audit Your Website Like a Sceptical Buyer",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea051",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea050",
+     "text": "Open your five highest-traffic pages and your five highest-converting pages, which are often different lists. Then check these:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea054",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea052",
+     "text": "Speed and stability:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea053",
+     "text": " Google's published Core Web Vitals guidance treats a Largest Contentful Paint of 2.5 seconds or less, an Interaction to Next Paint of 200 milliseconds or less, and a Cumulative Layout Shift of 0.1 or less as good. Check your key pages in PageSpeed Insights or Search Console.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea057",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea055",
+     "text": "Answers:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea056",
+     "text": " Does each page answer the questions a buyer would ask before enquiring? Pricing approach, timelines, who it is for, what happens next.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea060",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea058",
+     "text": "Proof:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea059",
+     "text": " Are there recent case studies, reviews or client logos you have permission to display?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea063",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea061",
+     "text": "Next step:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea062",
+     "text": " Is there one clear action on each page, visible without hunting for it?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea066",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea064",
+     "text": "Mobile:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea065",
+     "text": " Open each page on a mid-range phone on a mobile network, not office Wi-Fi.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea068",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea067",
+     "text": "Also check what happens after the enquiry. How long does your team take to reply? A fast, helpful reply is part of the marketing, and it is often the cheapest improvement available.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea070",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea069",
+     "text": "Step 4: Review Your Content Honestly",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea072",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea071",
+     "text": "List every blog, video and downloadable asset published in 2026. Beside each, write its traffic, its enquiries or sign-ups, and whether it is still accurate.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea075",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea073",
+     "text": "Keep and promote:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea074",
+     "text": " Content that attracts the right visitors and nudges them forward.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea078",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea076",
+     "text": "Update:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea077",
+     "text": " Pages that rank or get traffic but contain outdated facts, figures or screenshots. A refresh is often faster and more valuable than a new post.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea081",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea079",
+     "text": "Merge or retire:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea080",
+     "text": " Several thin pages on the same topic. Combine them into one strong page and redirect the old addresses.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea084",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea082",
+     "text": "Double down:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea083",
+     "text": " Topics where you earned enquiries. Plan a deeper follow-up.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea086",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea085",
+     "text": "If AI search matters to your buyers, add one more check: ask two or three AI assistants a handful of questions your customers would ask, and note whether your brand is mentioned and described correctly. Treat the result as a conversation starter, not a score, since answers vary from one session to the next.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea088",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea087",
+     "text": "Step 5: Check Creative and Ad Account Health",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea090",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea089",
+     "text": "For paid campaigns, creative is often where the story is.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea093",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea091",
+     "text": "Creative fatigue:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea092",
+     "text": " Search Engine Land's guidance describes a healthy ad's engagement dropping around 20 to 30% week over week near the end of its run, and frequency above 3 for prospecting or above 5 for retargeting as a sign the audience may be too small for the budget. Use these as prompts to compare against your own history, since the author notes no universal benchmark.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea096",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea094",
+     "text": "Winning angles:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea095",
+     "text": " List the five best-performing creatives of the year and write down what they share. That list is worth more than any trend report.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea099",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea097",
+     "text": "Account structure:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea098",
+     "text": " Look for overlapping campaigns, tiny budgets spread across many ad sets, and campaigns that no one has reviewed in months.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea102",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea100",
+     "text": "Wasted spend:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea101",
+     "text": " Review search terms, placements and audiences for clear mismatches.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea104",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea103",
+     "text": "Step 6: Check Compliance and Data Practices",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea106",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea105",
+     "text": "India's Digital Personal Data Protection Rules were notified on 14 November 2025, with an eighteen-month period for phased compliance, which points to roughly mid-2027. The Act carries penalties of up to Rs 250 crore for failing to maintain reasonable security safeguards.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea108",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea107",
+     "text": "For marketing teams, a year-end review is a good moment to:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea109",
+     "text": "List every place you collect personal data, including forms, event badge scans, WhatsApp lists and chatbot conversations.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea112",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea111",
+     "text": "Make sure consent wording is clear and specific.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea114",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea113",
+     "text": "Remove contacts you have no reason to hold.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea116",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea115",
+     "text": "Agree who handles requests from people about their data.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea118",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea117",
+     "text": "This is a marketing view, so please confirm specific obligations with your legal advisor.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea120",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea119",
+     "text": "A Simple Scorecard to Keep the Audit Honest",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea122",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea121",
+     "text": "When opinions differ in the room, a shared scorecard calms things down. For each channel, score four things from one to five, then discuss the gaps.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea125",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea123",
+     "text": "Is the data trustworthy?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea124",
+     "text": ". What a high score looks like: Tracking is complete and matches the CRM.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea128",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea126",
+     "text": "Are results tied to business outcomes?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea127",
+     "text": ". What a high score looks like: Pipeline or revenue can be traced to the channel.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea131",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea129",
+     "text": "Is the trend healthy?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea130",
+     "text": ". What a high score looks like: Cost per qualified lead is stable or falling through the year.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea134",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea132",
+     "text": "Is there room to grow?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea133",
+     "text": ". What a high score looks like: Evidence suggests more budget would bring proportional results.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea136",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea135",
+     "text": "A channel that scores low on the first question needs a data fix before a verdict. A channel that scores high on the first three and low on the fourth is one to protect, not scale.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea138",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea137",
+     "text": "Make Sales Part of the Audit",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea140",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea139",
+     "text": "Marketing dashboards show what came in. Sales knows what the leads were like. Sit down with the sales team and ask three questions: which sources send the best conversations, which send the most time-wasters, and what do prospects say they heard about us before calling? The answers often reshape the keep, cut and test lists more than any report does, and they build the shared view that makes 2027 planning smoother.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea142",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea141",
+     "text": "Five Audit Mistakes to Avoid",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea145",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea143",
+     "text": "Judging by lead volume alone.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea144",
+     "text": " Cheap, low-quality leads can make a weak channel look strong.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea148",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea146",
+     "text": "Auditing only what is easy to measure.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea147",
+     "text": " Brand, content and word of mouth are harder to track, but they often feed the channels that are easy to measure.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea151",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea149",
+     "text": "Letting channel owners grade themselves.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea150",
+     "text": " Ask someone from outside the channel to review it, or pair owners to review each other's work.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea154",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea152",
+     "text": "Turning findings into blame.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea153",
+     "text": " The goal is learning. People share bad news faster when they are not afraid of it.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea157",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea155",
+     "text": "Ending without decisions.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea156",
+     "text": " A beautiful report with no keep, cut and test lists changes nothing.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea159",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea158",
+     "text": "How to Run the Audit in Five Working Days",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea161",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea160",
+     "text": "If you want a ready schedule, this one works for most small and mid-sized teams:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea164",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea162",
+     "text": "Day 1:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea163",
+     "text": " Check tracking and pull the year's data into one place.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea167",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea165",
+     "text": "Day 2:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea166",
+     "text": " Build the channel table and score each channel.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea170",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea168",
+     "text": "Day 3:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea169",
+     "text": " Review the website and content with fresh eyes, on a phone as well as a laptop.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea173",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea171",
+     "text": "Day 4:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea172",
+     "text": " Review ad creative, account health and data practices.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea176",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea174",
+     "text": "Day 5:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea175",
+     "text": " Hold the decision meeting with marketing and sales. Agree the keep, cut and test lists and name an owner for each item.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea178",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea177",
+     "text": "Step 7: Turn the Audit Into Three Lists",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea180",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea179",
+     "text": "The audit is only useful if it ends in decisions. Put them in three lists, and keep each list short.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea183",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea181",
+     "text": "Keep:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea182",
+     "text": " The three to five activities that clearly drive pipeline. These are protected in the 2027 budget.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea186",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea184",
+     "text": "Cut:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea185",
+     "text": " Anything that failed a fair test or that you could not connect to business outcomes. Release the budget in writing, so it does not creep back.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea189",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea187",
+     "text": "Test:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea188",
+     "text": " Two or three experiments for the first half of 2027, each with a hypothesis, a budget cap, a duration and a decision rule, for example \"if cost per qualified lead is below X after eight weeks, scale\".",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea191",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea190",
+     "text": "For Marketing Heads and Founders: Where to Start This Week",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea193",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea192",
+     "text": "Pick one lead and trace it from first click to CRM to check your tracking.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea195",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea194",
+     "text": "Build the one-line-per-channel table and share it with your team.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea197",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea196",
+     "text": "Ask each channel owner what they would cut first with a ten percent smaller budget.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea199",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea198",
+     "text": "Open your top five pages on a phone and note what a first-time visitor would struggle with.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea201",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea200",
+     "text": "Block a two-hour review with sales to compare marketing's view of lead quality with theirs.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea203",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea202",
+     "text": "What This Means for Your Business",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea205",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea204",
+     "text": "An audit is not a judgement on last year. It is a gift to next year. The teams that grow steadily are rarely the ones that do the most. They are the ones that know exactly what is working and have the confidence to say no to the rest.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea207",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea206",
+     "text": "If you would like a second opinion, MagicWorks can run a structured audit with you and your team, and help you shape a 2027 plan around what the evidence says.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea214",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea213",
+     "text": "Related Reading",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea217",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea215",
+     "_type": "link",
+     "href": "/blog/technical-seo-audit-checklist-indian-b2b-websites"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea216",
+     "text": "The Technical SEO Audit Every Indian B2B Website Needs Before Q4",
+     "marks": [
+      "pnyea215"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea220",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea218",
+     "_type": "link",
+     "href": "/blog/leads-youre-losing-to-tracking"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea219",
+     "text": "The Leads You're Losing to Tracking You Can't See",
+     "marks": [
+      "pnyea218"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea223",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea221",
+     "_type": "link",
+     "href": "/blog/reading-ga4-attribution-honestly"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea222",
+     "text": "Digital Marketing Attribution Is a Story You Tell Yourself",
+     "marks": [
+      "pnyea221"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea226",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea224",
+     "_type": "link",
+     "href": "/blog/campaigns-you-should-have-killed"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea225",
+     "text": "The Campaigns You Should Have Killed Last Month",
+     "marks": [
+      "pnyea224"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea228",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea227",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea236",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea229",
+     "_type": "link",
+     "href": "https://www.dentsu.com/in/en/reports/dentsu_e4m_digital_advertising_2026"
+    },
+    {
+     "_key": "pnyea230",
+     "_type": "link",
+     "href": "https://bestmediainfo.com/insights/india-adex-to-reach-rs-130-lakh-crore-in-2026-digital-share-seen-at-70-by-2027-dentsu-11067721"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea231",
+     "text": "dentsu, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea232",
+     "text": "Digital Advertising Report 2026",
+     "marks": [
+      "pnyea229"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea233",
+     "text": ", as reported by ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea234",
+     "text": "BestMediaInfo",
+     "marks": [
+      "pnyea230"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea235",
+     "text": ": India ad spend projected at Rs 1,30,416 crore for 2026 and digital's share rising from 59% in 2025 to a projected 70% by 2027.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea241",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea237",
+     "_type": "link",
+     "href": "https://searchengineland.com/dying-ads-creative-fatigue-463690"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea238",
+     "text": "Ann Robison, Search Engine Land, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea239",
+     "text": "Your ads are dying: How to spot and stop creative fatigue",
+     "marks": [
+      "pnyea237"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea240",
+     "text": ".",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea246",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea242",
+     "_type": "link",
+     "href": "https://web.dev/articles/vitals"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea243",
+     "text": "Google, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea244",
+     "text": "Web Vitals",
+     "marks": [
+      "pnyea242"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea245",
+     "text": ": thresholds for Largest Contentful Paint, Interaction to Next Paint and Cumulative Layout Shift.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea251",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea247",
+     "_type": "link",
+     "href": "https://support.google.com/analytics/answer/7667196"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea248",
+     "text": "Google Analytics Help, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea249",
+     "text": "Data retention",
+     "marks": [
+      "pnyea247"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea250",
+     "text": ": event data retention settings.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pnyea256",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pnyea252",
+     "_type": "link",
+     "href": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pnyea253",
+     "text": "Press Information Bureau, Government of India, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea254",
+     "text": "Digital Personal Data Protection Rules, 2025",
+     "marks": [
+      "pnyea252"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pnyea255",
+     "text": ", notified 14 November 2025.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "pnyea208",
+   "question": "How long does a year-end marketing audit take?",
+   "answer": "For a small team with accessible data, about a week of part-time effort is realistic: two days to check data, two to review channels and content, and one to agree decisions."
+  },
+  {
+   "_key": "pnyea209",
+   "question": "Who should be in the room?",
+   "answer": "Marketing, sales and whoever owns your website. Sales brings the view on lead quality, which marketing dashboards often miss."
+  },
+  {
+   "_key": "pnyea210",
+   "question": "What if our tracking is not reliable?",
+   "answer": "Fix that first and mark any conclusions from unreliable data as provisional. A smaller audit on trustworthy numbers beats a large one on doubtful ones."
+  },
+  {
+   "_key": "pnyea211",
+   "question": "Should we cut channels that did not perform in a single year?",
+   "answer": "Not automatically. Ask whether the test was fair in length, budget and execution. Cut when the evidence is clear, and put the rest into a time-boxed test."
+  },
+  {
+   "_key": "pnyea212",
+   "question": "How often should we audit?",
+   "answer": "A light review each quarter and a full audit each December keeps surprises small."
+  }
+ ]
+}

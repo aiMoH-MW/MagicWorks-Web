@@ -13,6 +13,7 @@ import json, os, re, yaml
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 SRC = os.path.join(ROOT, "Docs", "Blogs", "Swapnil", "Dec")
+BLOGS = os.path.join(ROOT, "Docs", "Blogs")
 
 ARTICLES = [
     # key, folder, publish (8:00 AM IST = 02:30 UTC), seoTitle override (<=60), image alt
@@ -22,10 +23,13 @@ ARTICLES = [
      "Three differently sized jars on a shelf with handwritten price tags, comparing three marketplace pricing approaches"),
     ("hiring", "Blog_Marketplace_Hiring_Plan_2027_First_Roles_After_Product", "2026-12-11T02:30:00.000Z", None,
      "Five empty desks arranged around a founder's workspace, each with a draft nameplate, planning the first marketplace team"),
+    ("board", "../../more/Marketplace_Founders_Board_Meeting_Review_January", "2026-12-21T02:30:00.000Z", None,
+     "A notebook open on a table with handwritten notes and a cup of tea beside it in late afternoon light, for an honest year-end review"),
 ]
 
 # Site limit for excerpts is 155 characters
 EXCERPT_OVERRIDE = {
+    "board": "Five things to review honestly, three hard questions your board will ask, and two things to leave out of the January board meeting.",
     "trends": "What is actually changing for Indian marketplaces in 2027: three category shifts across edtech, B2B sourcing and wellness, for founders planning the year.",
     "pricing": "Commission, subscription or hybrid? What works for Indian marketplaces across edtech, B2B sourcing and wellness, with the trade-offs named honestly.",
 }
@@ -115,7 +119,11 @@ def paragraphs(lines):
 
 def rel(folder, ext):
     import glob
-    f = [p for p in glob.glob(os.path.join(SRC, folder, "*")) if p.lower().endswith(ext)][0]
+    files = sorted(glob.glob(os.path.join(SRC, folder, "*")))
+    if ext == ".png":  # card image: the 1200x800 thumbnail (png, or a jpg named "... 1200x800.jpg")
+        f = next(p for p in files if "1200x800" in p or p.lower().endswith(".png"))
+    else:
+        f = next(p for p in files if p.lower().endswith(ext) and "1200x800" not in p)
     return os.path.relpath(f, ROOT).replace(os.sep, "/")
 
 

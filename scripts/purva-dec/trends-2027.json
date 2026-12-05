@@ -1,0 +1,1253 @@
+{
+ "key": "trends-2027",
+ "id": "insight-purva-2027-digital-marketing-trends-indian-b2b",
+ "slug": "2027-digital-marketing-trends-indian-b2b",
+ "title": "2027 Marketing Plan for Indian B2B: 5 Shifts Worth Your Budget and 4 You Can Safely Skip",
+ "seoTitle": "2027 B2B Marketing Trends India: What to Back, What to Skip",
+ "excerpt": "Five shifts worth funding and four trends to skip in 2027. A practical guide for Indian B2B marketing heads and founders planning the year ahead.",
+ "publishedAt": "2026-12-17T03:30:00.000Z",
+ "image": "Docs/Blogs/more/2027-Digital-Marketing-Trends-Indian-B2B/2027-Digital-Marketing-Trends-Indian-B2B.jpg",
+ "card": "Docs/Blogs/more/2027-Digital-Marketing-Trends-Indian-B2B/2027-Digital-Marketing-Trends-Indian-B2B 1200x800.jpg",
+ "imageAlt": "Feature image for 2027 Marketing Plan for Indian B2B: 5 Shifts Worth Your Budget and 4 You Can Safely Skip",
+ "tags": [
+  "2027 digital marketing trends India",
+  "B2B marketing plan 2027",
+  "AI search visibility",
+  "DPDP marketing",
+  "B2B buyer behaviour",
+  "marketing budget priorities"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "pntre002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre001",
+     "text": "Every December, the same thing happens. A \"trends\" deck lands in your inbox with 25 predictions, each one urgent, each one expensive. By January, half your team is experimenting with something that will not move a single enquiry.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre003",
+     "text": "After years of planning budgets and sitting through the review meetings that follow, here is what I have learned: a good trends piece is less about what is new and more about what is worth your next rupee. This one sorts 2027 into two lists. Five shifts that deserve real budget and attention, and four popular ideas you can safely park.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre005",
+     "text": "The backdrop is encouraging. According to dentsu's Digital Advertising Report 2026, India's ad spend is set to reach Rs 1,30,416 crore in 2026, and digital's share of that spend, 59% in 2025, is projected to reach 70% by 2027. More money is flowing online, which means more competition for the same attention. The teams that win will be the ones that spend with intent.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre008",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre007",
+     "text": "The Short Version",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre011",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre009",
+     "text": "Back:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre010",
+     "text": " being known before buyers go looking, being mentioned across the web, a website that answers AI-era questions, creative as your main performance lever, and first-party data you are allowed to use.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre012",
+     "text": "Park:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre013",
+     "text": " AI content at volume, being present on every channel, rebuilding your tech stack before fixing your funnel, and reporting on reach.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre017",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre015",
+     "text": "Why it matters:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre016",
+     "text": " each \"back\" item compounds over time. Each \"park\" item feels busy but rarely changes pipeline.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre019",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre018",
+     "text": "Five Shifts Worth Your 2027 Budget",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre021",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre020",
+     "text": "1. Be known before the buyer starts looking",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre023",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre022",
+     "text": "Most Indian B2B teams still plan as if every prospect is ready to talk today. They are not. Research by Professor John Dawes of the Ehrenberg-Bass Institute, carried out for the LinkedIn B2B Institute, found that businesses typically switch providers of services such as software, banking or telecoms roughly every five years. That puts about 5% of your market in the buying window in any given quarter. The other 95% are not buying yet, but they are forming opinions about who they would call when the time comes. The study itself notes that the exact split varies by sector.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre025",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre024",
+     "text": "The 6sense 2025 B2B Buyer Experience Report, based on more than 4,000 buyers across North America, EMEA and APAC, shows what happens next. In 94% of buying groups, a preferred vendor was already ranked before first contact with sales. Those buyers ultimately purchased from that early favourite 77% of the time. Note that this is global data, not India-specific, so treat it as a strong direction and not a precise forecast for your market.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre027",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre026",
+     "text": "What this means in practice: your 2027 plan needs a line for the buyers who are not ready yet. That means useful content, a consistent point of view, and a presence in the places your buyers already read. It is slower than a lead-gen campaign. It also makes every lead-gen campaign cheaper, because people already recognise you when your ad appears.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre030",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre028",
+     "text": "What I would do:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre029",
+     "text": " Keep your performance budget for the 5% and set aside a protected share, even a modest one, for the 95%. Judge it on branded search growth and the quality of inbound conversations, not on last-click leads.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre032",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre031",
+     "text": "2. Earn mentions, not just links",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre033",
+     "text": "For years, SEO meant links. In AI-driven search, the picture is wider. An Ahrefs study of 75,000 brands compared a range of signals with how often those brands were mentioned in Google AI Overviews. Branded web mentions showed the strongest relationship (a Spearman correlation of 0.664), ahead of branded anchors (0.527) and branded search volume (0.392). Backlinks were far lower, at 0.218. Ahrefs is careful to say this is correlation and not proof of cause, and the sample was limited to brands with a Domain Rating above 40. The direction is still useful: brands that are talked about get surfaced.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre036",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre035",
+     "text": "This is good news for Indian B2B companies that have real expertise but a modest link profile. Mentions can be earned: a founder quoted in an industry publication, a case study referenced by a partner, a clear explainer that others cite, a speaking slot, a well-run community answer.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre039",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre037",
+     "text": "What I would do:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre038",
+     "text": " Pick three topics where you can genuinely be the most useful voice in your category. Publish one strong piece on each, then spend as much effort getting it discussed and cited as you spent writing it. Distribution is the half most teams skip.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre041",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre040",
+     "text": "3. Make your website answer the questions buyers now ask AI",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre043",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre042",
+     "text": "Here is a finding I think every marketing head should read twice. In the same 6sense report, 89% of purchases included AI features, and 58% of buyers engaged sellers earlier than planned to clarify missing AI details. The report notes that most vendor websites still do not explain these features clearly.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre045",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre044",
+     "text": "Whatever you sell, the lesson is the same. Buyers arrive with questions, often after asking an AI assistant, and if your site cannot answer them plainly, they either call you earlier with doubts or move on to a competitor whose page does the job. In 2027, a website is judged by how quickly it removes uncertainty.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre048",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre046",
+     "text": "What I would do:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre047",
+     "text": " Open your top five service pages and list the questions a sceptical buyer would ask. Pricing logic, timelines, who it is for, who it is not for, how you are different, what happens after the contract is signed. If the page does not answer it, add it. Short question-and-answer blocks written in plain language help both people and AI systems that summarise your pages.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre050",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre049",
+     "text": "4. Treat creative as your main performance lever",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre052",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre051",
+     "text": "Ad platforms are automating more of the work that used to differentiate a good media buyer: audience selection, placement, bidding and even variations of the ad itself. As that automation grows, the one thing you still control fully is what you say and show. Two advertisers with the same budget and the same targeting will see very different results if one has a sharper message.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre054",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre053",
+     "text": "This is my own read from running campaigns, not a statistic. The pattern is consistent across Google and Meta: when the system handles delivery, the quality and variety of your creative decide how well it performs.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre057",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre055",
+     "text": "What I would do:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre056",
+     "text": " Build a small, steady creative engine. One clear customer problem per ad. Three to five distinct angles tested each month. Short videos that show the work, not just describe it. Retire what is tired, double down on what earns replies. A team that ships good creative every week will beat a team with a perfect media plan and the same three banners.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre059",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre058",
+     "text": "5. Get your first-party data house in order, now",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre061",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre060",
+     "text": "India's Digital Personal Data Protection Rules were notified on 14 November 2025 and introduced an eighteen-month period for phased compliance, which points to the middle of 2027 as the practical deadline. The Act carries penalties of up to Rs 250 crore for failing to maintain reasonable security safeguards. The Rules also require clear, specific consent notices, easy withdrawal of consent, and prompt, plain-language communication to affected individuals after a breach.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre063",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre062",
+     "text": "Marketing teams touch personal data every day: forms, WhatsApp lists, CRM exports, retargeting audiences, event badge scans. Treating this as a legal team problem is a mistake. It is also a trust opportunity. Companies that handle consent well will find it easier to build lists people actually want to be on.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre066",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre064",
+     "text": "What I would do:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre065",
+     "text": " Map where your team collects personal data and why. Rewrite consent text on your forms in plain language. Remove old lists you no longer have a reason to hold. Agree on one owner for data requests. Please confirm specific obligations with your legal advisor, since this is a marketing view and not legal advice.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre068",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre067",
+     "text": "Four Trends You Can Safely Park",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre070",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre069",
+     "text": "1. AI content at volume",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre072",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre071",
+     "text": "AI tools are excellent for outlines, research summaries, first drafts and repurposing. They are poor at producing the original experience and opinion that make content worth citing. Publishing more pages that say what everyone else says does not build mentions (see shift 2). Use AI to speed up your thinking and let your people add the part that only they know.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre074",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre073",
+     "text": "2. Being on every channel",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre076",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre075",
+     "text": "A new platform appears every year and someone always asks whether you are on it. Unless your buyers spend real time there, the answer can be a calm \"not yet\". Choose two or three channels where your buyers already pay attention, and do them properly. Depth beats presence.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre078",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre077",
+     "text": "3. Rebuilding the tech stack before fixing the funnel",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre080",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre079",
+     "text": "A new CRM or automation suite will not fix a vague offer or a slow follow-up. Before buying anything, check the basics: how fast does a lead hear back, is the handover to sales clean, is every form tracked. Many teams find that process fixes deliver more than software swaps, and cost far less.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre082",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre081",
+     "text": "4. Reporting on reach and impressions",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre084",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre083",
+     "text": "Reach has a role, particularly for the 95% in shift 1. On its own, though, it tells your leadership very little. Report on what the business can feel: qualified enquiries, pipeline created, cost per qualified opportunity, and the share of inbound deals that came through marketing. When your dashboard matches your leadership's questions, budget conversations get easier.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre086",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre085",
+     "text": "A Simple Way to Sequence 2027",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre088",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre087",
+     "text": "You do not need to do everything at once. Here is a sequence that works well for most mid-sized Indian B2B teams.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre091",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre089",
+     "text": "Quarter 1:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre090",
+     "text": " Fix the foundations. Audit key pages for unanswered buyer questions, tidy consent and data practices, and set up reporting on qualified pipeline.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre094",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre092",
+     "text": "Quarter 2:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre093",
+     "text": " Build your creative engine and choose your three authority topics. Start publishing and distributing.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre097",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre095",
+     "text": "Quarter 3:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre096",
+     "text": " Scale what is working. Increase spend on the creative angles and channels with clear pipeline signals. Pursue mentions and partnerships.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre100",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre098",
+     "text": "Quarter 4:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre099",
+     "text": " Review honestly. Keep, cut and test again before 2028 planning locks in.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre102",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre101",
+     "text": "For Marketing Heads and Founders: Where to Start This Week",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre104",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre103",
+     "text": "List the five questions your buyers most often ask before signing. Check whether your website answers each one.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre106",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre105",
+     "text": "Pick one topic you want to be known for in 2027 and write down who should be quoting you on it.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre108",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre107",
+     "text": "Ask your team which of your current activities would hurt pipeline if it stopped tomorrow. Keep those. Question the rest.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre109",
+     "text": "Check what personal data your forms and lists collect, and whether your consent wording is clear.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre112",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre111",
+     "text": "Agree on two or three business metrics that will replace reach in your monthly report.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre114",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre113",
+     "text": "What This Means for Your Business",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre116",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre115",
+     "text": "The plan above is not complicated, and that is the point. The brands that grow steadily in India's crowded digital market are rarely the ones with the most tools. They are the ones whose name is familiar before the first call, whose website answers questions honestly, whose creative gives buyers a reason to respond, and whose data practices earn trust. Get these right and the trends will take care of themselves.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre118",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre117",
+     "text": "If you would like a second pair of eyes on your 2027 plan, the MagicWorks team is happy to walk through it with you and help you decide where each rupee should go.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre125",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre124",
+     "text": "Related Reading",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre128",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre126",
+     "_type": "link",
+     "href": "/blog/2027-digital-marketing-budget-indian-b2b"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre127",
+     "text": "The 2027 Digital Marketing Budget: Where Indian B2B Should Actually Increase Spend",
+     "marks": [
+      "pntre126"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre131",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre129",
+     "_type": "link",
+     "href": "/blog/google-ai-mode-india-advertisers-2026"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre130",
+     "text": "Google AI Overviews and AI Max in India: What Advertisers Must Change in the Next 90 Days",
+     "marks": [
+      "pntre129"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre134",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre132",
+     "_type": "link",
+     "href": "/blog/why-some-brands-get-quoted-by-chatgpt"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre133",
+     "text": "Why Some Brands Get Quoted by ChatGPT and Others Don't",
+     "marks": [
+      "pntre132"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre137",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre135",
+     "_type": "link",
+     "href": "/blog/reels-views-few-enquiries-short-video-lead-gap"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre136",
+     "text": "Why Your Reels Get Views but Few Enquiries",
+     "marks": [
+      "pntre135"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre139",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre138",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "pntre147",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre140",
+     "_type": "link",
+     "href": "https://www.dentsu.com/in/en/reports/dentsu_e4m_digital_advertising_2026"
+    },
+    {
+     "_key": "pntre141",
+     "_type": "link",
+     "href": "https://bestmediainfo.com/insights/india-adex-to-reach-rs-130-lakh-crore-in-2026-digital-share-seen-at-70-by-2027-dentsu-11067721"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre142",
+     "text": "dentsu, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pntre143",
+     "text": "Digital Advertising Report 2026",
+     "marks": [
+      "pntre140"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre144",
+     "text": ", as reported by ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pntre145",
+     "text": "BestMediaInfo",
+     "marks": [
+      "pntre141"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre146",
+     "text": ": India ad spend projected at Rs 1,30,416 crore for 2026 and digital's share rising from 59% in 2025 to a projected 70% by 2027.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre152",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre148",
+     "_type": "link",
+     "href": "https://www.marketingweek.com/ehrenberg-bass-linkedin-b2b-buyers"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre149",
+     "text": "LinkedIn B2B Institute and Ehrenberg-Bass Institute (Prof. John Dawes), ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pntre150",
+     "text": "Ehrenberg-Bass: 95% of B2B buyers are not in the market for your products",
+     "marks": [
+      "pntre148"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre151",
+     "text": ", Marketing Week.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre160",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre153",
+     "_type": "link",
+     "href": "https://6sense.com/b2b-buyer-experience-report/"
+    },
+    {
+     "_key": "pntre154",
+     "_type": "link",
+     "href": "https://www.businesswire.com/news/home/20251112018032/en/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre155",
+     "text": "6sense, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pntre156",
+     "text": "2025 B2B Buyer Experience Report",
+     "marks": [
+      "pntre153"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre157",
+     "text": " and its ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pntre158",
+     "text": "press release",
+     "marks": [
+      "pntre154"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre159",
+     "text": ", November 2025: 94% preferred vendor before first contact, 77% purchased from that favourite, 89% of purchases included AI features, 58% engaged sellers earlier to clarify AI details; more than 4,000 buyers worldwide.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre165",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre161",
+     "_type": "link",
+     "href": "https://ahrefs.com/blog/ai-overview-brand-correlation/"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre162",
+     "text": "Ahrefs, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pntre163",
+     "text": "AI Overview brand correlation study",
+     "marks": [
+      "pntre161"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre164",
+     "text": ", 75,000 brands, published May 2025 and updated April 2026.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "pntre170",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "pntre166",
+     "_type": "link",
+     "href": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "pntre167",
+     "text": "Press Information Bureau, Government of India, ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "pntre168",
+     "text": "Digital Personal Data Protection Rules, 2025",
+     "marks": [
+      "pntre166"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "pntre169",
+     "text": ", notified 14 November 2025.",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "pntre119",
+   "question": "How much of my 2027 budget should go to brand-building and how much to performance?",
+   "answer": "There is no universal split, and the research does not give one. A sensible starting point is to protect your current performance spend while setting aside a modest, fixed share for brand and content aimed at buyers who are not yet in the market. Review it quarterly against branded search growth and the quality of inbound enquiries."
+  },
+  {
+   "_key": "pntre120",
+   "question": "Do AI search tools really change what B2B marketers should do?",
+   "answer": "They change where buyers form opinions. Clear, specific pages, a consistent presence across the web and credible mentions all help your brand appear in AI-generated answers. These are also good habits for human visitors, so the effort rarely goes to waste."
+  },
+  {
+   "_key": "pntre121",
+   "question": "Is the DPDP Act relevant if we are a B2B company?",
+   "answer": "Yes, if you collect personal data from individuals, such as names, emails and phone numbers on forms, events or lists. That is true for most B2B marketing teams. Speak with your legal advisor about your specific obligations."
+  },
+  {
+   "_key": "pntre122",
+   "question": "Should we stop SEO and focus on AI search?",
+   "answer": "No. Good SEO foundations such as clear structure, helpful content and a fast, accessible site support AI visibility too. Think of AI search as an extension of strong SEO, with a greater weight on being mentioned and cited."
+  },
+  {
+   "_key": "pntre123",
+   "question": "What is the first thing to fix if our budget is small?",
+   "answer": "Your website's answers. Improving the clarity of your top service pages costs little and helps every channel you run."
+  }
+ ]
+}
