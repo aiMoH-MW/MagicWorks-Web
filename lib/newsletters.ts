@@ -12,6 +12,13 @@ export type NewsletterIssue = {
 
 export const NEWSLETTERS: NewsletterIssue[] = [
   {
+    slug: "2026-in-review-2027-ahead",
+    issue: 7,
+    title: "2026 in Review, 2027 Ahead",
+    headline: "2026 was the year AI stopped being optional. Here is what 2027 decides.",
+    summary: "A short, honest look back at what changed in 2026, and the three things worth planning for in 2027. No hype, just what the data points to.",
+  },
+  {
     slug: "ai-that-actually-works",
     issue: 6,
     title: "AI That Actually Works",

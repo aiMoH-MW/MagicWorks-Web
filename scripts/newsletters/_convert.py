@@ -28,6 +28,7 @@ FILES = {
     "thought-leadership-and-geo": "magicworks_newsletter_issue04.html",
     "judgment-vs-execution": "MagicWorks_Newsletter_Issue05 _v3.html",
     "ai-that-actually-works": "magicworks_newsletter_issue06.html",
+    "2026-in-review-2027-ahead": "magicworks_newsletter_issue07.html",
 }
 
 
