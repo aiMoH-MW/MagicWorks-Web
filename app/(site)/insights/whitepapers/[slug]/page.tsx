@@ -3,7 +3,63 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import NewsletterFormWP from "@/components/NewsletterForm";
 
-const whitepapers = [
+type Whitepaper = {
+  slug: string; title: string; category: string; tagline: string; description: string;
+  whatYoullLearn: string[]; whoItsFor: string[]; pages: string; audience: string; publishedDate: string; pdfUrl: string;
+  seoTitle?: string; metaDescription?: string; isoDate?: string;
+  author?: { name: string; jobTitle: string };
+  summary?: [string, string][];
+  faq?: { q: string; a: string }[];
+};
+
+const whitepapers: Whitepaper[] = [
+  {
+    slug: "state-of-indian-b2b-digital-marketing-2027",
+    title: "The State of Indian B2B Digital Marketing 2027",
+    seoTitle: "Indian B2B Digital Marketing 2027 Whitepaper",
+    metaDescription: "Whitepaper for CMOs, marketing leaders and founders: Indian ad spend, B2B buyer behaviour, AI search, paid media benchmarks and a 90-day plan for 2027.",
+    category: "Digital Marketing / Strategy",
+    tagline: "Benchmarks, budgets, and what changes next year. A sourced guide for marketing leaders and founders who want to plan 2027 with evidence.",
+    description:
+      "Every December, marketing leaders ask the same question: how does our plan compare with the market? This whitepaper gathers the most credible published research on Indian B2B marketing, checks each figure at its source, and organises it around the decisions 2027 plans depend on: where ad money is heading, how buyers decide, what AI search changes, what paid media benchmarks say, and how the DPDP rules affect your team. It closes with an eight-dimension planning scorecard, a 2x2 prioritisation matrix and a six-phase, 90-day roadmap. It is a secondary research paper with no MagicWorks client data. Where a figure is global and not India-specific, the paper says so beside it.",
+    whatYoullLearn: [
+      "Where Indian ad money is heading, and what flat budgets mean for your plan",
+      "How B2B buyers decide, and why most have a preferred vendor before the first call",
+      "What AI search changes about clicks, citations and brand mentions",
+      "What paid media benchmarks say, and how to use US data sensibly in India",
+      "How the DPDP rules affect marketing teams in 2027",
+      "An eight-dimension scorecard and a 2x2 matrix for prioritising initiatives",
+      "A six-phase, 90-day roadmap with a clear output at every phase",
+    ],
+    whoItsFor: [
+      "CMOs and marketing heads at Indian B2B companies planning their 2027 strategy",
+      "Content strategists and digital marketing managers building the case for evidence-led marketing",
+      "Founders and business owners who want to know where marketing effort will pay off",
+    ],
+    pages: "14 pages",
+    audience: "CMOs · Marketing leaders · Content strategists · Founders",
+    publishedDate: "December 2026",
+    isoDate: "2026-12-15",
+    pdfUrl: "/whitepapers/state-of-indian-b2b-digital-marketing-2027.pdf",
+    author: { name: "Purva Desai", jobTitle: "Head of Digital Marketing" },
+    summary: [
+      ["Title", "The State of Indian B2B Digital Marketing 2027: Benchmarks, Budgets, and What Changes Next Year"],
+      ["Publisher", "MagicWorks IT Solutions Pvt. Ltd."],
+      ["Author", "Purva Desai, Head of Digital Marketing"],
+      ["Published", "December 2026"],
+      ["Format", "PDF, 14 pages, download"],
+      ["Audience", "CMOs, marketing leaders, content strategists and founders in Indian B2B companies"],
+      ["Geography", "India, with global datasets labelled"],
+      ["Method", "Secondary research from dentsu, Gartner, LinkedIn, 6sense, VML, BCG, Seer Interactive, Ahrefs, WordStream and the Government of India, with 15 references listed"],
+    ],
+    faq: [
+      { q: "What is The State of Indian B2B Digital Marketing 2027 whitepaper?", a: "It is a 14-page secondary research whitepaper by Purva Desai, Head of Digital Marketing at MagicWorks IT Solutions Pvt. Ltd. It brings together sourced benchmarks on Indian ad spend, marketing budgets, B2B buyer behaviour, AI search and paid media, with a planning scorecard and a 90-day roadmap for 2027." },
+      { q: "How much of India's ad spend is projected to be digital by 2027?", a: "dentsu's Digital Advertising Report 2026 projects India's total ad spend at Rs 1,30,416 crore in 2026, with digital's share rising from about 59% in 2025 to about 70% by 2027." },
+      { q: "When do B2B buyers choose a vendor?", a: "Often before they contact sales. The 6sense 2025 B2B Buyer Experience Report, covering more than 4,000 buyers worldwide, found that 94% of buying groups had a preferred vendor before first contact and bought from that vendor 77% of the time. This is a global sample, not India-only." },
+      { q: "Does the whitepaper use India-specific data?", a: "Yes, where it exists, including dentsu's India ad spend projections, the India CMO Index 2026 and India cuts of BCG and LinkedIn research. Global or US datasets such as Gartner, VML and WordStream are labelled as such." },
+      { q: "How do I get the whitepaper?", a: "It is free. Use the Download PDF button on this page to open the 14-page PDF." },
+    ],
+  },
   {
     slug: "ai-automation-readiness-indian-smes",
     title: "AI Automation Readiness for Indian SMEs",
@@ -116,8 +172,8 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   const wp = whitepapers.find((w) => w.slug === slug);
   if (!wp) return {};
   return {
-    title: `${wp.title} | Whitepapers`,
-    description: wp.description.slice(0, 160),
+    title: wp.seoTitle ? { absolute: `${wp.seoTitle} | MagicWorks` } : `${wp.title} | Whitepapers`,
+    description: wp.metaDescription ?? wp.description.slice(0, 160),
     alternates: { canonical: `/insights/whitepapers/${wp.slug}` },
   };
 }
@@ -156,10 +212,12 @@ export default async function WhitepaperDetailPage(props: { params: Promise<{ sl
     name: wp.title,
     description: wp.description,
     url: canonicalUrl,
-    datePublished: toIsoDate(wp.publishedDate),
+    datePublished: wp.isoDate ?? toIsoDate(wp.publishedDate),
     isAccessibleForFree: true,
     inLanguage: "en-IN",
-    author: organizationSchema,
+    author: wp.author
+      ? { "@type": "Person", name: wp.author.name, jobTitle: wp.author.jobTitle, worksFor: organizationSchema }
+      : organizationSchema,
     publisher: organizationSchema,
     about: wp.category,
     mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
@@ -193,6 +251,18 @@ export default async function WhitepaperDetailPage(props: { params: Promise<{ sl
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reportSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      {wp.faq && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: wp.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+            }),
+          }}
+        />
+      )}
 
       {/* Hero */}
       <section className="bg-[#2A1B5C] text-[#F7F3EA] py-28 pb-20 min-h-[480px] relative overflow-hidden">
@@ -281,6 +351,37 @@ export default async function WhitepaperDetailPage(props: { params: Promise<{ sl
                   </li>
                 ))}
               </ul>
+
+              {wp.summary && (
+                <>
+                  <h2 className="font-[family-name:var(--font-head)] font-bold text-[22px] text-[#2A1B5C] mt-10 mb-4">Whitepaper summary</h2>
+                  <dl className="bg-white border border-[#D8D8DE] rounded-[10px] divide-y divide-[#EBEBF0] mb-2">
+                    {wp.summary.map(([k, v]) => (
+                      <div key={k} className="grid grid-cols-[120px_1fr] gap-4 px-5 py-3">
+                        <dt className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#5B3FBE]">{k}</dt>
+                        <dd className="text-[14px] text-[#3F3F4A] leading-[1.55]">{v}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </>
+              )}
+
+              {wp.faq && (
+                <>
+                  <h2 className="font-[family-name:var(--font-head)] font-bold text-[22px] text-[#2A1B5C] mt-10 mb-4">Frequently asked questions</h2>
+                  <div className="space-y-3">
+                    {wp.faq.map((f) => (
+                      <details key={f.q} className="bg-white border border-[#D8D8DE] rounded-[10px] px-5 py-4 group">
+                        <summary className="cursor-pointer font-semibold text-[15px] text-[#2A1B5C] list-none flex justify-between gap-4">
+                          {f.q}
+                          <span className="text-[#D4A537] group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p className="text-[14px] text-[#3F3F4A] leading-[1.65] mt-3">{f.a}</p>
+                      </details>
+                    ))}
+                  </div>
+                </>
+              )}
             </div>
 
             {/* Right: sticky download + related */}

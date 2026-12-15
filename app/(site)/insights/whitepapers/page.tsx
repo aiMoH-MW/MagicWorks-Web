@@ -14,6 +14,24 @@ export const metadata: Metadata = {
 
 const whitepapers = [
   {
+    slug: "state-of-indian-b2b-digital-marketing-2027",
+    title: "The State of Indian B2B Digital Marketing 2027",
+    category: "Digital Marketing",
+    description:
+      "Benchmarks, budgets, and what changes next year. A sourced guide for marketing leaders and founders who want to plan 2027 with evidence, from Indian ad spend and B2B buyer behaviour to AI search, paid media benchmarks and the DPDP rules.",
+    highlights: [
+      "Where Indian ad money is heading in 2027",
+      "How B2B buyers decide, often before the first sales call",
+      "What AI search changes about clicks, citations and mentions",
+      "Paid media benchmarks, and how to use US data sensibly in India",
+      "An eight-dimension scorecard and a six-phase, 90-day roadmap",
+    ],
+    pages: "14 pages",
+    audience: "CMOs · Marketing leaders · Content strategists · Founders",
+    publishedDate: "December 2026",
+    pdfUrl: "/whitepapers/state-of-indian-b2b-digital-marketing-2027.pdf",
+  },
+  {
     slug: "ai-automation-readiness-indian-smes",
     title: "AI Automation Readiness for Indian SMEs",
     category: "AI Consultation",

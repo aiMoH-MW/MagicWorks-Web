@@ -61,6 +61,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
   { url: `${base}/insights/reports/manufacturers-growth-playbook`,               changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/commission-tier-performance-marketing-playbook`, changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/reports/platform-strategy-checklist`,                 changeFrequency: "monthly", priority: 0.8 },
+  { url: `${base}/insights/whitepapers/state-of-indian-b2b-digital-marketing-2027`, changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/whitepapers/ai-automation-readiness-indian-smes`,     changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/whitepapers/performance-marketing-roi`,               changeFrequency: "monthly", priority: 0.8 },
   { url: `${base}/insights/whitepapers/ai-native-websites-vs-traditional-websites`, changeFrequency: "monthly", priority: 0.8 },
