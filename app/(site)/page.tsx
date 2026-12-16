@@ -365,7 +365,7 @@ export default function HomePage() {
                 ))}
               </div>
               <Link
-                href="/work/simplidistance-mba-enrollments"
+                href="/work/distance-online-mba-enrollments"
                 className="text-[#5B3FBE] font-bold text-[13px] uppercase tracking-[0.06em] no-underline hover:underline"
               >
                 Read the full case study →

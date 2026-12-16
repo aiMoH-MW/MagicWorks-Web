@@ -63,6 +63,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Case study slug renamed 2026-12-16 (client name removed from URL).
+      { source: "/work/simplidistance-mba-enrollments", destination: "/work/distance-online-mba-enrollments", permanent: true },
       // ── SEO audit 2026-11-05: legacy/broken URLs reported as 404 in Search Console ──
       // Broken internal service links found in blog/author content
       { source: "/services/search-answer-engine-optimisation", destination: "/services/digital-marketing/seo-aeo", permanent: true },

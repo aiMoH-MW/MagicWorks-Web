@@ -453,7 +453,7 @@ export default function DigitalMarketingPage() {
                 &ldquo;50,000+ qualified admissions enquiries a year at a cost per lead 30 to 40% below benchmark, and four times the growth by Year 3.&rdquo;
               </p>
               <Link
-                href="/work/simplidistance-mba-enrollments"
+                href="/work/distance-online-mba-enrollments"
                 className="text-[#5B3FBE] font-bold text-[13px] uppercase tracking-[0.06em] no-underline hover:underline"
               >
                 Read the case study →

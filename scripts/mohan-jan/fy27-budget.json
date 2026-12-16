@@ -1,0 +1,1420 @@
+{
+ "key": "fy27-budget",
+ "id": "insight-mohan-fy27-28-ai-budget-proof-within-90-days",
+ "slug": "fy27-28-ai-budget-proof-within-90-days",
+ "title": "Planning Your FY27-28 AI Budget: Why Smart Companies Now Expect Proof Within 90 Days",
+ "seoTitle": "FY27-28 AI Budget Planning: Build 90-Day Proof Into Each Bet",
+ "excerpt": "How Indian CEOs and CTOs can plan FY27-28 AI budgets around 90-day proof points, staged funding, operating cost and clear stop-or-scale decisions.",
+ "publishedAt": "2027-01-11T03:30:00.000Z",
+ "image": "Docs/Blogs/Mohan/Jan-27/fy27-28-ai-budget-proof-within-90-days/assets/feature-fy27-28-ai-budget-proof-within-90-days-2500x1000.png",
+ "card": "Docs/Blogs/Mohan/Jan-27/fy27-28-ai-budget-proof-within-90-days/assets/card-fy27-28-ai-budget-proof-within-90-days-1200x800.png",
+ "imageAlt": "Planning Your FY27-28 AI Budget: Why Smart Companies Now Expect Proof Within 90 Days",
+ "tags": [
+  "AI budget planning 2027"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "mjfy2002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2001",
+     "text": "An annual AI budget is a strange thing to approve in one number.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2003",
+     "text": "AI is harder to budget than traditional software. Usage can grow quickly, costs can change with volume, and human review remains part of many workflows. Some use cases prove valuable fast, while others look impressive without changing an operating metric.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2005",
+     "text": "That is why FY27-28 AI planning should be built as a sequence of evidence-producing investments, not a list of tools with twelve months of funding attached.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2008",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2007",
+     "text": "Gartner's 2027 CIO guidance recommends requiring AI investments to demonstrate business value within 90 days or face termination. The same research shows why the discipline matters: IT budgets are expected to rise far more slowly than agentic AI funding demand. Separately, Gartner reported in October 2026 that only 13% of CIOs said their enterprises had realised significant or transformational value from AI so far.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2009",
+     "text": "The message for Indian CEOs, CTOs and founders is not that AI is overhyped. It is that the budget needs a better operating model.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2012",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2011",
+     "text": "Start with the FY27-28 business plan, not the AI wish list",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2013",
+     "text": "Your AI budget should inherit its priorities from the business plan.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2016",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2015",
+     "text": "If the company needs to improve quote turnaround, reduce service workload, grow qualified pipeline, improve document throughput or protect margins, those outcomes should determine the AI line items. Starting with \"we need an agent platform\" or \"we should deploy copilots across the company\" reverses the logic.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2018",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2017",
+     "text": "A useful test is simple: remove the words AI, agent, copilot and automation from the proposal. Does the underlying business problem still sound important enough to fund?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2020",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2019",
+     "text": "If not, the technology excitement may be doing too much of the work.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2022",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2021",
+     "text": "Build the budget in 90-day tranches",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2024",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2023",
+     "text": "The annual plan can still cover twelve months, but major initiatives should be funded in stages.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2026",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2025",
+     "text": "For each AI initiative, define what the first 90 days are supposed to prove. Then approve the next stage only if the evidence justifies it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2028",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2027",
+     "text": "A practical structure is:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2031",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2029",
+     "text": "Stage 1: prove the use case.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2030",
+     "text": " Establish the baseline, map the process, test the riskiest assumptions, and measure whether AI changes the intended outcome.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2032",
+     "text": "Stage 2: prove repeatability.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2033",
+     "text": " Move beyond the original pilot team or data set. Test a second team, location, product line or volume level. Confirm that quality and economics survive the expansion.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2037",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2035",
+     "text": "Stage 3: prove the operating model.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2036",
+     "text": " Put ownership, monitoring, training, escalation, security and support around the workflow so it can operate without the original project team standing nearby.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2040",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2038",
+     "text": "Stage 4: scale deliberately.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2039",
+     "text": " Expand only after the company understands the unit economics, failure modes and support burden.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2042",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2041",
+     "text": "This staged model does something important for finance and leadership: it separates commitment to a strategic direction from commitment to every future rupee of execution.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2044",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2043",
+     "text": "Define proof before the project begins",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2046",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2045",
+     "text": "The most dangerous 90-day target is one invented on day 87.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2048",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2047",
+     "text": "Before funding starts, agree on the baseline and the evidence threshold.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2050",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2049",
+     "text": "For an AI-assisted proposal workflow, proof might be a 40% reduction in preparation time with no increase in factual corrections. For a service agent, it might be safe resolution of a defined class of enquiries with an escalation rate below an agreed threshold. For an internal knowledge system, it might be successful retrieval of the correct approved source on a fixed evaluation set.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2052",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2051",
+     "text": "The metric should reflect the process, not the technology.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2054",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2053",
+     "text": "\"Number of users activated\" is useful for adoption, but it does not prove business value. \"Number of agent runs\" proves usage, not usefulness. \"The model passed a demo\" proves almost nothing about production.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2056",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2055",
+     "text": "A good proof point connects AI activity to a business outcome and includes a quality guardrail.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2058",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2057",
+     "text": "Budget for the work around the model",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2060",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2059",
+     "text": "One of the easiest ways to under-budget AI is to price the intelligence layer and ignore the operating system around it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2062",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2061",
+     "text": "Your FY27-28 plan should consider at least seven cost buckets:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2065",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2063",
+     "text": "Discovery and process design.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2064",
+     "text": " Time spent mapping the real workflow and choosing the right boundary.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2068",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2066",
+     "text": "Data and knowledge preparation.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2067",
+     "text": " Cleaning, permissions, document ownership, metadata and source-of-truth work.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2071",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2069",
+     "text": "Build or software cost.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2070",
+     "text": " Licenses, model usage, development, integration and hosting.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2074",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2072",
+     "text": "Evaluation and controls.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2073",
+     "text": " Test sets, monitoring, red-team or exception testing, logging and auditability.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2077",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2075",
+     "text": "Human review.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2076",
+     "text": " The time employees spend checking, approving or correcting outputs.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2080",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2078",
+     "text": "Change and training.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2079",
+     "text": " Role-specific training, workflow redesign and manager time.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2083",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2081",
+     "text": "Ongoing operations.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2082",
+     "text": " Support, vendor management, model changes, prompt or workflow maintenance, and usage growth.",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2085",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2084",
+     "text": "The FY budget should model the expected operating range, not just the pilot invoice.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2087",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2086",
+     "text": "Separate measured value from forecast value",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2089",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2088",
+     "text": "Leadership decks often mix three types of numbers: what has already been measured, what is expected from a pilot, and what is hoped for at full scale.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2091",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2090",
+     "text": "Keep them separate.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2094",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2092",
+     "text": "Measured value",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2093",
+     "text": " comes from an existing baseline or completed test.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2097",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2095",
+     "text": "Forecast value",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2096",
+     "text": " is an estimate based on assumptions that should be visible.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2100",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2098",
+     "text": "Strategic option value",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2099",
+     "text": " is the benefit of learning whether a capability is worth pursuing, even before full ROI is known.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2102",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2101",
+     "text": "All three can justify spending, but they should not be presented as if they have the same certainty.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2104",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2103",
+     "text": "For example, a 90-day project may be worth funding because it resolves whether a high-volume process can be automated safely. That learning has value even if the test concludes that the company should not scale it this year.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2106",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2105",
+     "text": "Give every line item a stop rule",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2108",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2107",
+     "text": "The mature version of an AI budget does not just say what starts. It says what stops.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2110",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2109",
+     "text": "A stop rule might be triggered if the workflow cannot reach a minimum quality threshold, if human review time wipes out the expected efficiency gain, if integration cost exceeds the approved range, if adoption stays below a defined level after remediation, or if the process itself changes enough to invalidate the original use case.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2112",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2111",
+     "text": "Stop rules make it easier for project teams to report problems early. Without them, every issue becomes a political debate about whether the project is \"failing.\"",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2114",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2113",
+     "text": "With them, the team is simply following the operating agreement.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2116",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2115",
+     "text": "Gartner's October 2026 CIO research also found that high-performing AI leaders are more likely to establish stopping rules at both pilot and production stages. That is an important clue: disciplined stopping is part of scaling, not the opposite of it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2118",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2117",
+     "text": "Create three budget pools instead of one AI bucket",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2120",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2119",
+     "text": "For FY27-28, I would separate AI spending into three pools.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2123",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2121",
+     "text": "Core execution.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2122",
+     "text": " Initiatives with a clear business outcome, a ready process and an agreed 90-day proof point.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2126",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2124",
+     "text": "Readiness and foundations.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2125",
+     "text": " Data, integration, governance, process redesign, knowledge architecture and training required to make important use cases executable.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2129",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2127",
+     "text": "Experiments and options.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjfy2128",
+     "text": " Small, bounded tests for emerging ideas where the business value is plausible but not yet proven.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2131",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2130",
+     "text": "This structure prevents experimental spending from quietly consuming the budget needed for production work. It also prevents foundation work from being dismissed as \"non-AI\" even when it is the reason future AI projects will succeed.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2133",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2132",
+     "text": "What should the board or leadership team see?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2135",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2134",
+     "text": "For every material AI initiative, the FY27-28 plan should answer nine questions:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2137",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2136",
+     "text": "What business process are we improving?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2139",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2138",
+     "text": "What is the current baseline?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2141",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2140",
+     "text": "What will we prove in the first 90 days?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2143",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2142",
+     "text": "What quality or risk threshold must also hold?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2145",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2144",
+     "text": "Who owns the business outcome?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2147",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2146",
+     "text": "What are the setup and operating costs?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2149",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2148",
+     "text": "What assumption is still uncertain?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2151",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2150",
+     "text": "What happens if the evidence is positive?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2153",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2152",
+     "text": "What happens if it is not?",
+     "marks": []
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2155",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2154",
+     "text": "If a proposal cannot answer these questions, it may still deserve exploration. It does not yet deserve a full-year commitment.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2157",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2156",
+     "text": "The best AI budget is designed to change",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2159",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2158",
+     "text": "FY27-28 planning needs enough structure to control spending and enough flexibility to follow evidence.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2161",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2160",
+     "text": "AI capabilities, vendor pricing and internal assumptions will change during the year. The answer is not to abandon annual planning. It is to make the plan modular.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2163",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2162",
+     "text": "Approve the direction, protect foundation work, fund the strongest use cases in 90-day tranches, and review stop-or-scale decisions quarterly against the same business measures agreed at the start.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2165",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2164",
+     "text": "For teams that know which one or two processes matter most but need independent sequencing, a fixed-scope AI process audit can create the roadmap before implementation money is committed. If a pilot has already worked, the next question is whether it is repeatable enough to scale.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2170",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2169",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2173",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjfy2171",
+     "_type": "link",
+     "href": "https://www.gartner.com/en/articles/cio-planning-for-2027"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2172",
+     "text": "Gartner, CIO Planning for 2027: Close the AI Ambition Gap, 31 Aug 2026",
+     "marks": [
+      "mjfy2171"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2176",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjfy2174",
+     "_type": "link",
+     "href": "https://www.gartner.com/en/newsroom/press-releases/2026-10-19-gartner-survey-finds-only-13-percent-of-cios-say-their-enterprise-has-realized-significant-or-transformational-value-from-ai"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2175",
+     "text": "Gartner, Only 13% of CIOs Say Their Enterprise Has Realized Significant or Transformational Value from AI, 19 Oct 2026",
+     "marks": [
+      "mjfy2174"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2179",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjfy2177",
+     "_type": "link",
+     "href": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2178",
+     "text": "Gartner, 35% of Organizations Remain Locked in the AI Pilot Phase, 9 Dec 2026",
+     "marks": [
+      "mjfy2177"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2182",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjfy2180",
+     "_type": "link",
+     "href": "/services/ai-consultation"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2181",
+     "text": "MagicWorks, AI Consultation for Founders & Operators",
+     "marks": [
+      "mjfy2180"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2185",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjfy2183",
+     "_type": "link",
+     "href": "/services/ai-consultation/process-audit"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2184",
+     "text": "MagicWorks, AI Process Audit & Roadmap",
+     "marks": [
+      "mjfy2183"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2188",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjfy2186",
+     "_type": "link",
+     "href": "/blog/ai-pilot-to-scale-playbook"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2187",
+     "text": "MagicWorks, AI Pilot to Scale Playbook",
+     "marks": [
+      "mjfy2186"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjfy2191",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjfy2189",
+     "_type": "link",
+     "href": "/blog/planning-2027-ai-roadmap-before-budget"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjfy2190",
+     "text": "MagicWorks, Planning Your 2027 AI Roadmap Before You Budget",
+     "marks": [
+      "mjfy2189"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "mjfy2166",
+   "question": "Is a 90-day proof requirement realistic for complex AI projects?",
+   "answer": "Yes, if proof means evidence rather than full deployment. A complex initiative can still demonstrate whether its core business assumption, data path, quality threshold or workflow economics are viable within 90 days."
+  },
+  {
+   "_key": "mjfy2167",
+   "question": "What if an AI project needs more than 90 days before value appears?",
+   "answer": "Break the project into milestones that produce decision-quality evidence. If no meaningful assumption can be tested within 90 days, leadership should question whether the first tranche is scoped too broadly."
+  },
+  {
+   "_key": "mjfy2168",
+   "question": "Should training and governance be part of the AI budget?",
+   "answer": "Yes. If employees need new workflows, review responsibilities or decision rights, those are implementation costs. Governance, monitoring and training are part of the operating model, not optional overhead."
+  }
+ ]
+}

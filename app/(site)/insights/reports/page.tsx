@@ -1,6 +1,6 @@
-﻿"use client";
+"use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 
 type FilterKey = "all" | "ai" | "dm" | "web" | "platform" | "industry";
@@ -23,6 +23,7 @@ type Playbook = {
   href?: string;
   cta?: string;
   preview?: string[];
+  releaseAt?: string; // ISO date; hidden until then
 };
 
 const PLAYBOOKS: Playbook[] = [
@@ -74,6 +75,24 @@ const PLAYBOOKS: Playbook[] = [
       "Honest build vs. buy framework",
       "90-day pilot plan",
       "Myths and a one-page checklist",
+    ],
+  },
+  {
+    cat: "ai",
+    catLabel: "AI Consultation",
+    title: "The 90-Day AI Execution Playbook",
+    description:
+      "Turning your 2027 AI roadmap into results. A funded portfolio, a 13-week delivery cadence, decision gates at day 30, 60 and 90, and a practical value model for CEOs, CTOs and COOs.",
+    meta: ["17 pages", "25 min read", "CEOs, CTOs, COOs & finance leaders"],
+    href: "/insights/reports/ai-90-day-execution-playbook",
+    cta: "Get the playbook",
+    releaseAt: "2027-01-14T03:30:00.000Z",
+    preview: [
+      "Weighted score to choose what gets funded",
+      "13-week delivery cadence",
+      "Day 30, 60 and 90 decision gates",
+      "Net value model with the denominator shown",
+      "Risk, adoption checklist and working sheets",
     ],
   },
   {
@@ -263,7 +282,11 @@ function SoonCard({ p }: { p: Playbook }) {
 export default function InsightsReportsPage() {
   const [active, setActive] = useState<FilterKey>("all");
 
-  const allFiltered = active === "all" ? PLAYBOOKS : PLAYBOOKS.filter((p) => p.cat === active);
+  // Release-dated playbooks stay hidden until their date (checked in the browser, so no redeploy is needed).
+  const [now, setNow] = useState(0);
+  useEffect(() => setNow(Date.now()), []);
+  const released = PLAYBOOKS.filter((p) => !p.releaseAt || (now > 0 && now >= Date.parse(p.releaseAt)));
+  const allFiltered = active === "all" ? released : released.filter((p) => p.cat === active);
   const liveBooks = allFiltered.filter((p) => !!p.href);
   const soonBooks = allFiltered.filter((p) => !p.href);
 

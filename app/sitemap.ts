@@ -77,6 +77,9 @@ const staticRoutes: MetadataRoute.Sitemap = [
   // /privacy and /terms are noindex, so they are deliberately not listed here (SEO audit 2026-11-05)
 ];
 
+// Re-check hourly so release-dated pages appear without a redeploy.
+export const revalidate = 3600;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Fetch dynamic slugs from Sanity — fall back to empty arrays if unreachable
   const [insightSlugs, caseStudies, jobs, whitepapers, teamMembers] = await Promise.all([
@@ -135,7 +138,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Static routes have no per-page CMS date. They used to be stamped with the build time,
   // which told Google that 66 pages changed on every deploy (SEO audit 2026-11-05).
   // A false lastmod is worse than none, so static routes now carry no lastmod.
-  const staticRoutesWithDate: MetadataRoute.Sitemap = staticRoutes;
+  const staticRoutesWithDate: MetadataRoute.Sitemap = [
+    ...staticRoutes,
+    // Release-dated pages join the sitemap only once they are live (14 Jan 2027).
+    ...(Date.now() >= Date.parse("2027-01-14T03:30:00.000Z")
+      ? [{ url: `${base}/insights/reports/ai-90-day-execution-playbook`, changeFrequency: "monthly" as const, priority: 0.8 }]
+      : []),
+  ];
 
   return [
     ...staticRoutesWithDate,

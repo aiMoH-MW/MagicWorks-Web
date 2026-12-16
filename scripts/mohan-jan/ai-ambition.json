@@ -1,0 +1,1115 @@
+{
+ "key": "ai-ambition",
+ "id": "insight-mohan-ai-ambition-bigger-than-budget-what-gets-funded",
+ "slug": "ai-ambition-bigger-than-budget-what-gets-funded",
+ "title": "Your AI Ambition Is Bigger Than Your Budget: How to Choose What Gets Funded This Quarter",
+ "seoTitle": "AI Investment Prioritization: What Gets Funded in 2027",
+ "excerpt": "A practical framework for CEOs and CTOs to choose which AI initiatives deserve funding this quarter when ambition is growing faster than budget.",
+ "publishedAt": "2027-01-05T03:30:00.000Z",
+ "image": "Docs/Blogs/Mohan/Jan-27/ai-ambition-bigger-than-budget-what-gets-funded/assets/feature-ai-ambition-bigger-than-budget-what-gets-funded-2500x1000.png",
+ "card": "Docs/Blogs/Mohan/Jan-27/ai-ambition-bigger-than-budget-what-gets-funded/assets/card-ai-ambition-bigger-than-budget-what-gets-funded-1200x800.png",
+ "imageAlt": "Your AI Ambition Is Bigger Than Your Budget: How to Choose What Gets Funded This Quarter",
+ "tags": [
+  "AI investment prioritization"
+ ],
+ "body": [
+  {
+   "_type": "block",
+   "_key": "mjai-002",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-001",
+     "text": "Most leadership teams do not have an AI ideas problem anymore. They have a sequencing problem.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-004",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-003",
+     "text": "The customer service team wants an agent. Sales wants automated research and follow-up. Operations wants document processing. Finance wants faster reconciliation. The CEO has seen a competitor launch something impressive. Meanwhile, the technology budget did not suddenly become five times larger.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-006",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-005",
+     "text": "That tension is now visible in the numbers. Gartner's 2027 CIO research says IT budgets are projected to grow by an average of about 3.7%, while funding for agentic AI is expected to rise by about 31.8%. Gartner's advice is unusually direct: eliminate AI projects that keep consuming resources without delivering value, and require AI investments to show business value within 90 days.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-008",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-007",
+     "text": "The useful interpretation is not \"spend less on AI.\" It is \"fund fewer things with a clearer reason to exist.\"",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-010",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-009",
+     "text": "For a CEO, CTO or founder, that is a much better problem to solve.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-012",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-011",
+     "text": "The budget conversation should start with work, not tools",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-014",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-013",
+     "text": "A weak AI budget meeting starts with products: Which copilot should we buy? Should we build an agent? Which model should we standardise on?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-016",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-015",
+     "text": "A stronger meeting starts with work: Which business process is important enough to improve this quarter? What is slow, expensive, error-prone or constrained today? What would become measurably better if AI helped?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-018",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-017",
+     "text": "That shift matters because tools are easy to demo and hard to prioritise. Processes are easier to compare.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-022",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-019",
+     "text": "At MagicWorks, we use a simple question before discussing a vendor or architecture: ",
+     "marks": []
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-020",
+     "text": "what decision, task or workflow are we actually trying to improve?",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-021",
+     "text": " If that answer is vague, the budget request is not ready.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-024",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-023",
+     "text": "The same principle applies whether the idea is an AI sales assistant, an RFQ-to-quote workflow, a knowledge system, a document-review tool or a customer-service agent.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-026",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-025",
+     "text": "Use four tests to decide what gets funded",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-028",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-027",
+     "text": "When several AI ideas are competing for one quarterly budget, score each against four tests.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-030",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-029",
+     "text": "1. Is the business outcome specific enough to measure?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-032",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-031",
+     "text": "\"Improve productivity\" is not specific enough. \"Reduce proposal preparation time from four hours to ninety minutes\" is. \"Improve customer experience\" is not. \"Cut first-response time for qualified enquiries from six hours to fifteen minutes\" is.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-034",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-033",
+     "text": "A fundable AI initiative should have one primary business measure and one quality guardrail. The measure shows whether the work improved. The guardrail prevents a faster process from becoming a worse process.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-036",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-035",
+     "text": "Examples include cycle time plus error rate, cost per case plus escalation rate, lead response time plus qualified-lead conversion, or document throughput plus reviewer corrections.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-038",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-037",
+     "text": "If the team cannot agree on the baseline, fund measurement before automation.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-040",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-039",
+     "text": "2. Can the company reach a meaningful proof point within 90 days?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-042",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-041",
+     "text": "Ninety days does not mean every AI project must be fully deployed in three months. It means leadership should be able to learn something economically meaningful within that window.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-044",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-043",
+     "text": "A good 90-day proof might show that a workflow saves thirty minutes per case, that an agent resolves a defined class of enquiries safely, that a retrieval system finds the correct internal source with an agreed accuracy level, or that a sales workflow improves response speed without increasing low-quality outreach.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-046",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-045",
+     "text": "A poor 90-day plan ends with \"the platform is configured\" or \"the integration is complete.\" Those are delivery milestones, not business proof.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-048",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-047",
+     "text": "For larger initiatives, fund the next evidence-producing stage, not the entire imagined end state.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-050",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-049",
+     "text": "3. Is the process ready enough for AI to help?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-052",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-051",
+     "text": "Many attractive AI ideas are actually data-cleaning, process-design or ownership problems in disguise.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-054",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-053",
+     "text": "Before funding the model layer, ask whether the workflow has a clear start and end, whether inputs are reasonably consistent, whether the source of truth is known, whether exceptions are visible, and whether someone owns the outcome.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-056",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-055",
+     "text": "If a quotation process depends on three unofficial spreadsheets and one senior employee's memory, an AI layer will not magically create operational discipline. It may simply automate the inconsistency.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-058",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-057",
+     "text": "This is why process readiness deserves budget. Sometimes the smartest AI investment this quarter is a process audit, data cleanup or knowledge-base rebuild that makes the next quarter's implementation possible.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-060",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-059",
+     "text": "4. Do we understand the full operating cost, not just the license?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-062",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-061",
+     "text": "AI economics are different from traditional software economics. Costs can grow with usage, inference volume, data movement, integration complexity, human review and exception handling.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-064",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-063",
+     "text": "Gartner's 2027 research notes that many CIOs expect AI to increase total cost of ownership across the technology life cycle. The budget should therefore include implementation, integrations, data preparation, evaluation, monitoring, governance, employee training and ongoing review, not just model or SaaS fees.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-066",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-065",
+     "text": "This is especially important with agents. A pilot may look inexpensive at low volume and become materially different once it runs across thousands of cases.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-068",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-067",
+     "text": "Put every AI idea into one of four funding buckets",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-070",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-069",
+     "text": "Once you apply the four tests, most ideas fall naturally into four buckets.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-073",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-071",
+     "text": "Fund now.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-072",
+     "text": " The business outcome is clear, the process is ready, the proof point fits inside 90 days, and the economics are understandable.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-076",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-074",
+     "text": "Fund the prerequisite.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-075",
+     "text": " The opportunity looks good, but the data, process or ownership is not ready. Fund the missing condition first.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-079",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-077",
+     "text": "Run a bounded experiment.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-078",
+     "text": " The upside may be meaningful, but one important assumption is still uncertain. Fund a small test designed to answer that assumption.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-082",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-080",
+     "text": "Park it.",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-081",
+     "text": " The use case is interesting but lacks a measurable outcome, a realistic owner or a near-term evidence path. Parking is not failure. It is disciplined sequencing.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-084",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-083",
+     "text": "This is a healthier portfolio than ten simultaneous pilots. It gives the company room to learn and gives the strongest projects enough attention to succeed.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-086",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-085",
+     "text": "A simple scoring model for the quarterly AI portfolio",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-088",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-087",
+     "text": "You do not need a complicated spreadsheet. Score each proposed initiative from 1 to 5 on five questions:",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-091",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-089",
+     "text": "Business value:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-090",
+     "text": " If it works, how meaningful is the outcome?",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-094",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-092",
+     "text": "90-day evidence:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-093",
+     "text": " Can we prove or disprove the core assumption this quarter?",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-097",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-095",
+     "text": "Process readiness:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-096",
+     "text": " Are the workflow, data and ownership good enough to test honestly?",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-100",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-098",
+     "text": "Risk and reversibility:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-099",
+     "text": " Can we contain the downside while learning?",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-103",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-101",
+     "text": "Operating economics:",
+     "marks": [
+      "strong"
+     ]
+    },
+    {
+     "_type": "span",
+     "_key": "mjai-102",
+     "text": " Do we understand the likely cost at real usage levels?",
+     "marks": []
+    }
+   ],
+   "listItem": "number",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-105",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-104",
+     "text": "The highest total is not automatically the winner. A project with high value and very low readiness may still belong in the \"fund the prerequisite\" bucket. The score is there to improve the conversation, not replace judgment.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-107",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-106",
+     "text": "What should leadership actually approve?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-109",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-108",
+     "text": "A strong AI approval should fit on one page. It should state the process boundary, the baseline, the expected business improvement, the 90-day proof point, the named business owner, the quality or risk guardrail, the estimated setup cost, the estimated operating cost at target volume, and the decision that will be made at day 90.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-111",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-110",
+     "text": "That last field is often missing.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-113",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-112",
+     "text": "If the test succeeds, what happens next? If it is inconclusive, what additional evidence is worth buying? If it fails, do we stop, narrow the scope or fix a prerequisite?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-115",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-114",
+     "text": "An AI budget becomes much easier to defend when every line has an explicit decision attached to it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-117",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-116",
+     "text": "The point is not to reduce ambition",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-119",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-118",
+     "text": "The ambition gap is real because AI is creating more plausible opportunities than most companies can fund at once. The wrong response is to spread budget thinly so every department gets a pilot. The better response is to protect ambition by sequencing it.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-121",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-120",
+     "text": "Fund the initiatives that can produce evidence. Fund the prerequisites that unlock important future use cases. Keep a small experimental budget for uncertain but promising ideas. Park the rest without pretending they disappeared.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-123",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-122",
+     "text": "That is how an AI budget becomes a portfolio of decisions instead of a collection of demos.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-125",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-124",
+     "text": "For companies that need an independent view before allocating build money, an AI process audit can help map one or two named processes, rank the opportunities, and make the build-versus-buy calls before the implementation budget is committed.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-131",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-130",
+     "text": "Sources",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-134",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjai-132",
+     "_type": "link",
+     "href": "https://www.gartner.com/en/articles/cio-planning-for-2027"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-133",
+     "text": "Gartner, CIO Planning for 2027: Close the AI Ambition Gap, 31 Aug 2026",
+     "marks": [
+      "mjai-132"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-137",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjai-135",
+     "_type": "link",
+     "href": "https://www.gartner.com/en/newsroom/press-releases/2026-10-19-gartner-survey-finds-only-13-percent-of-cios-say-their-enterprise-has-realized-significant-or-transformational-value-from-ai"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-136",
+     "text": "Gartner, Only 13% of CIOs Say Their Enterprise Has Realized Significant or Transformational Value from AI, 19 Oct 2026",
+     "marks": [
+      "mjai-135"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-140",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjai-138",
+     "_type": "link",
+     "href": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-139",
+     "text": "Gartner, 35% of Organizations Remain Locked in the AI Pilot Phase, 9 Dec 2026",
+     "marks": [
+      "mjai-138"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-143",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjai-141",
+     "_type": "link",
+     "href": "/services/ai-consultation"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-142",
+     "text": "MagicWorks, AI Consultation for Founders & Operators",
+     "marks": [
+      "mjai-141"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-146",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjai-144",
+     "_type": "link",
+     "href": "/services/ai-consultation/process-audit"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-145",
+     "text": "MagicWorks, AI Process Audit & Roadmap",
+     "marks": [
+      "mjai-144"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-149",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjai-147",
+     "_type": "link",
+     "href": "/blog/ai-pilot-to-scale-playbook"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-148",
+     "text": "MagicWorks, AI Pilot to Scale Playbook",
+     "marks": [
+      "mjai-147"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  },
+  {
+   "_type": "block",
+   "_key": "mjai-152",
+   "style": "normal",
+   "markDefs": [
+    {
+     "_key": "mjai-150",
+     "_type": "link",
+     "href": "/blog/planning-2027-ai-roadmap-before-budget"
+    }
+   ],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "mjai-151",
+     "text": "MagicWorks, Planning Your 2027 AI Roadmap Before You Budget",
+     "marks": [
+      "mjai-150"
+     ]
+    }
+   ],
+   "listItem": "bullet",
+   "level": 1
+  }
+ ],
+ "faq": [
+  {
+   "_key": "mjai-126",
+   "question": "How many AI projects should a company fund at once?",
+   "answer": "There is no universal number. The practical limit is the number of initiatives your business can own, measure and support properly. For many midmarket companies, one or two meaningful initiatives plus one bounded experiment is stronger than five loosely governed pilots."
+  },
+  {
+   "_key": "mjai-127",
+   "question": "What does \"prove value within 90 days\" actually mean?",
+   "answer": "It means the initiative should produce evidence of business usefulness within 90 days, not necessarily reach full enterprise deployment. The proof point should relate to cycle time, quality, cost, revenue, risk or another business outcome."
+  },
+  {
+   "_key": "mjai-128",
+   "question": "Should we stop an AI initiative if the 90-day target is missed?",
+   "answer": "Not automatically. Decide whether the miss came from a false use-case assumption, an execution problem or a prerequisite that was underestimated. Continue only if the next tranche of spending is buying a specific piece of evidence."
+  },
+  {
+   "_key": "mjai-129",
+   "question": "Should AI budgets sit with IT or the business?",
+   "answer": "Technology ownership and business accountability should be explicit. The budget may sit in one function, but the business process owner must own the outcome while technology owns architecture, controls and operational reliability."
+  }
+ ]
+}
