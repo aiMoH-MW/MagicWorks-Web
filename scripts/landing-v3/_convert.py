@@ -77,6 +77,13 @@ for fname, (slug, pillar, label) in PAGES.items():
     body = body.replace('<input type="hidden" name="page"', HONEYPOT + '<input type="hidden" name="page"', 1)
     assert "_gotcha" in body, slug
 
+    # Brand: the site's own logo (white wordmark version, made for dark backgrounds)
+    body = body.replace('<a class="logo" href="#top"><i></i>MagicWorks IT Solutions</a>',
+                        '<a class="logo" href="#top" aria-label="MagicWorks IT Solutions"><img src="/logo-footer.webp" '
+                        'alt="MagicWorks IT Solutions" width="331" height="288"></a>')
+    assert "/logo-footer.webp" in body, slug
+    css += "\n.logo img{height:52px;width:auto;display:block}@media(max-width:640px){.logo img{height:40px}}"
+
     # Links: use the real site routes
     body = body.replace("https://magicworksitsolutions.com/privacy-policy", "/privacy")
     body = body.replace("https://magicworksitsolutions.com/terms-of-service", "/terms")
