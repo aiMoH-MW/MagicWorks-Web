@@ -27,6 +27,11 @@ const LANDING_ROUTES: Record<string, LandingRoute> = {
   "/meta-ads-agency-pune": { label: "Meta Ads LP", envKey: "LEAD_NOTIFY_META_ADS" },
   "/seo-aeo-agency-pune": { label: "SEO & AEO LP", envKey: "LEAD_NOTIFY_SEO_AEO" },
   "/web-development-agency-pune": { label: "Web Dev LP", envKey: "LEAD_NOTIFY_WEB_DEV" },
+  "/digital-marketing-agency-pune": { label: "Digital Marketing LP", envKey: "LEAD_NOTIFY_DIGITAL_MARKETING" },
+  "/ecommerce-website-development-pune": { label: "Ecommerce LP", envKey: "LEAD_NOTIFY_WEB_DEV" },
+  "/shopify-development-pune": { label: "Shopify LP", envKey: "LEAD_NOTIFY_WEB_DEV" },
+  "/portal-marketplace-lms-development-pune": { label: "Portal Marketplace LMS LP", envKey: "LEAD_NOTIFY_WEB_DEV" },
+  "/platform-strategy-consulting-pune": { label: "Platform Consulting LP", envKey: "LEAD_NOTIFY_PLATFORM" },
 };
 
 export function resolveLandingRoute(sourcePage?: string | null): {
