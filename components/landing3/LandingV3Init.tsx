@@ -124,8 +124,11 @@ export default function LandingV3Init({ slug, pillar, label }: { slug: string; p
     /* ---------- two-step lead form ---------- */
     const form = root.querySelector<HTMLFormElement>("#leadForm");
     const $ = (id: string) => root.querySelector<HTMLElement>("#" + id);
-    const s1 = $("step1"), s2 = $("step2"), d2 = $("d2"), err1 = $("err1"), err2 = $("err2");
-    if (form && s1 && s2 && err2) {
+    // Two-step forms have #step1 (quick questions) and #step2 (contact details);
+    // single-step forms have neither, so the whole form is treated as the details step.
+    const s1 = $("step1"), d2 = $("d2"), err1 = $("err1"), err2 = $("err2");
+    const s2 = $("step2") || form;
+    if (form && s2 && err2) {
       // Hidden UTM fields from the URL (the server also reads the attribution cookie)
       try {
         const q = new URLSearchParams(location.search);
@@ -137,12 +140,13 @@ export default function LandingV3Init({ slug, pillar, label }: { slug: string; p
 
       const defaultErr = err2.textContent || "";
       const show = (n: 1 | 2) => {
+        if (!s1) return;
         s1.classList.toggle("hide", n !== 1);
         s2.classList.toggle("hide", n !== 2);
         d2?.classList.toggle("on", n === 2);
         if (n === 2) (form.elements.namedItem("name") as HTMLInputElement | null)?.focus({ preventScroll: true });
       };
-      const groups = () => Array.from(new Set(Array.from(s1.querySelectorAll<HTMLInputElement>("input[type=radio]")).map((r) => r.name)));
+      const groups = () => Array.from(new Set(Array.from((s1 ?? form).querySelectorAll<HTMLInputElement>("input[type=radio]")).map((r) => r.name)));
       const next = $("next");
       if (next) on(next, "click", () => {
         const ok = groups().every((g) => form.querySelector(`input[name="${g}"]:checked`));

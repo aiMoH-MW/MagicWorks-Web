@@ -15,21 +15,21 @@ OUT = os.path.join(HERE, "..", "..", "content", "landing")
 PAGES = {
     "MagicWorks_Google_Ads_Agency_Pune.html": ("google-ads-agency-pune", "Digital Marketing", "Google Ads LP"),
     "MagicWorks_Meta_Ads_Agency_Pune.html": ("meta-ads-agency-pune", "Digital Marketing", "Meta Ads LP"),
-    "MagicWorks_Generic_Landing_Page_Pune.html": ("digital-marketing-agency-pune", "Digital Marketing", "Digital Marketing LP"),
+    "MagicWorks_Generic_Landing_Page_Pune_FINAL.html": ("digital-marketing-agency-pune", "Digital Marketing", "Digital Marketing LP"),
     "MagicWorks_Ecommerce_Landing_Page_Pune.html": ("ecommerce-website-development-pune", "Web Development", "Ecommerce LP"),
     "MagicWorks_Shopify_Landing_Page_Pune.html": ("shopify-development-pune", "Web Development", "Shopify LP"),
     "MagicWorks_Portal_Marketplace_LMS_Landing_Page_Pune.html": ("portal-marketplace-lms-development-pune", "Web Development", "Portal Marketplace LMS LP"),
-    "MagicWorks_Platform_Consultancy_Landing_Page_Pune.html": ("platform-strategy-consulting-pune", "Platform Consultation", "Platform Consulting LP"),
+    "MagicWorks_Platform_Consultancy_Landing_Page_Pune_FINAL.html": ("platform-strategy-consulting-pune", "Platform Consultation", "Platform Consulting LP"),
 }
 
 # SEO title (50-60 chars) and meta description (150-160 chars) overrides, checked below.
 OVERRIDES = {
     "meta-ads-agency-pune": ("Meta Ads Agency in Pune: Facebook & Instagram | MagicWorks", None),
-    "digital-marketing-agency-pune": (None, "Pune's AI-first digital marketing agency. Strategy, Google Ads, Meta Ads, SEO and AEO under one accountable team and one monthly report. Book a call now."),
+    "digital-marketing-agency-pune": ("Digital Marketing Agency & Company in Pune | MagicWorks", "MagicWorks is a digital marketing agency in Pune running Google Ads, Meta Ads, SEO and AEO under one accountable team. Book a 30 minute discovery call."),
     "ecommerce-website-development-pune": ("E-commerce Website Development in Pune | MagicWorks", "E-commerce website development in Pune. Custom D2C and B2B stores built for mobile, with a short checkout and tracking verified before launch. Get a review."),
     "shopify-development-pune": ("Shopify Development Company in Pune | MagicWorks", "Shopify development in Pune: new stores, store rescues and theme customisation, with checkout and speed verified before launch. Book a store scoping call."),
     "portal-marketplace-lms-development-pune": ("Portal, Marketplace & LMS Development Pune | MagicWorks", "Web portal, marketplace and LMS development in Pune. We map your business model, roles and data first, then build in phases. Book a scoping call first."),
-    "platform-strategy-consulting-pune": ("Platform Strategy Consulting in Pune | MagicWorks", "Founder-led platform strategy consulting in Pune for funded businesses planning a portal, marketplace or platform. Independent advice, separate from build."),
+    "platform-strategy-consulting-pune": ("Platform Strategy Consultant & Consulting Pune | MagicWorks", "Founder-led platform strategy consultant in Pune. Independent advice for funded firms planning a portal, marketplace or edtech platform, separate from build."),
 }
 
 HONEYPOT = ('<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" '
